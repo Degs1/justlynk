@@ -1,0 +1,398 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard Builder — JustLynk</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#FFFFFF',
+        'on-accent': '#090909',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-tint': '#22C55E',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-tint': '#F59E0B',
+        'error': '#DC2626',
+        'on-error': '#FFFFFF',
+        'error-tint': '#EF4444',
+        'info': '#2563EB',
+        'on-info': '#FFFFFF',
+        'info-tint': '#3B82F6',
+        'neutral': '#52525B',
+        'on-neutral': '#FFFFFF',
+        'light-background': '#F8F9FA',
+        'light-on-background': '#09090B',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#09090B',
+        'light-surface-2': '#F1F3F5',
+        'light-surface-3': '#E9ECEF',
+        'light-surface-variant': '#F1F3F5',
+        'light-on-surface-variant': '#52525B',
+        'light-border': '#E4E4E7',
+        'light-outline': '#D4D4D8',
+        'light-text-muted': '#71717A',
+        'light-primary': '#18181B',
+        'light-on-primary': '#FFFFFF',
+        'light-secondary': '#E4E4E7',
+        'light-on-secondary': '#18181B',
+        'light-glass-surface': '#FFFFFF',
+        'light-glass-border': '#D4D4D8',
+        'dark-background': '#090909',
+        'dark-on-background': '#F5F5F5',
+        'dark-surface': '#111111',
+        'dark-on-surface': '#F5F5F5',
+        'dark-surface-2': '#191919',
+        'dark-surface-3': '#222222',
+        'dark-surface-variant': '#191919',
+        'dark-on-surface-variant': '#A1A1AA',
+        'dark-border': '#2B2B2B',
+        'dark-outline': '#2B2B2B',
+        'dark-text-muted': '#71717A',
+        'dark-primary': '#FFFFFF',
+        'dark-on-primary': '#090909',
+        'dark-secondary': '#222222',
+        'dark-on-secondary': '#F5F5F5',
+        'dark-glass-surface': '#191919',
+        'dark-glass-border': '#3F3F46',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'micro': '4px',
+        'compact': '8px',
+        'sm': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'section': '32px',
+      },
+      fontFamily: {
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '-0.1px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'press': '100ms',
+        'state-change': '150ms',
+        'sheet-enter': '250ms',
+        'sheet-exit': '180ms',
+      },
+      transitionDelay: {
+        'press': '0ms',
+        'state-change': '0ms',
+        'sheet-enter': '0ms',
+        'sheet-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'press': 'ease-out',
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'sheet-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'sheet-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .builder-grid-bg {
+      background-image: radial-gradient(#2B2B2B 1.25px, transparent 1.25px);
+      background-size: 16px 16px;
+    }
+  </style>
+</head>
+<body class="bg-dark-background text-dark-on-background font-body antialiased selection:bg-dark-primary selection:text-dark-on-primary">
+
+  <div id="builder-root" class="min-h-[884px] w-full max-w-[430px] mx-auto flex flex-col bg-dark-background builder-grid-bg relative" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Top Action Bar -->
+    <header class="sticky top-0 z-20 px-md py-sm bg-dark-background/90 backdrop-blur-md border-b border-dark-border flex items-center justify-between gap-sm">
+      <a href="#project-dashboard" class="inline-flex items-center justify-center min-h-10 px-sm py-micro rounded text-dark-on-surface-variant hover:text-dark-on-surface hover:bg-dark-surface-2 font-label text-label-md transition duration-press ease-press">
+        Cancel
+      </a>
+
+      <div class="flex items-center gap-compact min-w-0">
+        <h1 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-background shrink-0 whitespace-nowrap">Edit Dashboard</h1>
+        <span id="snap-badge" class="inline-flex items-center gap-micro px-compact py-micro rounded-full bg-dark-surface-2 border border-dark-border">
+          <span class="w-1.5 h-1.5 rounded-full bg-success-tint" aria-hidden="true"></span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface">Snap</span>
+        </span>
+      </div>
+
+      <button id="save-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center min-h-10 px-md py-micro rounded bg-dark-primary text-dark-on-primary hover:opacity-90 active:scale-[0.98] transition duration-press ease-press">
+        <span data-design-text-token="label-md" class="font-label text-label-md">Save</span>
+      </button>
+    </header>
+
+    <!-- Editable Grid Canvas -->
+    <main class="flex-1 px-md pt-md pb-section flex flex-col gap-md mb-section">
+
+      <!-- Save / Action Toast -->
+      <div id="builder-toast" hidden role="status" class="px-md py-compact rounded bg-dark-glass-surface/90 backdrop-blur-md border border-dark-glass-border flex items-center justify-between gap-sm">
+        <span id="builder-toast-text" data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface">Dashboard saved</span>
+        <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-success-tint">OK</span>
+      </div>
+
+      <!-- 2-Column Editable Grid -->
+      <section aria-label="Editable widget grid" id="builder-grid" class="grid grid-cols-2 gap-sm items-stretch">
+
+        <!-- Widget 1: Temperature (1x1 Editable, Unselected) -->
+        <article data-widget-id="temp" data-size="1x1" class="editable-widget relative p-md rounded-md bg-dark-surface border border-dashed border-dark-border flex flex-col justify-between gap-sm cursor-pointer">
+          <div class="flex items-center justify-between gap-compact">
+            <span class="material-symbols-outlined text-[18px] text-dark-on-surface-variant" aria-label="Drag handle">drag_indicator</span>
+            <button type="button" aria-label="Remove Temperature widget" class="remove-widget-btn inline-flex items-center justify-center w-6 h-6 rounded-full bg-dark-surface-2 border border-dark-border text-dark-on-surface-variant hover:text-dark-on-surface">
+              <span class="material-symbols-outlined text-[14px]" aria-hidden="true">close</span>
+            </button>
+          </div>
+
+          <div class="flex flex-col gap-micro">
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Temperature</span>
+            <div class="flex items-baseline gap-micro">
+              <p data-design-text-token="mono-lg" class="font-mono text-mono-lg text-dark-on-surface tabular-nums">27.4</p>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">°C</span>
+            </div>
+          </div>
+
+          <div class="flex items-center justify-between">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant">1×1</span>
+            <span class="material-symbols-outlined text-[14px] text-dark-on-surface-variant" aria-hidden="true">south_east</span>
+          </div>
+        </article>
+
+        <!-- Widget 2: Soil Moisture Gauge (1x1 ACTIVELY SELECTED) -->
+        <article id="selected-widget" data-widget-id="moisture" data-size="1x1" class="editable-widget relative p-md rounded-md bg-dark-surface border-2 border-dark-primary flex flex-col justify-between gap-sm cursor-pointer">
+          <div class="flex items-center justify-between gap-compact">
+            <span class="material-symbols-outlined text-[18px] text-dark-primary" aria-label="Drag handle">drag_indicator</span>
+            <button type="button" aria-label="Remove Soil Moisture widget" class="remove-widget-btn inline-flex items-center justify-center w-6 h-6 rounded-full bg-dark-surface-2 border border-dark-border text-dark-on-surface hover:bg-dark-surface-3">
+              <span class="material-symbols-outlined text-[14px]" aria-hidden="true">close</span>
+            </button>
+          </div>
+
+          <div class="flex flex-col items-center gap-micro py-micro">
+            <div class="relative w-16 h-16 flex items-center justify-center">
+              <svg viewBox="0 0 80 80" class="w-full h-full -rotate-90" aria-hidden="true">
+                <circle cx="40" cy="40" r="32" fill="none" stroke="#222222" stroke-width="6" stroke-dasharray="150.8 201.1" stroke-linecap="round"></circle>
+                <circle cx="40" cy="40" r="32" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-dasharray="96.5 201.1" stroke-linecap="round"></circle>
+              </svg>
+              <span data-design-text-token="mono-sm" class="absolute font-mono text-mono-sm text-dark-on-surface tabular-nums">64%</span>
+            </div>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface text-center">Soil Moisture</span>
+          </div>
+
+          <div class="flex items-center justify-between">
+            <span id="selected-size-tag" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-primary">1×1</span>
+            <span class="material-symbols-outlined text-[14px] text-dark-primary" aria-hidden="true">south_east</span>
+          </div>
+        </article>
+
+        <!-- Floating Quick-Action Toolbar for Selected Widget (Spans full 2-col row below selected widget) -->
+        <div id="widget-toolbar" role="toolbar" aria-label="Selected widget actions" class="col-span-2 p-compact rounded-md bg-dark-glass-surface/90 backdrop-blur-md border border-dark-glass-border flex flex-wrap items-center justify-between gap-compact">
+          <button id="configure-widget-btn" type="button" class="inline-flex items-center gap-micro min-h-9 px-sm py-micro rounded bg-dark-surface-2 border border-dark-border text-dark-on-surface hover:bg-dark-surface-3 font-label text-label-sm transition duration-press ease-press">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">tune</span>
+            <span>Configure</span>
+          </button>
+
+          <div class="flex items-center gap-micro" role="group" aria-label="Resize preset">
+            <button type="button" data-resize="1x1" class="resize-preset min-h-9 px-compact rounded bg-dark-primary text-dark-on-primary font-mono text-mono-sm">1×1</button>
+            <button type="button" data-resize="2x1" class="resize-preset min-h-9 px-compact rounded bg-dark-surface-2 border border-dark-border text-dark-on-surface-variant hover:text-dark-on-surface font-mono text-mono-sm">2×1</button>
+            <button type="button" data-resize="2x2" class="resize-preset min-h-9 px-compact rounded bg-dark-surface-2 border border-dark-border text-dark-on-surface-variant hover:text-dark-on-surface font-mono text-mono-sm">2×2</button>
+          </div>
+
+          <button id="delete-widget-btn" type="button" aria-label="Delete selected widget" class="inline-flex items-center gap-micro min-h-9 px-sm py-micro rounded bg-error text-on-error hover:opacity-90 font-label text-label-sm transition duration-press ease-press">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">delete</span>
+            <span>Delete</span>
+          </button>
+        </div>
+
+        <!-- Widget 3: Water Pump Switch (1x1 Editable) -->
+        <article data-widget-id="pump" data-size="1x1" class="editable-widget relative p-md rounded-md bg-dark-surface border border-dashed border-dark-border flex flex-col justify-between gap-sm cursor-pointer">
+          <div class="flex items-center justify-between gap-compact">
+            <span class="material-symbols-outlined text-[18px] text-dark-on-surface-variant" aria-label="Drag handle">drag_indicator</span>
+            <button type="button" aria-label="Remove Water Pump widget" class="remove-widget-btn inline-flex items-center justify-center w-6 h-6 rounded-full bg-dark-surface-2 border border-dark-border text-dark-on-surface-variant hover:text-dark-on-surface">
+              <span class="material-symbols-outlined text-[14px]" aria-hidden="true">close</span>
+            </button>
+          </div>
+
+          <div class="flex flex-col gap-micro">
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Water Pump</span>
+            <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Switch · ON</span>
+          </div>
+
+          <div class="flex items-center justify-between">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant">1×1</span>
+            <span class="material-symbols-outlined text-[14px] text-dark-on-surface-variant" aria-hidden="true">south_east</span>
+          </div>
+        </article>
+
+        <!-- Empty Dashed Drop-Zone Slot (1x1) -->
+        <button id="drop-zone-slot" type="button" class="p-md min-h-[132px] rounded-md border border-dashed border-dark-border bg-dark-surface/40 hover:bg-dark-surface/70 flex flex-col items-center justify-center gap-compact text-dark-on-surface-variant hover:text-dark-on-surface transition duration-press ease-press">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">add_circle</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-center">Snap slot · 1×1</span>
+        </button>
+
+        <!-- Widget 4: Temp & Humidity Chart (2x1 Editable) -->
+        <article data-widget-id="chart" data-size="2x1" class="editable-widget col-span-2 relative p-md rounded-md bg-dark-surface border border-dashed border-dark-border flex flex-col justify-between gap-sm cursor-pointer">
+          <div class="flex items-center justify-between gap-compact">
+            <div class="flex items-center gap-compact">
+              <span class="material-symbols-outlined text-[18px] text-dark-on-surface-variant" aria-label="Drag handle">drag_indicator</span>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Temp &amp; Humidity</span>
+            </div>
+            <button type="button" aria-label="Remove Chart widget" class="remove-widget-btn inline-flex items-center justify-center w-6 h-6 rounded-full bg-dark-surface-2 border border-dark-border text-dark-on-surface-variant hover:text-dark-on-surface">
+              <span class="material-symbols-outlined text-[14px]" aria-hidden="true">close</span>
+            </button>
+          </div>
+
+          <svg viewBox="0 0 320 40" class="w-full h-10 opacity-75" fill="none" aria-hidden="true">
+            <polyline points="0,32 53,28 106,24 160,26 213,16 266,12 320,8" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></polyline>
+          </svg>
+
+          <div class="flex items-center justify-between">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant">2×1</span>
+            <span class="material-symbols-outlined text-[14px] text-dark-on-surface-variant" aria-hidden="true">south_east</span>
+          </div>
+        </article>
+
+      </section>
+    </main>
+
+    <!-- Bottom Floating Liquid Glass Builder Bar -->
+    <div class="fixed bottom-md left-1/2 -translate-x-1/2 w-[calc(100%-32px)] max-w-[398px] z-30">
+      <div class="px-sm py-compact rounded-xl bg-dark-glass-surface/85 backdrop-blur-md border border-dark-glass-border flex items-center justify-between gap-compact">
+        <!-- Prominent + Add Widget Button -->
+        <button id="add-widget-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="flex-1 inline-flex items-center justify-center gap-compact min-h-11 px-md py-compact rounded bg-dark-primary text-dark-on-primary hover:opacity-90 active:scale-[0.98] transition duration-press ease-press">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">Add Widget</span>
+        </button>
+
+        <!-- Undo / Redo / Grid Snap -->
+        <div class="flex items-center gap-micro">
+          <button id="undo-btn" type="button" aria-label="Undo" class="inline-flex items-center justify-center w-11 h-11 rounded bg-dark-surface-2 border border-dark-border text-dark-on-surface hover:bg-dark-surface-3 active:scale-[0.96] transition duration-press ease-press">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">undo</span>
+          </button>
+          <button id="redo-btn" type="button" aria-label="Redo" class="inline-flex items-center justify-center w-11 h-11 rounded bg-dark-surface-2 border border-dark-border text-dark-on-surface-variant hover:bg-dark-surface-3 active:scale-[0.96] transition duration-press ease-press">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">redo</span>
+          </button>
+          <button id="snap-toggle-btn" type="button" aria-pressed="true" aria-label="Toggle grid snap" class="inline-flex items-center justify-center w-11 h-11 rounded bg-dark-primary text-dark-on-primary active:scale-[0.96] transition duration-press ease-press">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">grid_on</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    (function () {
+      const root = document.getElementById('builder-root');
+      const snapBtn = document.getElementById('snap-toggle-btn');
+      const snapBadge = document.getElementById('snap-badge');
+      const toast = document.getElementById('builder-toast');
+      const toastText = document.getElementById('builder-toast-text');
+      const selectedWidget = document.getElementById('selected-widget');
+      const selectedSizeTag = document.getElementById('selected-size-tag');
+      const resizeButtons = document.querySelectorAll('.resize-preset');
+      let toastTimer = null;
+
+      function showToast(msg) {
+        toastText.textContent = msg;
+        toast.hidden = false;
+        if (toastTimer) clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+          toast.hidden = true;
+        }, 2000);
+      }
+
+      snapBtn.addEventListener('click', function () {
+        const active = snapBtn.getAttribute('aria-pressed') !== 'true';
+        snapBtn.setAttribute('aria-pressed', String(active));
+        if (active) {
+          root.classList.add('builder-grid-bg');
+          snapBtn.classList.remove('bg-dark-surface-2', 'border', 'border-dark-border', 'text-dark-on-surface-variant');
+          snapBtn.classList.add('bg-dark-primary', 'text-dark-on-primary');
+          snapBadge.hidden = false;
+        } else {
+          root.classList.remove('builder-grid-bg');
+          snapBtn.classList.remove('bg-dark-primary', 'text-dark-on-primary');
+          snapBtn.classList.add('bg-dark-surface-2', 'border', 'border-dark-border', 'text-dark-on-surface-variant');
+          snapBadge.hidden = true;
+        }
+      });
+
+      resizeButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const size = btn.getAttribute('data-resize');
+          resizeButtons.forEach(function (b) {
+            b.classList.remove('bg-dark-primary', 'text-dark-on-primary');
+            b.classList.add('bg-dark-surface-2', 'border', 'border-dark-border', 'text-dark-on-surface-variant');
+          });
+          btn.classList.remove('bg-dark-surface-2', 'border', 'border-dark-border', 'text-dark-on-surface-variant');
+          btn.classList.add('bg-dark-primary', 'text-dark-on-primary');
+
+          selectedWidget.classList.remove('col-span-2', 'min-h-[240px]');
+          if (size === '2x1') {
+            selectedWidget.classList.add('col-span-2');
+          } else if (size === '2x2') {
+            selectedWidget.classList.add('col-span-2', 'min-h-[240px]');
+          }
+          selectedSizeTag.textContent = size.replace('x', '×');
+          showToast('Resized to ' + size.replace('x', '×'));
+        });
+      });
+
+      document.getElementById('save-btn').addEventListener('click', function () {
+        showToast('Dashboard layout saved');
+      });
+      document.getElementById('add-widget-btn').addEventListener('click', function () {
+        showToast('Opening Widget Library...');
+      });
+      document.getElementById('drop-zone-slot').addEventListener('click', function () {
+        showToast('Opening Widget Library for 1×1 slot...');
+      });
+      document.getElementById('configure-widget-btn').addEventListener('click', function () {
+        showToast('Opening Soil Moisture configuration...');
+      });
+    })();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,253 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign In — JustLynk</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#FFFFFF',
+        'on-accent': '#090909',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-tint': '#22C55E',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-tint': '#F59E0B',
+        'error': '#DC2626',
+        'on-error': '#FFFFFF',
+        'error-tint': '#EF4444',
+        'info': '#2563EB',
+        'on-info': '#FFFFFF',
+        'info-tint': '#3B82F6',
+        'neutral': '#52525B',
+        'on-neutral': '#FFFFFF',
+        'light-background': '#F8F9FA',
+        'light-on-background': '#09090B',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#09090B',
+        'light-surface-2': '#F1F3F5',
+        'light-surface-3': '#E9ECEF',
+        'light-surface-variant': '#F1F3F5',
+        'light-on-surface-variant': '#52525B',
+        'light-border': '#E4E4E7',
+        'light-outline': '#D4D4D8',
+        'light-text-muted': '#71717A',
+        'light-primary': '#18181B',
+        'light-on-primary': '#FFFFFF',
+        'light-secondary': '#E4E4E7',
+        'light-on-secondary': '#18181B',
+        'light-glass-surface': '#FFFFFF',
+        'light-glass-border': '#D4D4D8',
+        'dark-background': '#090909',
+        'dark-on-background': '#F5F5F5',
+        'dark-surface': '#111111',
+        'dark-on-surface': '#F5F5F5',
+        'dark-surface-2': '#191919',
+        'dark-surface-3': '#222222',
+        'dark-surface-variant': '#191919',
+        'dark-on-surface-variant': '#A1A1AA',
+        'dark-border': '#2B2B2B',
+        'dark-outline': '#2B2B2B',
+        'dark-text-muted': '#71717A',
+        'dark-primary': '#FFFFFF',
+        'dark-on-primary': '#090909',
+        'dark-secondary': '#222222',
+        'dark-on-secondary': '#F5F5F5',
+        'dark-glass-surface': '#191919',
+        'dark-glass-border': '#3F3F46',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'micro': '4px',
+        'compact': '8px',
+        'sm': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'section': '32px',
+      },
+      fontFamily: {
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '-0.1px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'press': '100ms',
+        'state-change': '150ms',
+        'sheet-enter': '250ms',
+        'sheet-exit': '180ms',
+      },
+      transitionDelay: {
+        'press': '0ms',
+        'state-change': '0ms',
+        'sheet-enter': '0ms',
+        'sheet-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'press': 'ease-out',
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'sheet-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'sheet-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-dark-background text-dark-on-background font-body antialiased selection:bg-dark-primary selection:text-dark-on-primary">
+
+  <main class="min-h-[884px] w-full max-w-[430px] mx-auto px-xl py-lg flex flex-col justify-between bg-dark-background relative" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Top Bar: Pre-Login Liquid Glass Server Pill -->
+    <header class="flex items-center justify-center pt-compact">
+      <a href="../server-selection/ServerSelection.html" aria-label="Current server: Official Cloud. Tap to switch server." class="inline-flex items-center gap-compact min-h-9 px-md py-micro rounded-full bg-dark-glass-surface/80 backdrop-blur-md border border-dark-glass-border hover:bg-dark-surface-2 active:scale-[0.98] transition duration-press ease-press focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+        <span class="w-2 h-2 rounded-full bg-success-tint shrink-0" aria-hidden="true"></span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface">Official Cloud</span>
+        <span class="w-px h-3 bg-dark-border" aria-hidden="true"></span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">Switch</span>
+        <span class="material-symbols-outlined text-body-md text-dark-on-surface-variant" aria-hidden="true">chevron_right</span>
+      </a>
+    </header>
+
+    <!-- Upper-Middle: Spacious Hero / Brand Section -->
+    <section aria-label="JustLynk overview" class="flex flex-col items-center text-center gap-lg my-auto py-xl">
+      <div class="w-16 h-16 rounded-xl bg-dark-glass-surface/80 backdrop-blur-md border border-dark-glass-border flex items-center justify-center shadow-sm">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" aria-hidden="true" class="text-dark-primary">
+          <rect x="3" y="3" width="8" height="8" rx="2" stroke="currentColor" stroke-width="1.75"></rect>
+          <rect x="13" y="13" width="8" height="8" rx="2" stroke="currentColor" stroke-width="1.75"></rect>
+          <path d="M11 7H15C16.1046 7 17 7.89543 17 9V13" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"></path>
+        </svg>
+      </div>
+
+      <div class="flex flex-col items-center gap-sm max-w-[320px]">
+        <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-dark-on-background tracking-tight">
+          Connect. Monitor. Control.
+        </h1>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">
+          Manage your IoT devices, variables, and real-time dashboards in one place.
+        </p>
+      </div>
+    </section>
+
+    <!-- Lower-Middle & Footer: OAuth Action Card + Legal Line -->
+    <div class="flex flex-col gap-lg pb-compact">
+
+      <!-- Authentication Action Card (Liquid Glass Panel) -->
+      <section aria-label="Sign in options" class="rounded-xl bg-dark-glass-surface/80 backdrop-blur-md border border-dark-glass-border p-lg flex flex-col gap-sm">
+
+        <!-- Primary Google OAuth Button -->
+        <!-- COMPONENT: button-primary -->
+        <button id="google-oauth-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full min-h-12 px-md py-sm rounded bg-dark-primary text-dark-on-primary font-label text-label-md inline-flex items-center justify-center gap-sm hover:opacity-90 active:scale-[0.98] transition duration-press ease-press focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" class="shrink-0">
+            <path d="M21.805 10.023H12.18v3.955h5.517c-.238 1.27-.956 2.346-2.036 3.068v2.548h3.296c1.928-1.775 3.04-4.39 3.04-7.482 0-.707-.064-1.39-.192-2.089Z"></path>
+            <path d="M12.18 22c2.754 0 5.063-.913 6.75-2.467l-3.296-2.548c-.913.612-2.08.974-3.454.974-2.656 0-4.906-1.793-5.71-4.205H3.063v2.63C4.742 19.72 8.194 22 12.18 22Z"></path>
+            <path d="M6.47 13.754A5.996 5.996 0 0 1 6.156 12c0-.608.106-1.198.314-1.754v-2.63H3.063A9.98 9.98 0 0 0 2 12c0 1.613.386 3.14 1.063 4.384l3.407-2.63Z"></path>
+            <path d="M12.18 6.041c1.497 0 2.842.515 3.9 1.526l2.926-2.926C17.239 2.996 14.93 2 12.18 2 8.194 2 4.742 4.28 3.063 7.616l3.407 2.63c.804-2.412 3.054-4.205 5.71-4.205Z"></path>
+          </svg>
+          <span>Continue with Google</span>
+        </button>
+
+        <!-- Secondary GitHub OAuth Button -->
+        <button id="github-oauth-btn" type="button" class="w-full min-h-12 px-md py-sm rounded bg-dark-surface/70 border border-dark-glass-border text-dark-on-surface font-label text-label-md inline-flex items-center justify-center gap-sm hover:bg-dark-surface-2 active:scale-[0.98] transition duration-press ease-press focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" class="shrink-0">
+            <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"></path>
+          </svg>
+          <span>Continue with GitHub</span>
+        </button>
+
+        <!-- Compact Muted Helper Note -->
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant text-center pt-micro">
+          New to JustLynk? Your account is created automatically on first sign-in.
+        </p>
+
+      </section>
+
+      <!-- Bottom Legal Footer -->
+      <footer class="text-center px-sm">
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">
+          By continuing, you agree to our
+          <a href="#terms" class="text-dark-on-surface hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary rounded-sm">Terms of Service</a>
+          and
+          <a href="#privacy" class="text-dark-on-surface hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary rounded-sm">Privacy Policy</a>.
+        </p>
+      </footer>
+
+    </div>
+
+  </main>
+
+  <script>
+    (function () {
+      const googleBtn = document.getElementById('google-oauth-btn');
+      const githubBtn = document.getElementById('github-oauth-btn');
+
+      if (googleBtn) {
+        googleBtn.addEventListener('click', function () {
+          const label = googleBtn.querySelector('span');
+          if (label) {
+            label.textContent = label.textContent === 'Continue with Google'
+              ? 'Opening Google Sign-In...'
+              : 'Continue with Google';
+          }
+        });
+      }
+
+      if (githubBtn) {
+        githubBtn.addEventListener('click', function () {
+          const label = githubBtn.querySelector('span');
+          if (label) {
+            label.textContent = label.textContent === 'Continue with GitHub'
+              ? 'Opening GitHub Sign-In...'
+              : 'Continue with GitHub';
+          }
+        });
+      }
+    })();
+  </script>
+
+
+
+</body></html>

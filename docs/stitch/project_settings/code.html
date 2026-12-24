@@ -1,0 +1,444 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project Settings — JustLynk</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#FFFFFF',
+        'on-accent': '#090909',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-tint': '#22C55E',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-tint': '#F59E0B',
+        'error': '#DC2626',
+        'on-error': '#FFFFFF',
+        'error-tint': '#EF4444',
+        'info': '#2563EB',
+        'on-info': '#FFFFFF',
+        'info-tint': '#3B82F6',
+        'neutral': '#52525B',
+        'on-neutral': '#FFFFFF',
+        'light-background': '#F8F9FA',
+        'light-on-background': '#09090B',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#09090B',
+        'light-surface-2': '#F1F3F5',
+        'light-surface-3': '#E9ECEF',
+        'light-surface-variant': '#F1F3F5',
+        'light-on-surface-variant': '#52525B',
+        'light-border': '#E4E4E7',
+        'light-outline': '#D4D4D8',
+        'light-text-muted': '#71717A',
+        'light-primary': '#18181B',
+        'light-on-primary': '#FFFFFF',
+        'light-secondary': '#E4E4E7',
+        'light-on-secondary': '#18181B',
+        'light-glass-surface': '#FFFFFF',
+        'light-glass-border': '#D4D4D8',
+        'dark-background': '#090909',
+        'dark-on-background': '#F5F5F5',
+        'dark-surface': '#111111',
+        'dark-on-surface': '#F5F5F5',
+        'dark-surface-2': '#191919',
+        'dark-surface-3': '#222222',
+        'dark-surface-variant': '#191919',
+        'dark-on-surface-variant': '#A1A1AA',
+        'dark-border': '#2B2B2B',
+        'dark-outline': '#2B2B2B',
+        'dark-text-muted': '#71717A',
+        'dark-primary': '#FFFFFF',
+        'dark-on-primary': '#090909',
+        'dark-secondary': '#222222',
+        'dark-on-secondary': '#F5F5F5',
+        'dark-glass-surface': '#191919',
+        'dark-glass-border': '#3F3F46',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'micro': '4px',
+        'compact': '8px',
+        'sm': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'section': '32px',
+      },
+      fontFamily: {
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '-0.1px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'press': '100ms',
+        'state-change': '150ms',
+        'sheet-enter': '250ms',
+        'sheet-exit': '180ms',
+      },
+      transitionDelay: {
+        'press': '0ms',
+        'state-change': '0ms',
+        'sheet-enter': '0ms',
+        'sheet-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'press': 'ease-out',
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'sheet-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'sheet-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-dark-background text-dark-on-background font-body antialiased selection:bg-dark-primary selection:text-dark-on-primary">
+
+  <div class="min-h-[884px] w-full max-w-[430px] mx-auto flex flex-col bg-dark-background relative" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Contextual Project Top Bar (Shell Parity) -->
+    <header class="sticky top-0 z-20 bg-dark-background/90 backdrop-blur-md border-b border-dark-border">
+      <div class="px-md pt-md pb-sm flex items-center justify-between gap-sm">
+        <div class="flex items-center gap-sm min-w-0">
+          <a href="#projects" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Back to Projects" class="shrink-0 inline-flex items-center justify-center w-10 h-10 rounded-full bg-dark-surface border border-dark-border text-dark-on-surface hover:bg-dark-surface-2 active:scale-[0.96] transition duration-press ease-press">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_back</span>
+          </a>
+
+          <div class="flex flex-col min-w-0">
+            <div class="flex items-center gap-compact">
+              <h1 id="header-project-title" data-design-text-token="title-md" class="font-title text-title-md text-dark-on-background truncate">Smart Greenhouse</h1>
+              <span class="w-2 h-2 rounded-full bg-success-tint shrink-0" aria-hidden="true"></span>
+            </div>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant tabular-nums">2 devices online · Live</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project Sub-Navigation Pill Tabs -->
+      <nav aria-label="Project sections" class="px-md pb-sm flex items-center gap-compact overflow-x-auto">
+        <a href="#dashboard" class="shrink-0 inline-flex items-center min-h-9 px-sm py-micro rounded-full bg-dark-surface border border-dark-border text-dark-on-surface-variant hover:bg-dark-surface-2 font-label text-label-sm transition duration-press ease-press">Dashboard</a>
+        <a href="#devices" class="shrink-0 inline-flex items-center min-h-9 px-sm py-micro rounded-full bg-dark-surface border border-dark-border text-dark-on-surface-variant hover:bg-dark-surface-2 font-label text-label-sm transition duration-press ease-press">Devices</a>
+        <a href="#variables" class="shrink-0 inline-flex items-center min-h-9 px-sm py-micro rounded-full bg-dark-surface border border-dark-border text-dark-on-surface-variant hover:bg-dark-surface-2 font-label text-label-sm transition duration-press ease-press">Variables</a>
+        <a href="#activity" class="shrink-0 inline-flex items-center min-h-9 px-sm py-micro rounded-full bg-dark-surface border border-dark-border text-dark-on-surface-variant hover:bg-dark-surface-2 font-label text-label-sm transition duration-press ease-press">Activity</a>
+        <a href="#automations" class="shrink-0 inline-flex items-center min-h-9 px-sm py-micro rounded-full bg-dark-surface border border-dark-border text-dark-on-surface-variant hover:bg-dark-surface-2 font-label text-label-sm transition duration-press ease-press">Automations</a>
+        <a href="#logs" class="shrink-0 inline-flex items-center min-h-9 px-sm py-micro rounded-full bg-dark-surface border border-dark-border text-dark-on-surface-variant hover:bg-dark-surface-2 font-label text-label-sm transition duration-press ease-press">Logs</a>
+        <a href="#settings" aria-current="page" class="shrink-0 inline-flex items-center min-h-9 px-sm py-micro rounded-full bg-dark-primary text-dark-on-primary font-label text-label-sm">Settings</a>
+      </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-md py-md flex flex-col gap-md">
+
+      <!-- Toast Feedback -->
+      <div id="settings-toast" hidden role="status" class="px-md py-compact rounded bg-dark-glass-surface/90 backdrop-blur-md border border-dark-glass-border flex items-center justify-between gap-sm">
+        <span id="settings-toast-text" data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface">Settings saved</span>
+        <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-success-tint">OK</span>
+      </div>
+
+      <!-- 1. General Info -->
+      <section aria-labelledby="section-general" class="p-md rounded-md bg-dark-glass-surface/80 backdrop-blur-md border border-dark-glass-border flex flex-col gap-md">
+        <h2 id="section-general" data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">General Info</h2>
+
+        <div class="flex flex-col gap-sm">
+          <label class="flex flex-col gap-micro">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-dark-on-surface">Project Name</span>
+            <input id="project-name-input" type="text" value="Smart Greenhouse" class="w-full min-h-11 px-sm rounded bg-dark-surface border border-dark-border text-dark-on-surface font-body text-body-md focus:border-dark-primary focus:ring-0">
+          </label>
+
+          <label class="flex flex-col gap-micro">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-dark-on-surface">Description</span>
+            <textarea id="project-desc-input" rows="2" class="w-full p-sm rounded bg-dark-surface border border-dark-border text-dark-on-surface font-body text-body-md focus:border-dark-primary focus:ring-0 resize-none">Automated hydroponic &amp; soil monitoring setup</textarea>
+          </label>
+
+          <div class="flex flex-col gap-micro">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-dark-on-surface">Project ID</span>
+            <div class="flex items-center justify-between gap-sm px-sm min-h-11 rounded bg-dark-surface border border-dark-border">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant">prj_7k29xm</span>
+              <button id="copy-project-id" type="button" aria-label="Copy project ID prj_7k29xm" class="inline-flex items-center gap-micro px-compact py-micro rounded text-dark-on-surface-variant hover:text-dark-on-surface hover:bg-dark-surface-2 font-label text-label-sm">
+                <span class="material-symbols-outlined text-[15px]" aria-hidden="true">content_copy</span>
+                <span>Copy</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <button id="save-general-btn" type="button" class="w-full min-h-11 px-md rounded bg-dark-primary text-dark-on-primary font-label text-label-md hover:opacity-90 active:scale-[0.98] transition duration-press ease-press">Save Changes</button>
+      </section>
+
+      <!-- 2. Project Credentials & Access -->
+      <section aria-labelledby="section-credentials" class="p-md rounded-md bg-dark-glass-surface/80 backdrop-blur-md border border-dark-glass-border flex flex-col gap-sm">
+        <div class="flex items-center justify-between gap-sm">
+          <h2 id="section-credentials" data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Project Credentials &amp; Access</h2>
+        </div>
+
+        <div class="p-sm rounded bg-dark-surface border border-dark-border flex flex-col gap-compact">
+          <div class="flex items-center justify-between gap-sm flex-wrap">
+            <span id="active-key-display" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface">jk_live_••••8f3a</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant px-compact py-micro rounded-full bg-dark-surface-2 border border-dark-border">Telemetry &amp; Commands</span>
+          </div>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Secrets are only revealed once upon generation.</p>
+        </div>
+
+        <!-- One-time rotated key reveal -->
+        <div id="rotated-key-callout" hidden class="p-sm rounded bg-dark-surface border border-dark-primary flex items-center justify-between gap-sm">
+          <span id="rotated-key-value" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface truncate">jk_live_94b1e0c2a77d4e12</span>
+          <button id="copy-rotated-key" type="button" class="shrink-0 inline-flex items-center gap-micro min-h-8 px-sm rounded bg-dark-primary text-dark-on-primary font-label text-label-sm">
+            <span class="material-symbols-outlined text-[14px]" aria-hidden="true">content_copy</span>
+            <span>Copy</span>
+          </button>
+        </div>
+
+        <div class="flex items-center gap-compact">
+          <button id="rotate-key-btn" type="button" class="flex-1 inline-flex items-center justify-center gap-micro min-h-11 px-sm rounded bg-dark-surface-2 border border-dark-border text-dark-on-surface hover:bg-dark-surface-3 font-label text-label-md transition duration-press ease-press">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">refresh</span>
+            <span>Rotate Credential</span>
+          </button>
+          <button id="revoke-key-btn" type="button" class="inline-flex items-center justify-center gap-micro min-h-11 px-md rounded bg-dark-surface border border-error text-error-tint hover:bg-dark-surface-2 font-label text-label-md transition duration-press ease-press">Revoke</button>
+        </div>
+      </section>
+
+      <!-- 3. Device & Protocol Preferences -->
+      <section aria-labelledby="section-protocols" class="p-md rounded-md bg-dark-glass-surface/80 backdrop-blur-md border border-dark-glass-border flex flex-col gap-md">
+        <h2 id="section-protocols" data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Device &amp; Protocol Preferences</h2>
+
+        <div class="flex flex-col gap-sm">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-dark-on-surface-variant">Allowed Protocol Adapters</span>
+
+          <!-- MQTT Toggle -->
+          <div class="flex items-center justify-between gap-sm py-micro">
+            <div class="flex flex-col">
+              <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface">MQTT</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Pub/Sub telemetry &amp; low-latency commands</span>
+            </div>
+            <button type="button" role="switch" aria-checked="true" aria-label="Toggle MQTT adapter" class="protocol-toggle shrink-0 w-12 h-7 rounded-full bg-dark-primary p-1 flex items-center justify-end transition duration-state-change ease-state-change">
+              <span class="w-5 h-5 rounded-full bg-dark-on-primary block"></span>
+            </button>
+          </div>
+
+          <!-- HTTP Toggle -->
+          <div class="flex items-center justify-between gap-sm py-micro border-t border-dark-border pt-sm">
+            <div class="flex flex-col">
+              <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface">HTTP</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">REST ingestion for periodic sensor bursts</span>
+            </div>
+            <button type="button" role="switch" aria-checked="true" aria-label="Toggle HTTP adapter" class="protocol-toggle shrink-0 w-12 h-7 rounded-full bg-dark-primary p-1 flex items-center justify-end transition duration-state-change ease-state-change">
+              <span class="w-5 h-5 rounded-full bg-dark-on-primary block"></span>
+            </button>
+          </div>
+
+          <!-- WebSocket Toggle -->
+          <div class="flex items-center justify-between gap-sm py-micro border-t border-dark-border pt-sm">
+            <div class="flex flex-col">
+              <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface">WebSocket</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Persistent bidirectional stream</span>
+            </div>
+            <button type="button" role="switch" aria-checked="true" aria-label="Toggle WebSocket adapter" class="protocol-toggle shrink-0 w-12 h-7 rounded-full bg-dark-primary p-1 flex items-center justify-end transition duration-state-change ease-state-change">
+              <span class="w-5 h-5 rounded-full bg-dark-on-primary block"></span>
+            </button>
+          </div>
+        </div>
+
+        <label class="flex flex-col gap-micro pt-sm border-t border-dark-border">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-dark-on-surface">Offline Timeout Threshold</span>
+          <select id="timeout-select" class="w-full min-h-11 px-sm rounded bg-dark-surface border border-dark-border text-dark-on-surface font-body text-body-md focus:border-dark-primary focus:ring-0">
+            <option value="30">30 seconds</option>
+            <option value="60" selected>60 seconds</option>
+            <option value="120">2 minutes</option>
+            <option value="300">5 minutes</option>
+          </select>
+        </label>
+      </section>
+
+      <!-- 4. Danger Zone -->
+      <section aria-labelledby="section-danger" class="p-md rounded-md bg-dark-glass-surface/80 backdrop-blur-md border border-error/60 flex flex-col gap-sm">
+        <h2 id="section-danger" data-design-text-token="title-md" class="font-title text-title-md text-error-tint">Danger Zone</h2>
+
+        <div class="flex flex-col gap-sm">
+          <div class="flex flex-col gap-micro">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-dark-on-surface">Delete Project</span>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Permanently removes devices, variables, dashboards, and logs</p>
+          </div>
+
+          <button id="delete-project-btn" type="button" class="w-full inline-flex items-center justify-center gap-micro min-h-11 px-md rounded bg-error text-on-error font-label text-label-md hover:opacity-90 active:scale-[0.98] transition duration-press ease-press">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">delete_forever</span>
+            <span>Delete Project</span>
+          </button>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Destructive Confirmation Dialog (Liquid Glass) -->
+    <div id="confirm-modal" hidden role="dialog" aria-modal="true" aria-labelledby="confirm-title" class="fixed inset-0 z-40 flex items-center justify-center px-md bg-dark-background/80 backdrop-blur-sm">
+      <div class="w-full max-w-[360px] p-md rounded-lg bg-dark-glass-surface/95 backdrop-blur-md border border-dark-glass-border flex flex-col gap-md">
+        <div class="flex flex-col gap-compact">
+          <h2 id="confirm-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface">Confirm Action</h2>
+          <p id="confirm-message" data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">This action cannot be undone.</p>
+        </div>
+
+        <div class="flex items-center gap-compact">
+          <button id="confirm-cancel-btn" type="button" class="flex-1 min-h-11 px-md rounded bg-dark-surface border border-dark-border text-dark-on-surface font-label text-label-md">Cancel</button>
+          <button id="confirm-action-btn" type="button" class="flex-1 min-h-11 px-md rounded bg-error text-on-error font-label text-label-md">Confirm</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    (function () {
+      const toast = document.getElementById('settings-toast');
+      const toastText = document.getElementById('settings-toast-text');
+      const headerTitle = document.getElementById('header-project-title');
+      const nameInput = document.getElementById('project-name-input');
+      const rotatedCallout = document.getElementById('rotated-key-callout');
+      const rotatedValue = document.getElementById('rotated-key-value');
+      const activeKeyDisplay = document.getElementById('active-key-display');
+
+      const confirmModal = document.getElementById('confirm-modal');
+      const confirmTitle = document.getElementById('confirm-title');
+      const confirmMessage = document.getElementById('confirm-message');
+      const confirmActionBtn = document.getElementById('confirm-action-btn');
+
+      let pendingAction = null;
+      let toastTimer = null;
+
+      function showToast(msg) {
+        toastText.textContent = msg;
+        toast.hidden = false;
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => { toast.hidden = true; }, 2400);
+      }
+
+      document.getElementById('copy-project-id').addEventListener('click', () => {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText('prj_7k29xm').catch(() => {});
+        }
+        showToast('Copied prj_7k29xm');
+      });
+
+      document.getElementById('save-general-btn').addEventListener('click', () => {
+        const val = nameInput.value.trim();
+        if (val) headerTitle.textContent = val;
+        showToast('Project info updated');
+      });
+
+      document.getElementById('rotate-key-btn').addEventListener('click', () => {
+        const suffix = Math.random().toString(16).slice(2, 6);
+        const secret = `jk_live_94b1e0c2a77d${suffix}`;
+        rotatedValue.textContent = secret;
+        rotatedCallout.hidden = false;
+        activeKeyDisplay.textContent = `jk_live_••••${suffix}`;
+        showToast('New credential generated');
+      });
+
+      document.getElementById('copy-rotated-key').addEventListener('click', () => {
+        const secret = rotatedValue.textContent;
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(secret).catch(() => {});
+        }
+        showToast('Copied project secret');
+      });
+
+      document.querySelectorAll('.protocol-toggle').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const isOn = btn.getAttribute('aria-checked') === 'true';
+          const next = !isOn;
+          btn.setAttribute('aria-checked', next ? 'true' : 'false');
+          const knob = btn.querySelector('span');
+          if (next) {
+            btn.className = 'protocol-toggle shrink-0 w-12 h-7 rounded-full bg-dark-primary p-1 flex items-center justify-end transition duration-state-change ease-state-change';
+            knob.className = 'w-5 h-5 rounded-full bg-dark-on-primary block';
+          } else {
+            btn.className = 'protocol-toggle shrink-0 w-12 h-7 rounded-full bg-dark-surface-2 border border-dark-border p-1 flex items-center justify-start transition duration-state-change ease-state-change';
+            knob.className = 'w-5 h-5 rounded-full bg-dark-on-surface-variant block';
+          }
+        });
+      });
+
+      document.getElementById('timeout-select').addEventListener('change', (e) => {
+        showToast(`Offline timeout: ${e.target.options[e.target.selectedIndex].text}`);
+      });
+
+      document.getElementById('revoke-key-btn').addEventListener('click', () => {
+        confirmTitle.textContent = 'Revoke Credential?';
+        confirmMessage.textContent = 'Connected devices using jk_live_••••8f3a will immediately lose telemetry and command access.';
+        confirmActionBtn.textContent = 'Revoke Key';
+        pendingAction = () => {
+          activeKeyDisplay.textContent = 'Revoked';
+          rotatedCallout.hidden = true;
+          showToast('Credential revoked');
+        };
+        confirmModal.hidden = false;
+      });
+
+      document.getElementById('delete-project-btn').addEventListener('click', () => {
+        confirmTitle.textContent = 'Delete Smart Greenhouse?';
+        confirmMessage.textContent = 'This permanently removes all devices, variables, dashboards, and logs. This cannot be undone.';
+        confirmActionBtn.textContent = 'Delete Project';
+        pendingAction = () => {
+          showToast('Project scheduled for deletion');
+        };
+        confirmModal.hidden = false;
+      });
+
+      document.getElementById('confirm-cancel-btn').addEventListener('click', () => {
+        pendingAction = null;
+        confirmModal.hidden = true;
+      });
+
+      confirmActionBtn.addEventListener('click', () => {
+        if (pendingAction) pendingAction();
+        pendingAction = null;
+        confirmModal.hidden = true;
+      });
+    })();
+  </script>
+
+
+</body></html>

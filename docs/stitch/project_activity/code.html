@@ -1,0 +1,336 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project Activity — JustLynk</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#FFFFFF',
+        'on-accent': '#090909',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-tint': '#22C55E',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-tint': '#F59E0B',
+        'error': '#DC2626',
+        'on-error': '#FFFFFF',
+        'error-tint': '#EF4444',
+        'info': '#2563EB',
+        'on-info': '#FFFFFF',
+        'info-tint': '#3B82F6',
+        'neutral': '#52525B',
+        'on-neutral': '#FFFFFF',
+        'light-background': '#F8F9FA',
+        'light-on-background': '#09090B',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#09090B',
+        'light-surface-2': '#F1F3F5',
+        'light-surface-3': '#E9ECEF',
+        'light-surface-variant': '#F1F3F5',
+        'light-on-surface-variant': '#52525B',
+        'light-border': '#E4E4E7',
+        'light-outline': '#D4D4D8',
+        'light-text-muted': '#71717A',
+        'light-primary': '#18181B',
+        'light-on-primary': '#FFFFFF',
+        'light-secondary': '#E4E4E7',
+        'light-on-secondary': '#18181B',
+        'light-glass-surface': '#FFFFFF',
+        'light-glass-border': '#D4D4D8',
+        'dark-background': '#090909',
+        'dark-on-background': '#F5F5F5',
+        'dark-surface': '#111111',
+        'dark-on-surface': '#F5F5F5',
+        'dark-surface-2': '#191919',
+        'dark-surface-3': '#222222',
+        'dark-surface-variant': '#191919',
+        'dark-on-surface-variant': '#A1A1AA',
+        'dark-border': '#2B2B2B',
+        'dark-outline': '#2B2B2B',
+        'dark-text-muted': '#71717A',
+        'dark-primary': '#FFFFFF',
+        'dark-on-primary': '#090909',
+        'dark-secondary': '#222222',
+        'dark-on-secondary': '#F5F5F5',
+        'dark-glass-surface': '#191919',
+        'dark-glass-border': '#3F3F46',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'micro': '4px',
+        'compact': '8px',
+        'sm': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'section': '32px',
+      },
+      fontFamily: {
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '-0.1px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'press': '100ms',
+        'state-change': '150ms',
+        'sheet-enter': '250ms',
+        'sheet-exit': '180ms',
+      },
+      transitionDelay: {
+        'press': '0ms',
+        'state-change': '0ms',
+        'sheet-enter': '0ms',
+        'sheet-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'press': 'ease-out',
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'sheet-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'sheet-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-dark-background text-dark-on-background font-body antialiased selection:bg-dark-primary selection:text-dark-on-primary">
+
+  <div class="min-h-[884px] w-full max-w-[430px] mx-auto flex flex-col bg-dark-background relative" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Contextual Project Top Bar (Shell Parity with Project Dashboard) -->
+    <header class="sticky top-0 z-20 bg-dark-background/90 backdrop-blur-md border-b border-dark-border">
+      <div class="px-md pt-md pb-sm flex items-center justify-between gap-sm">
+        <div class="flex items-center gap-sm min-w-0">
+          <a href="#projects" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Back to Projects" class="shrink-0 inline-flex items-center justify-center w-10 h-10 rounded-full bg-dark-surface border border-dark-border text-dark-on-surface hover:bg-dark-surface-2 active:scale-[0.96] transition duration-press ease-press">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_back</span>
+          </a>
+
+          <div class="flex flex-col min-w-0">
+            <div class="flex items-center gap-compact">
+              <h1 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-background truncate">Smart Greenhouse</h1>
+              <span class="w-2 h-2 rounded-full bg-success-tint shrink-0" aria-hidden="true"></span>
+            </div>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant tabular-nums">2 devices online · Live</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project Sub-Navigation Pill Tabs -->
+      <nav aria-label="Project sections" class="px-md pb-sm flex items-center gap-compact overflow-x-auto">
+        <a href="#dashboard" class="shrink-0 inline-flex items-center min-h-9 px-sm py-micro rounded-full bg-dark-surface border border-dark-border text-dark-on-surface-variant hover:bg-dark-surface-2 font-label text-label-sm transition duration-press ease-press">Dashboard</a>
+        <a href="#devices" class="shrink-0 inline-flex items-center min-h-9 px-sm py-micro rounded-full bg-dark-surface border border-dark-border text-dark-on-surface-variant hover:bg-dark-surface-2 font-label text-label-sm transition duration-press ease-press">Devices</a>
+        <a href="#variables" class="shrink-0 inline-flex items-center min-h-9 px-sm py-micro rounded-full bg-dark-surface border border-dark-border text-dark-on-surface-variant hover:bg-dark-surface-2 font-label text-label-sm transition duration-press ease-press">Variables</a>
+        <a href="#activity" aria-current="page" class="shrink-0 inline-flex items-center min-h-9 px-sm py-micro rounded-full bg-dark-primary text-dark-on-primary font-label text-label-sm">Activity</a>
+        <a href="#automations" class="shrink-0 inline-flex items-center min-h-9 px-sm py-micro rounded-full bg-dark-surface border border-dark-border text-dark-on-surface-variant hover:bg-dark-surface-2 font-label text-label-sm transition duration-press ease-press">Automations</a>
+        <a href="#logs" class="shrink-0 inline-flex items-center min-h-9 px-sm py-micro rounded-full bg-dark-surface border border-dark-border text-dark-on-surface-variant hover:bg-dark-surface-2 font-label text-label-sm transition duration-press ease-press">Logs</a>
+        <a href="#settings" class="shrink-0 inline-flex items-center min-h-9 px-sm py-micro rounded-full bg-dark-surface border border-dark-border text-dark-on-surface-variant hover:bg-dark-surface-2 font-label text-label-sm transition duration-press ease-press">Settings</a>
+      </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-md py-md flex flex-col gap-lg">
+
+      <!-- Time Range Selector -->
+      <section aria-label="Timeframe filter" class="flex items-center justify-between gap-sm">
+        <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-background">Project Activity</h2>
+        <div class="inline-grid grid-cols-3 gap-micro p-micro rounded bg-dark-surface border border-dark-border" role="group" aria-label="Activity time range">
+          <button type="button" data-tf="24H" class="tf-btn min-h-8 px-sm rounded-sm bg-dark-primary text-dark-on-primary font-mono text-mono-sm">24H</button>
+          <button type="button" data-tf="7D" class="tf-btn min-h-8 px-sm rounded-sm text-dark-on-surface-variant hover:text-dark-on-surface font-mono text-mono-sm">7D</button>
+          <button type="button" data-tf="30D" class="tf-btn min-h-8 px-sm rounded-sm text-dark-on-surface-variant hover:text-dark-on-surface font-mono text-mono-sm">30D</button>
+        </div>
+      </section>
+
+      <!-- 2x2 Project Activity Summary Grid -->
+      <section aria-label="Activity summary metrics" class="grid grid-cols-2 gap-sm items-stretch">
+        <article data-component-id="card-metric-2x2" data-component-type="card" data-component-variant="elevated" class="h-full p-md rounded-md bg-dark-surface border border-dark-border flex flex-col justify-between gap-compact">
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Telemetry Received</span>
+          <div class="flex items-baseline gap-micro">
+            <p id="metric-msgs" data-design-text-token="mono-lg" class="font-mono text-mono-lg text-dark-on-surface tabular-nums">14.2k</p>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">msgs</span>
+          </div>
+        </article>
+
+        <article data-component-id="card-metric-2x2" data-component-type="card" data-component-variant="elevated" class="h-full p-md rounded-md bg-dark-surface border border-dark-border flex flex-col justify-between gap-compact">
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Commands Sent</span>
+          <div class="flex items-baseline gap-micro">
+            <p id="metric-cmds" data-design-text-token="mono-lg" class="font-mono text-mono-lg text-dark-on-surface tabular-nums">86</p>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">cmds</span>
+          </div>
+        </article>
+
+        <article data-component-id="card-metric-2x2" data-component-type="card" data-component-variant="elevated" class="h-full p-md rounded-md bg-dark-surface border border-dark-border flex flex-col justify-between gap-compact">
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Active Devices</span>
+          <div class="flex items-baseline gap-micro">
+            <p data-design-text-token="mono-lg" class="font-mono text-mono-lg text-dark-on-surface tabular-nums">2 / 3</p>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">online</span>
+          </div>
+        </article>
+
+        <article data-component-id="card-metric-2x2" data-component-type="card" data-component-variant="elevated" class="h-full p-md rounded-md bg-dark-surface border border-dark-border flex flex-col justify-between gap-compact">
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Protocol Split</span>
+          <div class="flex flex-wrap items-center gap-micro">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface px-compact py-micro rounded bg-dark-surface-2 border border-dark-border tabular-nums">MQTT 82%</span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant px-compact py-micro rounded bg-dark-surface-2 border border-dark-border tabular-nums">HTTP 18%</span>
+          </div>
+        </article>
+      </section>
+
+      <!-- Telemetry Traffic Chart -->
+      <section aria-label="Telemetry traffic chart" class="p-md rounded-md bg-dark-surface border border-dark-border flex flex-col gap-sm">
+        <div class="flex items-center justify-between gap-sm">
+          <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Telemetry Traffic</h3>
+          <span id="traffic-peak-label" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant tabular-nums">Peak 940 msg/h</span>
+        </div>
+
+        <svg id="traffic-chart" viewBox="0 0 320 96" class="w-full h-24" aria-label="Telemetry volume bar chart">
+          <line x1="0" y1="32" x2="320" y2="32" stroke="#2B2B2B" stroke-width="1" stroke-dasharray="3 3"></line>
+          <line x1="0" y1="64" x2="320" y2="64" stroke="#2B2B2B" stroke-width="1" stroke-dasharray="3 3"></line>
+          <rect x="8" y="48" width="18" height="44" rx="3" fill="#3F3F46"></rect>
+          <rect x="34" y="36" width="18" height="56" rx="3" fill="#52525B"></rect>
+          <rect x="60" y="42" width="18" height="50" rx="3" fill="#52525B"></rect>
+          <rect x="86" y="24" width="18" height="68" rx="3" fill="#A1A1AA"></rect>
+          <rect x="112" y="18" width="18" height="74" rx="3" fill="#FFFFFF"></rect>
+          <rect x="138" y="28" width="18" height="64" rx="3" fill="#A1A1AA"></rect>
+          <rect x="164" y="38" width="18" height="54" rx="3" fill="#71717A"></rect>
+          <rect x="190" y="22" width="18" height="70" rx="3" fill="#D4D4D8"></rect>
+          <rect x="216" y="14" width="18" height="78" rx="3" fill="#FFFFFF"></rect>
+          <rect x="242" y="26" width="18" height="66" rx="3" fill="#A1A1AA"></rect>
+          <rect x="268" y="32" width="18" height="60" rx="3" fill="#71717A"></rect>
+          <rect x="294" y="20" width="18" height="72" rx="3" fill="#D4D4D8"></rect>
+        </svg>
+
+        <div class="flex items-center justify-between">
+          <span id="chart-start-label" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant tabular-nums">24h ago</span>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant tabular-nums">Now</span>
+        </div>
+      </section>
+
+      <!-- Recent Activity Timeline -->
+      <section aria-label="Recent activity timeline" class="p-md rounded-md bg-dark-surface border border-dark-border flex flex-col gap-md">
+        <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Recent Activity</h3>
+
+        <ul class="flex flex-col gap-sm">
+          <li class="flex items-start justify-between gap-sm pb-sm border-b border-dark-border">
+            <div class="flex items-start gap-compact min-w-0">
+              <span class="w-2 h-2 rounded-full bg-success-tint mt-1.5 shrink-0" aria-hidden="true"></span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface">ESP32-Greenhouse-01 connected via MQTT</span>
+            </div>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant tabular-nums shrink-0">2m ago</span>
+          </li>
+
+          <li class="flex items-start justify-between gap-sm pb-sm border-b border-dark-border">
+            <div class="flex items-start gap-compact min-w-0">
+              <span class="w-2 h-2 rounded-full bg-dark-primary mt-1.5 shrink-0" aria-hidden="true"></span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface">Command sent: pump_status → ON</span>
+            </div>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant tabular-nums shrink-0">14m ago</span>
+          </li>
+
+          <li class="flex items-start justify-between gap-sm pb-sm border-b border-dark-border">
+            <div class="flex items-start gap-compact min-w-0">
+              <span class="w-2 h-2 rounded-full bg-warning-tint mt-1.5 shrink-0" aria-hidden="true"></span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface">Automation &#39;High Temp Alert&#39; triggered</span>
+            </div>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant tabular-nums shrink-0">1h ago</span>
+          </li>
+
+          <li class="flex items-start justify-between gap-sm">
+            <div class="flex items-start gap-compact min-w-0">
+              <span class="w-2 h-2 rounded-full bg-error-tint mt-1.5 shrink-0" aria-hidden="true"></span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">ESP8266-PumpNode disconnected</span>
+            </div>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant tabular-nums shrink-0">3h ago</span>
+          </li>
+        </ul>
+
+        <a href="#event-logs" class="inline-flex items-center justify-between min-h-10 pt-compact border-t border-dark-border text-dark-primary hover:opacity-80 font-label text-label-md transition duration-press ease-press">
+          <span>View full Event Logs</span>
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+        </a>
+      </section>
+
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      const timeframes = {
+        '24H': { msgs: '14.2k', cmds: '86', peak: 'Peak 940 msg/h', start: '24h ago' },
+        '7D': { msgs: '98.4k', cmds: '512', peak: 'Peak 16.4k msg/d', start: '7d ago' },
+        '30D': { msgs: '412.8k', cmds: '2,140', peak: 'Peak 18.9k msg/d', start: '30d ago' }
+      };
+
+      const tfButtons = document.querySelectorAll('.tf-btn');
+      const msgsEl = document.getElementById('metric-msgs');
+      const cmdsEl = document.getElementById('metric-cmds');
+      const peakEl = document.getElementById('traffic-peak-label');
+      const startEl = document.getElementById('chart-start-label');
+
+      tfButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const tf = btn.getAttribute('data-tf');
+          const d = timeframes[tf];
+          if (!d) return;
+
+          tfButtons.forEach(function (b) {
+            b.classList.remove('bg-dark-primary', 'text-dark-on-primary');
+            b.classList.add('text-dark-on-surface-variant');
+          });
+          btn.classList.add('bg-dark-primary', 'text-dark-on-primary');
+          btn.classList.remove('text-dark-on-surface-variant');
+
+          msgsEl.textContent = d.msgs;
+          cmdsEl.textContent = d.cmds;
+          peakEl.textContent = d.peak;
+          startEl.textContent = d.start;
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

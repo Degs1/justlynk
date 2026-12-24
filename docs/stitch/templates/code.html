@@ -1,0 +1,453 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Templates — JustLynk</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#FFFFFF',
+        'on-accent': '#090909',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-tint': '#22C55E',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-tint': '#F59E0B',
+        'error': '#DC2626',
+        'on-error': '#FFFFFF',
+        'error-tint': '#EF4444',
+        'info': '#2563EB',
+        'on-info': '#FFFFFF',
+        'info-tint': '#3B82F6',
+        'neutral': '#52525B',
+        'on-neutral': '#FFFFFF',
+        'light-background': '#F8F9FA',
+        'light-on-background': '#09090B',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#09090B',
+        'light-surface-2': '#F1F3F5',
+        'light-surface-3': '#E9ECEF',
+        'light-surface-variant': '#F1F3F5',
+        'light-on-surface-variant': '#52525B',
+        'light-border': '#E4E4E7',
+        'light-outline': '#D4D4D8',
+        'light-text-muted': '#71717A',
+        'light-primary': '#18181B',
+        'light-on-primary': '#FFFFFF',
+        'light-secondary': '#E4E4E7',
+        'light-on-secondary': '#18181B',
+        'light-glass-surface': '#FFFFFF',
+        'light-glass-border': '#D4D4D8',
+        'dark-background': '#090909',
+        'dark-on-background': '#F5F5F5',
+        'dark-surface': '#111111',
+        'dark-on-surface': '#F5F5F5',
+        'dark-surface-2': '#191919',
+        'dark-surface-3': '#222222',
+        'dark-surface-variant': '#191919',
+        'dark-on-surface-variant': '#A1A1AA',
+        'dark-border': '#2B2B2B',
+        'dark-outline': '#2B2B2B',
+        'dark-text-muted': '#71717A',
+        'dark-primary': '#FFFFFF',
+        'dark-on-primary': '#090909',
+        'dark-secondary': '#222222',
+        'dark-on-secondary': '#F5F5F5',
+        'dark-glass-surface': '#191919',
+        'dark-glass-border': '#3F3F46',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'micro': '4px',
+        'compact': '8px',
+        'sm': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'section': '32px',
+      },
+      fontFamily: {
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '-0.1px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'press': '100ms',
+        'state-change': '150ms',
+        'sheet-enter': '250ms',
+        'sheet-exit': '180ms',
+      },
+      transitionDelay: {
+        'press': '0ms',
+        'state-change': '0ms',
+        'sheet-enter': '0ms',
+        'sheet-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'press': 'ease-out',
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'sheet-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'sheet-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-dark-background text-dark-on-background font-body antialiased selection:bg-dark-primary selection:text-dark-on-primary">
+
+  <div class="min-h-[884px] w-full max-w-[430px] mx-auto flex flex-col bg-dark-background relative" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Top App Header (Shell Parity with Live & Projects) -->
+    <header class="sticky top-0 z-20 px-md pt-md pb-sm bg-dark-background/90 backdrop-blur-md flex items-center justify-between gap-sm">
+      <div class="flex items-center gap-compact">
+        <div class="w-8 h-8 rounded bg-dark-surface-2 border border-dark-border flex items-center justify-center">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true" class="text-dark-primary">
+            <rect x="3" y="3" width="8" height="8" rx="2" stroke="currentColor" stroke-width="2"></rect>
+            <rect x="13" y="13" width="8" height="8" rx="2" stroke="currentColor" stroke-width="2"></rect>
+            <path d="M11 7H15C16.1046 7 17 7.89543 17 9V13" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+          </svg>
+        </div>
+        <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-background tracking-tight">JustLynk</span>
+      </div>
+
+      <div class="flex items-center gap-compact">
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Notifications" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full bg-dark-surface border border-dark-border text-dark-on-surface hover:bg-dark-surface-2 active:scale-[0.96] transition duration-press ease-press focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">notifications</span>
+          <span class="absolute top-2.5 right-2.5 w-2 h-2 rounded-full bg-success-tint" aria-hidden="true"></span>
+        </button>
+
+        <button type="button" aria-label="User profile" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-dark-surface-2 border border-dark-border text-dark-on-surface hover:bg-dark-surface-3 active:scale-[0.96] transition duration-press ease-press focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-dark-on-surface">AK</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-md pt-compact pb-section flex flex-col gap-md mb-section">
+
+      <!-- Toast Feedback -->
+      <div id="templates-toast" hidden role="status" class="px-md py-compact rounded bg-dark-glass-surface/90 backdrop-blur-md border border-dark-glass-border flex items-center justify-between gap-sm">
+        <span id="templates-toast-text" data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface">Project created</span>
+        <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-success-tint">OK</span>
+      </div>
+
+      <!-- Page Header -->
+      <section aria-label="Templates header" class="flex flex-col gap-micro">
+        <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-dark-on-background">Templates</h1>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Start faster with pre-configured dashboards</p>
+      </section>
+
+      <!-- Search & Category Filter Chips -->
+      <section aria-label="Search and filter templates" class="flex flex-col gap-sm">
+        <div class="relative">
+          <span class="material-symbols-outlined text-[18px] text-dark-on-surface-variant absolute left-sm top-1/2 -translate-y-1/2 pointer-events-none" aria-hidden="true">search</span>
+          <input id="template-search" type="search" placeholder="Search templates, sensors, ESP32..." aria-label="Search templates" class="w-full min-h-11 pl-10 pr-sm rounded bg-dark-surface border border-dark-border text-dark-on-surface placeholder:text-dark-on-surface-variant font-body text-body-md focus:border-dark-primary focus:ring-0">
+        </div>
+
+        <div role="group" aria-label="Filter by category" class="flex items-center gap-compact overflow-x-auto pb-micro">
+          <button type="button" data-category="All" aria-pressed="true" class="cat-chip shrink-0 inline-flex items-center min-h-9 px-sm rounded-full bg-dark-primary text-dark-on-primary font-label text-label-sm transition duration-press ease-press">All</button>
+          <button type="button" data-category="Smart Home" aria-pressed="false" class="cat-chip shrink-0 inline-flex items-center min-h-9 px-sm rounded-full bg-dark-surface border border-dark-border text-dark-on-surface-variant hover:bg-dark-surface-2 font-label text-label-sm transition duration-press ease-press">Smart Home</button>
+          <button type="button" data-category="Agriculture" aria-pressed="false" class="cat-chip shrink-0 inline-flex items-center min-h-9 px-sm rounded-full bg-dark-surface border border-dark-border text-dark-on-surface-variant hover:bg-dark-surface-2 font-label text-label-sm transition duration-press ease-press">Agriculture</button>
+          <button type="button" data-category="Energy" aria-pressed="false" class="cat-chip shrink-0 inline-flex items-center min-h-9 px-sm rounded-full bg-dark-surface border border-dark-border text-dark-on-surface-variant hover:bg-dark-surface-2 font-label text-label-sm transition duration-press ease-press">Energy</button>
+          <button type="button" data-category="Robotics" aria-pressed="false" class="cat-chip shrink-0 inline-flex items-center min-h-9 px-sm rounded-full bg-dark-surface border border-dark-border text-dark-on-surface-variant hover:bg-dark-surface-2 font-label text-label-sm transition duration-press ease-press">Robotics</button>
+          <button type="button" data-category="Monitoring" aria-pressed="false" class="cat-chip shrink-0 inline-flex items-center min-h-9 px-sm rounded-full bg-dark-surface border border-dark-border text-dark-on-surface-variant hover:bg-dark-surface-2 font-label text-label-sm transition duration-press ease-press">Monitoring</button>
+        </div>
+      </section>
+
+      <!-- Featured Template Card -->
+      <article data-category="Agriculture" data-search="smart greenhouse kit esp32 agriculture temperature soil moisture pump" data-tpl-title="Smart Greenhouse Kit" data-tpl-desc="Complete greenhouse telemetry and automated irrigation kit for ESP32." data-tpl-widgets="Temperature, Soil Gauge, Water Pump Switch, Grow Light LED, Climate Chart, Mode Label" data-tpl-vars="temperature (Float), soil_moisture (Float), pump_status (Boolean), fan_rpm (Integer), op_mode (String)" data-tpl-hw="ESP32 · MQTT" class="template-card p-md rounded-md bg-dark-glass-surface/80 backdrop-blur-md border border-dark-glass-border flex flex-col gap-sm cursor-pointer hover:border-dark-primary transition duration-state-change ease-state-change">
+        <div class="flex items-center justify-between gap-sm">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant px-compact py-micro rounded-full bg-dark-surface-2 border border-dark-border">Featured</span>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant">6 Widgets · 5 Variables · ESP32</span>
+        </div>
+
+        <!-- Miniature Monochrome Dashboard Preview -->
+        <div class="p-sm rounded bg-dark-surface border border-dark-border grid grid-cols-2 gap-compact" aria-hidden="true">
+          <div class="p-compact rounded bg-dark-surface-2 border border-dark-border flex flex-col gap-micro">
+            <span class="font-label text-label-sm text-dark-on-surface-variant">Temp</span>
+            <span class="font-mono text-title-md text-dark-on-surface tabular-nums">27.4 °C</span>
+          </div>
+          <div class="p-compact rounded bg-dark-surface-2 border border-dark-border flex items-center justify-between">
+            <div class="flex flex-col">
+              <span class="font-label text-label-sm text-dark-on-surface-variant">Soil</span>
+              <span class="font-mono text-title-md text-dark-on-surface tabular-nums">64%</span>
+            </div>
+            <svg width="28" height="28" viewBox="0 0 36 36">
+              <circle cx="18" cy="18" r="14" fill="none" stroke="#2B2B2B" stroke-width="4"></circle>
+              <circle cx="18" cy="18" r="14" fill="none" stroke="#F5F5F5" stroke-width="4" stroke-dasharray="56 88" stroke-linecap="round" transform="rotate(-90 18 18)"></circle>
+            </svg>
+          </div>
+          <div class="col-span-2 p-compact rounded bg-dark-surface-2 border border-dark-border flex items-center justify-between">
+            <span class="font-mono text-mono-sm text-dark-on-surface-variant">Climate Trend</span>
+            <svg width="90" height="20" viewBox="0 0 90 20" fill="none">
+              <polyline points="2,16 18,12 34,14 52,7 70,9 88,4" stroke="#F5F5F5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></polyline>
+            </svg>
+          </div>
+        </div>
+
+        <div class="flex items-center justify-between gap-sm pt-micro">
+          <div class="flex flex-col min-w-0">
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Smart Greenhouse Kit</h2>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant truncate">Automated irrigation &amp; climate monitoring</p>
+          </div>
+          <button type="button" class="use-tpl-btn shrink-0 min-h-10 px-md rounded bg-dark-primary text-dark-on-primary font-label text-label-sm hover:opacity-90 active:scale-[0.98] transition duration-press ease-press">Use Template</button>
+        </div>
+      </article>
+
+      <!-- Template Cards List -->
+      <section id="templates-list" aria-label="Template catalog" class="flex flex-col gap-sm">
+
+        <!-- Template 1: Home Power Monitor -->
+        <article data-category="Energy" data-search="home power monitor gauge chart value voltage current watt mqtt http energy" data-tpl-title="Home Power Monitor" data-tpl-desc="Track real-time AC voltage, current draw, and cumulative wattage." data-tpl-widgets="Power Gauge, Consumption Chart, Voltage Value, Current Value" data-tpl-vars="voltage_v (Float), current_a (Float), power_w (Float)" data-tpl-hw="ESP32 / PZEM-004T · MQTT / HTTP" class="template-card p-md rounded-md bg-dark-surface border border-dark-border hover:border-dark-glass-border flex flex-col gap-sm cursor-pointer transition duration-state-change ease-state-change">
+          <div class="flex items-start justify-between gap-sm">
+            <div class="flex items-center gap-sm min-w-0">
+              <div class="w-10 h-10 rounded bg-dark-surface-2 border border-dark-border flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[20px] text-dark-on-surface" aria-hidden="true">bolt</span>
+              </div>
+              <div class="flex flex-col gap-micro min-w-0">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Home Power Monitor</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Gauge, Chart, Value · Voltage/Current/Watt</p>
+              </div>
+            </div>
+            <span data-design-text-token="mono-sm" class="shrink-0 font-mono text-mono-sm text-dark-on-surface-variant px-compact py-micro rounded bg-dark-surface-2 border border-dark-border">MQTT/HTTP</span>
+          </div>
+        </article>
+
+        <!-- Template 2: Water Tank Level Control -->
+        <article data-category="Monitoring" data-search="water tank level control gauge switch led ultrasonic sensor auto pump monitoring" data-tpl-title="Water Tank Level Control" data-tpl-desc="Ultrasonic tank depth monitoring with automatic refill pump control." data-tpl-widgets="Tank Level Gauge, Pump Switch, Full Status LED" data-tpl-vars="tank_level_pct (Float), pump_relay (Boolean), overflow_alert (Boolean)" data-tpl-hw="ESP8266 / HC-SR04 · MQTT" class="template-card p-md rounded-md bg-dark-surface border border-dark-border hover:border-dark-glass-border flex flex-col gap-sm cursor-pointer transition duration-state-change ease-state-change">
+          <div class="flex items-start justify-between gap-sm">
+            <div class="flex items-center gap-sm min-w-0">
+              <div class="w-10 h-10 rounded bg-dark-surface-2 border border-dark-border flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[20px] text-dark-on-surface" aria-hidden="true">water_drop</span>
+              </div>
+              <div class="flex flex-col gap-micro min-w-0">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Water Tank Level Control</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Gauge, Switch, LED · Ultrasonic · Auto pump</p>
+              </div>
+            </div>
+            <span data-design-text-token="mono-sm" class="shrink-0 font-mono text-mono-sm text-dark-on-surface-variant px-compact py-micro rounded bg-dark-surface-2 border border-dark-border">MQTT</span>
+          </div>
+        </article>
+
+        <!-- Template 3: RC Rover Controller -->
+        <article data-category="Robotics" data-search="rc rover controller joystick image stream battery value websocket robotics" data-tpl-title="RC Rover Controller" data-tpl-desc="Low-latency dual-axis drive control with live camera snapshot stream." data-tpl-widgets="Drive Joystick, Camera Image, Battery Value, Headlight Switch" data-tpl-vars="drive_xy (String), cam_frame (String), battery_v (Float)" data-tpl-hw="ESP32-CAM · WebSocket" class="template-card p-md rounded-md bg-dark-surface border border-dark-border hover:border-dark-glass-border flex flex-col gap-sm cursor-pointer transition duration-state-change ease-state-change">
+          <div class="flex items-start justify-between gap-sm">
+            <div class="flex items-center gap-sm min-w-0">
+              <div class="w-10 h-10 rounded bg-dark-surface-2 border border-dark-border flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[20px] text-dark-on-surface" aria-hidden="true">smart_toy</span>
+              </div>
+              <div class="flex flex-col gap-micro min-w-0">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">RC Rover Controller</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Joystick, Image stream, Battery Value</p>
+              </div>
+            </div>
+            <span data-design-text-token="mono-sm" class="shrink-0 font-mono text-mono-sm text-dark-on-surface-variant px-compact py-micro rounded bg-dark-surface-2 border border-dark-border">WebSocket</span>
+          </div>
+        </article>
+
+        <!-- Template 4: Room Climate & Air Quality -->
+        <article data-category="Smart Home" data-search="room climate air quality temperature chart alert automation smart home" data-tpl-title="Room Climate &amp; Air Quality" data-tpl-desc="Indoor temperature, humidity, and CO2 alerts with historical trend charts." data-tpl-widgets="Temperature Card, Air Quality Chart, Alert LED" data-tpl-vars="room_temp (Float), co2_ppm (Integer), air_alert (Boolean)" data-tpl-hw="Arduino Nano 33 · MQTT" class="template-card p-md rounded-md bg-dark-surface border border-dark-border hover:border-dark-glass-border flex flex-col gap-sm cursor-pointer transition duration-state-change ease-state-change">
+          <div class="flex items-start justify-between gap-sm">
+            <div class="flex items-center gap-sm min-w-0">
+              <div class="w-10 h-10 rounded bg-dark-surface-2 border border-dark-border flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[20px] text-dark-on-surface" aria-hidden="true">thermostat</span>
+              </div>
+              <div class="flex flex-col gap-micro min-w-0">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Room Climate &amp; Air Quality</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Temperature, Chart, Alert automation</p>
+              </div>
+            </div>
+            <span data-design-text-token="mono-sm" class="shrink-0 font-mono text-mono-sm text-dark-on-surface-variant px-compact py-micro rounded bg-dark-surface-2 border border-dark-border">MQTT</span>
+          </div>
+        </article>
+
+      </section>
+
+      <!-- Empty State -->
+      <section id="empty-templates" hidden aria-label="No matching templates" class="p-xl rounded-md bg-dark-surface border border-dark-border flex flex-col items-center text-center gap-sm">
+        <span class="material-symbols-outlined text-[32px] text-dark-on-surface-variant" aria-hidden="true">grid_off</span>
+        <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">No matching templates</h3>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Try another search term or switch categories.</p>
+      </section>
+
+    </main>
+
+    <!-- Floating Liquid Glass Bottom Navigation (Shell Parity with Live & Projects) -->
+    <nav aria-label="Primary navigation" class="fixed bottom-md left-1/2 -translate-x-1/2 w-[calc(100%-32px)] max-w-[398px] z-30">
+      <div class="px-sm py-compact rounded-xl bg-dark-glass-surface/80 backdrop-blur-md border border-dark-glass-border flex items-center justify-around gap-micro">
+        <a href="#live" class="flex-1 flex flex-col items-center justify-center min-h-12 py-micro rounded-md text-dark-on-surface-variant hover:text-dark-on-surface transition duration-press ease-press">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">sensors</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Live</span>
+        </a>
+        <a href="#projects" class="flex-1 flex flex-col items-center justify-center min-h-12 py-micro rounded-md text-dark-on-surface-variant hover:text-dark-on-surface transition duration-press ease-press">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">folder_open</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Projects</span>
+        </a>
+        <a href="#templates" aria-current="page" class="flex-1 flex flex-col items-center justify-center min-h-12 py-micro rounded-md bg-dark-primary/10 text-dark-primary transition duration-press ease-press">
+          <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">grid_view</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Templates</span>
+        </a>
+        <a href="#settings" class="flex-1 flex flex-col items-center justify-center min-h-12 py-micro rounded-md text-dark-on-surface-variant hover:text-dark-on-surface transition duration-press ease-press">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">settings</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Settings</span>
+        </a>
+      </div>
+    </nav>
+
+    <!-- Template Preview Sheet (Liquid Glass) -->
+    <div id="tpl-modal" hidden role="dialog" aria-modal="true" aria-labelledby="tpl-modal-title" class="fixed inset-0 z-40 flex items-end justify-center bg-dark-background/80 backdrop-blur-sm">
+      <div class="w-full max-w-[430px] p-md rounded-t-xl bg-dark-glass-surface/95 backdrop-blur-md border-t border-x border-dark-glass-border flex flex-col gap-md">
+        <header class="flex items-start justify-between gap-sm">
+          <div class="flex flex-col gap-micro">
+            <h2 id="tpl-modal-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface">Smart Greenhouse Kit</h2>
+            <span id="tpl-modal-hw" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant">ESP32 · MQTT</span>
+          </div>
+          <button id="close-tpl-modal" type="button" aria-label="Close template preview" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-dark-surface border border-dark-border text-dark-on-surface">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+          </button>
+        </header>
+
+        <p id="tpl-modal-desc" data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant"></p>
+
+        <div class="flex flex-col gap-sm">
+          <div class="p-sm rounded bg-dark-surface border border-dark-border flex flex-col gap-micro">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">Included Widgets</span>
+            <span id="tpl-modal-widgets" data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface"></span>
+          </div>
+          <div class="p-sm rounded bg-dark-surface border border-dark-border flex flex-col gap-micro">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">Pre-configured Variables</span>
+            <span id="tpl-modal-vars" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface"></span>
+          </div>
+        </div>
+
+        <button id="create-from-tpl-btn" type="button" class="w-full min-h-11 px-md rounded bg-dark-primary text-dark-on-primary font-label text-label-md hover:opacity-90 active:scale-[0.98] transition duration-press ease-press">Create Project from Template</button>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    (function () {
+      const searchInput = document.getElementById('template-search');
+      const chips = Array.from(document.querySelectorAll('.cat-chip'));
+      const cards = Array.from(document.querySelectorAll('.template-card'));
+      const emptyEl = document.getElementById('empty-templates');
+      const toast = document.getElementById('templates-toast');
+      const toastText = document.getElementById('templates-toast-text');
+
+      const modal = document.getElementById('tpl-modal');
+      const modalTitle = document.getElementById('tpl-modal-title');
+      const modalHw = document.getElementById('tpl-modal-hw');
+      const modalDesc = document.getElementById('tpl-modal-desc');
+      const modalWidgets = document.getElementById('tpl-modal-widgets');
+      const modalVars = document.getElementById('tpl-modal-vars');
+
+      let activeCategory = 'All';
+      let currentTemplate = '';
+      let toastTimer = null;
+
+      function showToast(msg) {
+        toastText.textContent = msg;
+        toast.hidden = false;
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => { toast.hidden = true; }, 2400);
+      }
+
+      function applyFilters() {
+        const q = (searchInput.value || '').trim().toLowerCase();
+        let visible = 0;
+        cards.forEach((card) => {
+          const cat = card.dataset.category;
+          const text = (card.dataset.search || '').toLowerCase();
+          const matchCat = activeCategory === 'All' || cat === activeCategory;
+          const matchQ = !q || text.includes(q);
+          const show = matchCat && matchQ;
+          card.hidden = !show;
+          if (show) visible++;
+        });
+        emptyEl.hidden = visible > 0;
+      }
+
+      chips.forEach((chip) => {
+        chip.addEventListener('click', () => {
+          activeCategory = chip.dataset.category;
+          chips.forEach((c) => {
+            const active = c === chip;
+            c.setAttribute('aria-pressed', active ? 'true' : 'false');
+            c.className = active
+              ? 'cat-chip shrink-0 inline-flex items-center min-h-9 px-sm rounded-full bg-dark-primary text-dark-on-primary font-label text-label-sm transition duration-press ease-press'
+              : 'cat-chip shrink-0 inline-flex items-center min-h-9 px-sm rounded-full bg-dark-surface border border-dark-border text-dark-on-surface-variant hover:bg-dark-surface-2 font-label text-label-sm transition duration-press ease-press';
+          });
+          applyFilters();
+        });
+      });
+
+      searchInput.addEventListener('input', applyFilters);
+
+      cards.forEach((card) => {
+        card.addEventListener('click', () => {
+          currentTemplate = card.dataset.tplTitle;
+          modalTitle.textContent = currentTemplate;
+          modalHw.textContent = card.dataset.tplHw;
+          modalDesc.textContent = card.dataset.tplDesc;
+          modalWidgets.textContent = card.dataset.tplWidgets;
+          modalVars.textContent = card.dataset.tplVars;
+          modal.hidden = false;
+        });
+      });
+
+      document.getElementById('close-tpl-modal').addEventListener('click', () => { modal.hidden = true; });
+
+      document.getElementById('create-from-tpl-btn').addEventListener('click', () => {
+        modal.hidden = true;
+        showToast(`Created project from ${currentTemplate}`);
+      });
+    })();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,469 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project Dashboard — JustLynk</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#FFFFFF',
+        'on-accent': '#090909',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-tint': '#22C55E',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-tint': '#F59E0B',
+        'error': '#DC2626',
+        'on-error': '#FFFFFF',
+        'error-tint': '#EF4444',
+        'info': '#2563EB',
+        'on-info': '#FFFFFF',
+        'info-tint': '#3B82F6',
+        'neutral': '#52525B',
+        'on-neutral': '#FFFFFF',
+        'light-background': '#F8F9FA',
+        'light-on-background': '#09090B',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#09090B',
+        'light-surface-2': '#F1F3F5',
+        'light-surface-3': '#E9ECEF',
+        'light-surface-variant': '#F1F3F5',
+        'light-on-surface-variant': '#52525B',
+        'light-border': '#E4E4E7',
+        'light-outline': '#D4D4D8',
+        'light-text-muted': '#71717A',
+        'light-primary': '#18181B',
+        'light-on-primary': '#FFFFFF',
+        'light-secondary': '#E4E4E7',
+        'light-on-secondary': '#18181B',
+        'light-glass-surface': '#FFFFFF',
+        'light-glass-border': '#D4D4D8',
+        'dark-background': '#090909',
+        'dark-on-background': '#F5F5F5',
+        'dark-surface': '#111111',
+        'dark-on-surface': '#F5F5F5',
+        'dark-surface-2': '#191919',
+        'dark-surface-3': '#222222',
+        'dark-surface-variant': '#191919',
+        'dark-on-surface-variant': '#A1A1AA',
+        'dark-border': '#2B2B2B',
+        'dark-outline': '#2B2B2B',
+        'dark-text-muted': '#71717A',
+        'dark-primary': '#FFFFFF',
+        'dark-on-primary': '#090909',
+        'dark-secondary': '#222222',
+        'dark-on-secondary': '#F5F5F5',
+        'dark-glass-surface': '#191919',
+        'dark-glass-border': '#3F3F46',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'micro': '4px',
+        'compact': '8px',
+        'sm': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'section': '32px',
+      },
+      fontFamily: {
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '-0.1px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'press': '100ms',
+        'state-change': '150ms',
+        'sheet-enter': '250ms',
+        'sheet-exit': '180ms',
+      },
+      transitionDelay: {
+        'press': '0ms',
+        'state-change': '0ms',
+        'sheet-enter': '0ms',
+        'sheet-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'press': 'ease-out',
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'sheet-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'sheet-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    /* Custom monochrome range slider */
+    input[type="range"].justlynk-slider {
+      -webkit-appearance: none;
+      appearance: none;
+      height: 8px;
+      border-radius: 9999px;
+      outline: none;
+    }
+    input[type="range"].justlynk-slider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 22px;
+      height: 22px;
+      border-radius: 9999px;
+      background: #FFFFFF;
+      border: 2px solid #090909;
+      cursor: pointer;
+    }
+    input[type="range"].justlynk-slider::-moz-range-thumb {
+      width: 22px;
+      height: 22px;
+      border-radius: 9999px;
+      background: #FFFFFF;
+      border: 2px solid #090909;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body class="bg-dark-background text-dark-on-background font-body antialiased selection:bg-dark-primary selection:text-dark-on-primary">
+
+  <div class="min-h-[884px] w-full max-w-[430px] mx-auto flex flex-col bg-dark-background relative" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Contextual Project Top Bar -->
+    <header class="sticky top-0 z-20 bg-dark-background/90 backdrop-blur-md border-b border-dark-border">
+      <div class="px-md pt-md pb-sm flex items-center justify-between gap-sm">
+        <div class="flex items-center gap-sm min-w-0">
+          <!-- Back Arrow to Projects -->
+          <a href="#projects" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Back to Projects" class="shrink-0 inline-flex items-center justify-center w-10 h-10 rounded-full bg-dark-surface border border-dark-border text-dark-on-surface hover:bg-dark-surface-2 active:scale-[0.96] transition duration-press ease-press focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_back</span>
+          </a>
+
+          <div class="flex flex-col min-w-0">
+            <div class="flex items-center gap-compact">
+              <h1 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-background truncate">Smart Greenhouse</h1>
+              <span class="w-2 h-2 rounded-full bg-success-tint shrink-0" aria-hidden="true"></span>
+            </div>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant tabular-nums">2 devices online · Live</p>
+          </div>
+        </div>
+
+        <!-- Edit Dashboard Button -->
+        <button id="edit-dashboard-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Edit Dashboard" class="shrink-0 inline-flex items-center justify-center w-10 h-10 rounded-full bg-dark-surface border border-dark-border text-dark-on-surface hover:bg-dark-surface-2 active:scale-[0.96] transition duration-press ease-press focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">edit</span>
+        </button>
+      </div>
+
+      <!-- Project Sub-Navigation Pill Tabs -->
+      <nav aria-label="Project sections" class="px-md pb-sm flex items-center gap-compact overflow-x-auto">
+        <a href="#dashboard" aria-current="page" class="shrink-0 inline-flex items-center min-h-9 px-sm py-micro rounded-full bg-dark-primary text-dark-on-primary font-label text-label-sm">Dashboard</a>
+        <a href="#devices" class="shrink-0 inline-flex items-center min-h-9 px-sm py-micro rounded-full bg-dark-surface border border-dark-border text-dark-on-surface-variant hover:bg-dark-surface-2 font-label text-label-sm transition duration-press ease-press">Devices</a>
+        <a href="#variables" class="shrink-0 inline-flex items-center min-h-9 px-sm py-micro rounded-full bg-dark-surface border border-dark-border text-dark-on-surface-variant hover:bg-dark-surface-2 font-label text-label-sm transition duration-press ease-press">Variables</a>
+        <a href="#activity" class="shrink-0 inline-flex items-center min-h-9 px-sm py-micro rounded-full bg-dark-surface border border-dark-border text-dark-on-surface-variant hover:bg-dark-surface-2 font-label text-label-sm transition duration-press ease-press">Activity</a>
+        <a href="#automations" class="shrink-0 inline-flex items-center min-h-9 px-sm py-micro rounded-full bg-dark-surface border border-dark-border text-dark-on-surface-variant hover:bg-dark-surface-2 font-label text-label-sm transition duration-press ease-press">Automations</a>
+        <a href="#logs" class="shrink-0 inline-flex items-center min-h-9 px-sm py-micro rounded-full bg-dark-surface border border-dark-border text-dark-on-surface-variant hover:bg-dark-surface-2 font-label text-label-sm transition duration-press ease-press">Logs</a>
+        <a href="#settings" class="shrink-0 inline-flex items-center min-h-9 px-sm py-micro rounded-full bg-dark-surface border border-dark-border text-dark-on-surface-variant hover:bg-dark-surface-2 font-label text-label-sm transition duration-press ease-press">Settings</a>
+      </nav>
+    </header>
+
+    <!-- Main Widget Grid -->
+    <main class="flex-1 px-md py-md flex flex-col gap-md">
+
+      <!-- Command Feedback Banner (subtle Liquid Glass toast when command sent) -->
+      <div id="command-toast" hidden role="status" class="px-md py-compact rounded bg-dark-glass-surface/85 backdrop-blur-md border border-dark-glass-border flex items-center justify-between gap-sm">
+        <span id="command-toast-text" data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface">Command sent</span>
+        <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-success-tint">ACK</span>
+      </div>
+
+      <!-- 2-Column Responsive Widget Grid -->
+      <section aria-label="Dashboard widgets" class="grid grid-cols-2 gap-sm items-stretch">
+
+        <!-- 1x1 Temperature Widget -->
+        <article data-component-id="card-widget-1x1" data-component-type="card" data-component-variant="elevated" class="h-full p-md rounded-md bg-dark-surface border border-dark-border flex flex-col justify-between gap-sm">
+          <header class="flex items-center justify-between gap-compact">
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Temperature</span>
+            <span class="material-symbols-outlined text-[18px] text-dark-on-surface-variant" aria-hidden="true">thermostat</span>
+          </header>
+
+          <div class="flex items-baseline gap-micro">
+            <p data-design-text-token="mono-lg" class="font-mono text-mono-lg text-dark-on-surface tabular-nums">27.4</p>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">°C</span>
+          </div>
+
+          <div class="flex items-center gap-micro">
+            <span class="material-symbols-outlined text-[16px] text-warning-tint" aria-hidden="true">trending_up</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant tabular-nums">+0.6 °C / 1h</span>
+          </div>
+        </article>
+
+        <!-- 1x1 Soil Moisture Circular Arc Gauge Widget -->
+        <article data-component-id="card-widget-1x1" data-component-type="card" data-component-variant="elevated" class="h-full p-md rounded-md bg-dark-surface border border-dark-border flex flex-col justify-between gap-sm">
+          <header class="flex items-center justify-between gap-compact">
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Soil Moisture</span>
+            <span class="material-symbols-outlined text-[18px] text-dark-on-surface-variant" aria-hidden="true">water_drop</span>
+          </header>
+
+          <div class="flex items-center justify-center py-micro">
+            <div class="relative w-20 h-20 flex items-center justify-center">
+              <svg viewBox="0 0 80 80" class="w-full h-full -rotate-90" aria-hidden="true">
+                <circle cx="40" cy="40" r="32" fill="none" stroke="#222222" stroke-width="6" stroke-dasharray="150.8 201.1" stroke-linecap="round"></circle>
+                <circle cx="40" cy="40" r="32" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-dasharray="96.5 201.1" stroke-linecap="round"></circle>
+              </svg>
+              <span data-design-text-token="mono-sm" class="absolute font-mono text-mono-sm text-dark-on-surface tabular-nums">64%</span>
+            </div>
+          </div>
+
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant text-center">Optimal range</span>
+        </article>
+
+        <!-- 1x1 Water Pump Switch Widget -->
+        <article data-component-id="card-widget-1x1" data-component-type="card" data-component-variant="elevated" class="h-full p-md rounded-md bg-dark-surface border border-dark-border flex flex-col justify-between gap-sm">
+          <header class="flex items-center justify-between gap-compact">
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Water Pump</span>
+            <span id="pump-status-dot" class="w-2 h-2 rounded-full bg-success-tint" aria-hidden="true"></span>
+          </header>
+
+          <div class="flex items-center justify-between gap-sm py-micro">
+            <span id="pump-state-label" data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">ON</span>
+
+            <!-- COMPONENT: toggle-standard -->
+            <button id="pump-switch" data-component-id="toggle-standard" data-component-type="toggle" data-component-variant="standard" type="button" role="switch" aria-checked="true" aria-label="Toggle Water Pump" class="relative inline-flex items-center justify-end w-12 h-7 p-micro rounded-full bg-dark-primary transition duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+              <span id="pump-switch-thumb" class="w-5 h-5 rounded-full bg-dark-on-primary transition duration-state-change ease-state-change"></span>
+            </button>
+          </div>
+
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant">pump_status</span>
+        </article>
+
+        <!-- 1x1 Grow Light LED & Value Widget -->
+        <article data-component-id="card-widget-1x1" data-component-type="card" data-component-variant="elevated" class="h-full p-md rounded-md bg-dark-surface border border-dark-border flex flex-col justify-between gap-sm">
+          <header class="flex items-center justify-between gap-compact">
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Grow Light</span>
+            <span class="material-symbols-outlined text-[18px] text-dark-on-surface-variant" aria-hidden="true">bolt</span>
+          </header>
+
+          <div class="flex items-baseline gap-micro">
+            <p data-design-text-token="mono-lg" class="font-mono text-mono-lg text-dark-on-surface tabular-nums">12.1</p>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">V</span>
+          </div>
+
+          <div class="flex items-center gap-compact">
+            <span class="w-2.5 h-2.5 rounded-full bg-success-tint shrink-0" aria-hidden="true"></span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface">LED Active</span>
+          </div>
+        </article>
+
+        <!-- 2x1 Full Width Historical Chart Widget -->
+        <article data-component-id="card-widget-2x1" data-component-type="card" data-component-variant="elevated" class="col-span-2 p-md rounded-md bg-dark-surface border border-dark-border flex flex-col gap-sm">
+          <header class="flex items-center justify-between gap-sm">
+            <div class="flex flex-col">
+              <h2 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Temp &amp; Humidity</h2>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant tabular-nums">27.4 °C · 68% RH</span>
+            </div>
+
+            <div class="flex items-center gap-micro" role="group" aria-label="Chart time range">
+              <button type="button" data-range="1H" class="range-pill min-h-8 px-compact rounded-full bg-dark-primary text-dark-on-primary font-label text-label-sm">1H</button>
+              <button type="button" data-range="6H" class="range-pill min-h-8 px-compact rounded-full bg-dark-surface-2 border border-dark-border text-dark-on-surface-variant hover:bg-dark-surface-3 font-label text-label-sm">6H</button>
+              <button type="button" data-range="24H" class="range-pill min-h-8 px-compact rounded-full bg-dark-surface-2 border border-dark-border text-dark-on-surface-variant hover:bg-dark-surface-3 font-label text-label-sm">24H</button>
+            </div>
+          </header>
+
+          <!-- Dual Sparkline SVG -->
+          <div class="w-full pt-micro">
+            <svg viewBox="0 0 320 72" class="w-full h-20" fill="none" aria-label="Temperature and humidity trend chart">
+              <line x1="0" y1="24" x2="320" y2="24" stroke="#2B2B2B" stroke-width="1" stroke-dasharray="3 3"></line>
+              <line x1="0" y1="48" x2="320" y2="48" stroke="#2B2B2B" stroke-width="1" stroke-dasharray="3 3"></line>
+              <!-- Humidity line (secondary) -->
+              <polyline id="humidity-line" points="0,46 53,42 106,44 160,38 213,34 266,36 320,30" stroke="#71717A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></polyline>
+              <!-- Temperature line (primary accent) -->
+              <polyline id="temp-line" points="0,54 53,50 106,42 160,44 213,32 266,24 320,18" stroke="#FFFFFF" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"></polyline>
+            </svg>
+            <div class="flex items-center justify-between pt-micro">
+              <div class="flex items-center gap-md">
+                <span class="inline-flex items-center gap-micro">
+                  <span class="w-2.5 h-0.5 bg-dark-primary" aria-hidden="true"></span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">Temp</span>
+                </span>
+                <span class="inline-flex items-center gap-micro">
+                  <span class="w-2.5 h-0.5 bg-dark-on-surface-variant" aria-hidden="true"></span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">Humidity</span>
+                </span>
+              </div>
+              <span id="chart-range-label" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant tabular-nums">Last 1 hour</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 2x1 Full Width Fan Speed Slider Widget -->
+        <article data-component-id="card-widget-2x1" data-component-type="card" data-component-variant="elevated" class="col-span-2 p-md rounded-md bg-dark-surface border border-dark-border flex flex-col gap-sm">
+          <header class="flex items-center justify-between gap-sm">
+            <div class="flex items-center gap-compact">
+              <span class="material-symbols-outlined text-[20px] text-dark-on-surface-variant" aria-hidden="true">air</span>
+              <h2 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Fan Speed</h2>
+            </div>
+            <span id="fan-speed-readout" data-design-text-token="mono-lg" class="font-mono text-mono-lg text-dark-on-surface tabular-nums">70%</span>
+          </header>
+
+          <div class="flex flex-col gap-compact pt-micro">
+            <input id="fan-speed-slider" type="range" min="0" max="100" value="70" aria-label="Fan Speed percentage" class="justlynk-slider w-full bg-dark-surface-3 cursor-pointer" style="background: linear-gradient(to right, #FFFFFF 70%, #222222 70%);">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant tabular-nums">0%</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant">fan_pwm</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant tabular-nums">100%</span>
+            </div>
+          </div>
+        </article>
+
+      </section>
+    </main>
+
+  </div>
+
+  <script>
+    (function () {
+      const toast = document.getElementById('command-toast');
+      const toastText = document.getElementById('command-toast-text');
+      let toastTimer = null;
+
+      function showCommandToast(message) {
+        toastText.textContent = message;
+        toast.hidden = false;
+        if (toastTimer) clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+          toast.hidden = true;
+        }, 2000);
+      }
+
+      // Water Pump Toggle
+      const pumpSwitch = document.getElementById('pump-switch');
+      const pumpThumb = document.getElementById('pump-switch-thumb');
+      const pumpLabel = document.getElementById('pump-state-label');
+      const pumpDot = document.getElementById('pump-status-dot');
+
+      pumpSwitch.addEventListener('click', function () {
+        const isOn = pumpSwitch.getAttribute('aria-checked') !== 'true';
+        pumpSwitch.setAttribute('aria-checked', String(isOn));
+        if (isOn) {
+          pumpSwitch.classList.remove('bg-dark-surface-3', 'border', 'border-dark-border');
+          pumpSwitch.classList.add('bg-dark-primary', 'justify-end');
+          pumpThumb.classList.remove('bg-dark-on-surface-variant');
+          pumpThumb.classList.add('bg-dark-on-primary');
+          pumpDot.classList.remove('bg-dark-on-surface-variant');
+          pumpDot.classList.add('bg-success-tint');
+          pumpLabel.textContent = 'ON';
+          showCommandToast('pump_status = true');
+        } else {
+          pumpSwitch.classList.remove('bg-dark-primary', 'justify-end');
+          pumpSwitch.classList.add('bg-dark-surface-3', 'border', 'border-dark-border');
+          pumpThumb.classList.remove('bg-dark-on-primary');
+          pumpThumb.classList.add('bg-dark-on-surface-variant');
+          pumpDot.classList.remove('bg-success-tint');
+          pumpDot.classList.add('bg-dark-on-surface-variant');
+          pumpLabel.textContent = 'OFF';
+          showCommandToast('pump_status = false');
+        }
+      });
+
+      // Fan Speed Slider
+      const fanSlider = document.getElementById('fan-speed-slider');
+      const fanReadout = document.getElementById('fan-speed-readout');
+
+      fanSlider.addEventListener('input', function () {
+        const val = fanSlider.value;
+        fanReadout.textContent = val + '%';
+        fanSlider.style.background = 'linear-gradient(to right, #FFFFFF ' + val + '%, #222222 ' + val + '%)';
+      });
+
+      fanSlider.addEventListener('change', function () {
+        showCommandToast('fan_pwm = ' + fanSlider.value + '%');
+      });
+
+      // Chart Time Range Pills
+      const rangeData = {
+        '1H': {
+          temp: '0,54 53,50 106,42 160,44 213,32 266,24 320,18',
+          hum: '0,46 53,42 106,44 160,38 213,34 266,36 320,30',
+          label: 'Last 1 hour'
+        },
+        '6H': {
+          temp: '0,58 53,52 106,48 160,36 213,28 266,22 320,18',
+          hum: '0,34 53,38 106,42 160,46 213,40 266,36 320,30',
+          label: 'Last 6 hours'
+        },
+        '24H': {
+          temp: '0,62 53,56 106,38 160,26 213,34 266,28 320,18',
+          hum: '0,28 53,32 106,40 160,48 213,42 266,34 320,30',
+          label: 'Last 24 hours'
+        }
+      };
+
+      const rangePills = document.querySelectorAll('.range-pill');
+      const tempLine = document.getElementById('temp-line');
+      const humLine = document.getElementById('humidity-line');
+      const rangeLabel = document.getElementById('chart-range-label');
+
+      rangePills.forEach(function (pill) {
+        pill.addEventListener('click', function () {
+          const r = pill.getAttribute('data-range');
+          const d = rangeData[r];
+          if (!d) return;
+
+          rangePills.forEach(function (p) {
+            p.classList.remove('bg-dark-primary', 'text-dark-on-primary');
+            p.classList.add('bg-dark-surface-2', 'border', 'border-dark-border', 'text-dark-on-surface-variant');
+          });
+          pill.classList.remove('bg-dark-surface-2', 'border', 'border-dark-border', 'text-dark-on-surface-variant');
+          pill.classList.add('bg-dark-primary', 'text-dark-on-primary');
+
+          tempLine.setAttribute('points', d.temp);
+          humLine.setAttribute('points', d.hum);
+          rangeLabel.textContent = d.label;
+        });
+      });
+
+      // Edit Dashboard Button
+      document.getElementById('edit-dashboard-btn').addEventListener('click', function () {
+        showCommandToast('Opening Dashboard Builder...');
+      });
+    })();
+  </script>
+
+
+</body></html>

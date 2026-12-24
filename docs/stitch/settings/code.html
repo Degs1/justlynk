@@ -1,0 +1,444 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Settings — JustLynk</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#FFFFFF',
+        'on-accent': '#090909',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-tint': '#22C55E',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-tint': '#F59E0B',
+        'error': '#DC2626',
+        'on-error': '#FFFFFF',
+        'error-tint': '#EF4444',
+        'info': '#2563EB',
+        'on-info': '#FFFFFF',
+        'info-tint': '#3B82F6',
+        'neutral': '#52525B',
+        'on-neutral': '#FFFFFF',
+        'light-background': '#F8F9FA',
+        'light-on-background': '#09090B',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#09090B',
+        'light-surface-2': '#F1F3F5',
+        'light-surface-3': '#E9ECEF',
+        'light-surface-variant': '#F1F3F5',
+        'light-on-surface-variant': '#52525B',
+        'light-border': '#E4E4E7',
+        'light-outline': '#D4D4D8',
+        'light-text-muted': '#71717A',
+        'light-primary': '#18181B',
+        'light-on-primary': '#FFFFFF',
+        'light-secondary': '#E4E4E7',
+        'light-on-secondary': '#18181B',
+        'light-glass-surface': '#FFFFFF',
+        'light-glass-border': '#D4D4D8',
+        'dark-background': '#090909',
+        'dark-on-background': '#F5F5F5',
+        'dark-surface': '#111111',
+        'dark-on-surface': '#F5F5F5',
+        'dark-surface-2': '#191919',
+        'dark-surface-3': '#222222',
+        'dark-surface-variant': '#191919',
+        'dark-on-surface-variant': '#A1A1AA',
+        'dark-border': '#2B2B2B',
+        'dark-outline': '#2B2B2B',
+        'dark-text-muted': '#71717A',
+        'dark-primary': '#FFFFFF',
+        'dark-on-primary': '#090909',
+        'dark-secondary': '#222222',
+        'dark-on-secondary': '#F5F5F5',
+        'dark-glass-surface': '#191919',
+        'dark-glass-border': '#3F3F46',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'micro': '4px',
+        'compact': '8px',
+        'sm': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'section': '32px',
+      },
+      fontFamily: {
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '-0.1px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'press': '100ms',
+        'state-change': '150ms',
+        'sheet-enter': '250ms',
+        'sheet-exit': '180ms',
+      },
+      transitionDelay: {
+        'press': '0ms',
+        'state-change': '0ms',
+        'sheet-enter': '0ms',
+        'sheet-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'press': 'ease-out',
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'sheet-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'sheet-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-dark-background text-dark-on-background font-body antialiased selection:bg-dark-primary selection:text-dark-on-primary">
+
+  <div class="min-h-[884px] w-full max-w-[430px] mx-auto flex flex-col bg-dark-background relative" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Top App Header (Shell Parity with Live, Projects, Templates) -->
+    <header class="sticky top-0 z-20 px-md pt-md pb-sm bg-dark-background/90 backdrop-blur-md flex items-center justify-between gap-sm">
+      <div class="flex items-center gap-compact">
+        <div class="w-8 h-8 rounded bg-dark-surface-2 border border-dark-border flex items-center justify-center">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true" class="text-dark-primary">
+            <rect x="3" y="3" width="8" height="8" rx="2" stroke="currentColor" stroke-width="2"></rect>
+            <rect x="13" y="13" width="8" height="8" rx="2" stroke="currentColor" stroke-width="2"></rect>
+            <path d="M11 7H15C16.1046 7 17 7.89543 17 9V13" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+          </svg>
+        </div>
+        <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-background tracking-tight">JustLynk</span>
+      </div>
+
+      <div class="flex items-center gap-compact">
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Notifications" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full bg-dark-surface border border-dark-border text-dark-on-surface hover:bg-dark-surface-2 active:scale-[0.96] transition duration-press ease-press focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">notifications</span>
+          <span class="absolute top-2.5 right-2.5 w-2 h-2 rounded-full bg-success-tint" aria-hidden="true"></span>
+        </button>
+
+        <button type="button" aria-label="User profile" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-dark-surface-2 border border-dark-border text-dark-on-surface hover:bg-dark-surface-3 active:scale-[0.96] transition duration-press ease-press focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-dark-on-surface">AM</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-md pt-compact pb-section flex flex-col gap-md mb-section">
+
+      <!-- Toast Feedback -->
+      <div id="global-settings-toast" hidden role="status" class="px-md py-compact rounded bg-dark-glass-surface/90 backdrop-blur-md border border-dark-glass-border flex items-center justify-between gap-sm">
+        <span id="global-settings-toast-text" data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface">Preference updated</span>
+        <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-success-tint">OK</span>
+      </div>
+
+      <!-- Page Title -->
+      <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-dark-on-background">Settings</h1>
+
+      <!-- Profile Card (Liquid Glass) -->
+      <button type="button" id="profile-card-btn" class="w-full text-left p-md rounded-md bg-dark-glass-surface/80 backdrop-blur-md border border-dark-glass-border hover:border-dark-primary flex items-center justify-between gap-sm transition duration-state-change ease-state-change">
+        <div class="flex items-center gap-sm min-w-0">
+          <div class="w-12 h-12 rounded-full bg-dark-surface-2 border border-dark-border flex items-center justify-center shrink-0">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">AM</span>
+          </div>
+          <div class="flex flex-col min-w-0">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface truncate">Alex Mercer</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant truncate">alex@example.com</span>
+          </div>
+        </div>
+        <span class="material-symbols-outlined text-[20px] text-dark-on-surface-variant shrink-0" aria-hidden="true">chevron_right</span>
+      </button>
+
+      <!-- 1. Server & Connectivity -->
+      <section aria-labelledby="group-server" class="flex flex-col gap-compact">
+        <h2 id="group-server" data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant px-micro">Server &amp; Connectivity</h2>
+        <div class="rounded-md bg-dark-surface border border-dark-border overflow-hidden">
+          <button id="server-row-btn" type="button" class="w-full text-left p-md hover:bg-dark-surface-2 flex items-center justify-between gap-sm transition duration-press ease-press">
+            <div class="flex items-center gap-sm min-w-0">
+              <span class="material-symbols-outlined text-[20px] text-dark-on-surface shrink-0" aria-hidden="true">dns</span>
+              <div class="flex flex-col gap-micro min-w-0">
+                <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface">Server Connection</span>
+                <div class="flex items-center gap-compact">
+                  <span class="w-2 h-2 rounded-full bg-success-tint shrink-0" aria-hidden="true"></span>
+                  <span id="server-status-label" data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant truncate">Official Cloud · Connected</span>
+                </div>
+              </div>
+            </div>
+            <div class="shrink-0 flex items-center gap-compact">
+              <span id="server-latency" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-success-tint tabular-nums">24 ms</span>
+              <span class="material-symbols-outlined text-[18px] text-dark-on-surface-variant" aria-hidden="true">chevron_right</span>
+            </div>
+          </button>
+        </div>
+      </section>
+
+      <!-- 2. Appearance -->
+      <section aria-labelledby="group-appearance" class="flex flex-col gap-compact">
+        <h2 id="group-appearance" data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant px-micro">Appearance</h2>
+        <div class="rounded-md bg-dark-surface border border-dark-border divide-y divide-dark-border overflow-hidden">
+          <button id="theme-row-btn" type="button" class="w-full text-left p-md hover:bg-dark-surface-2 flex items-center justify-between gap-sm transition duration-press ease-press">
+            <div class="flex items-center gap-sm">
+              <span class="material-symbols-outlined text-[20px] text-dark-on-surface" aria-hidden="true">dark_mode</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface">Theme</span>
+            </div>
+            <div class="flex items-center gap-compact">
+              <span id="theme-value" data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Dark</span>
+              <span class="material-symbols-outlined text-[18px] text-dark-on-surface-variant" aria-hidden="true">chevron_right</span>
+            </div>
+          </button>
+
+          <button id="accent-row-btn" type="button" class="w-full text-left p-md hover:bg-dark-surface-2 flex items-center justify-between gap-sm transition duration-press ease-press">
+            <div class="flex items-center gap-sm">
+              <span class="material-symbols-outlined text-[20px] text-dark-on-surface" aria-hidden="true">palette</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface">Accent Color</span>
+            </div>
+            <div class="flex items-center gap-compact">
+              <span class="w-3.5 h-3.5 rounded-full bg-dark-primary border border-dark-border shrink-0" aria-hidden="true"></span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Monochrome Silver</span>
+              <span class="material-symbols-outlined text-[18px] text-dark-on-surface-variant" aria-hidden="true">chevron_right</span>
+            </div>
+          </button>
+        </div>
+      </section>
+
+      <!-- 3. Preferences -->
+      <section aria-labelledby="group-preferences" class="flex flex-col gap-compact">
+        <h2 id="group-preferences" data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant px-micro">Preferences</h2>
+        <div class="rounded-md bg-dark-surface border border-dark-border divide-y divide-dark-border overflow-hidden">
+          <div class="p-md flex items-center justify-between gap-sm">
+            <div class="flex items-center gap-sm min-w-0">
+              <span class="material-symbols-outlined text-[20px] text-dark-on-surface shrink-0" aria-hidden="true">notifications_active</span>
+              <div class="flex flex-col min-w-0">
+                <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface">Push Notifications</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant truncate">Alerts, Device Offline, Automations</span>
+              </div>
+            </div>
+            <button id="push-toggle" type="button" role="switch" aria-checked="true" aria-label="Toggle push notifications" class="shrink-0 w-12 h-7 rounded-full bg-dark-primary p-1 flex items-center justify-end transition duration-state-change ease-state-change">
+              <span class="w-5 h-5 rounded-full bg-dark-on-primary block"></span>
+            </button>
+          </div>
+
+          <div class="p-md flex items-center justify-between gap-sm">
+            <div class="flex items-center gap-sm">
+              <span class="material-symbols-outlined text-[20px] text-dark-on-surface" aria-hidden="true">thermostat</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface">Temperature &amp; Units</span>
+            </div>
+            <div role="group" aria-label="Temperature unit" class="inline-flex rounded bg-dark-surface-2 border border-dark-border p-0.5">
+              <button type="button" data-unit="°C" aria-pressed="true" class="unit-btn px-sm py-micro rounded-sm bg-dark-primary text-dark-on-primary font-mono text-mono-sm">°C</button>
+              <button type="button" data-unit="°F" aria-pressed="false" class="unit-btn px-sm py-micro rounded-sm text-dark-on-surface-variant font-mono text-mono-sm">°F</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Developer & About -->
+      <section aria-labelledby="group-developer" class="flex flex-col gap-compact">
+        <h2 id="group-developer" data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant px-micro">Developer &amp; About</h2>
+        <div class="rounded-md bg-dark-surface border border-dark-border divide-y divide-dark-border overflow-hidden">
+          <button id="docs-row-btn" type="button" class="w-full text-left p-md hover:bg-dark-surface-2 flex items-center justify-between gap-sm transition duration-press ease-press">
+            <div class="flex items-center gap-sm min-w-0">
+              <span class="material-symbols-outlined text-[20px] text-dark-on-surface shrink-0" aria-hidden="true">code</span>
+              <div class="flex flex-col min-w-0">
+                <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface">SDK &amp; Protocol Docs</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant truncate">MQTT, HTTP, WebSocket quick reference</span>
+              </div>
+            </div>
+            <span class="material-symbols-outlined text-[18px] text-dark-on-surface-variant shrink-0" aria-hidden="true">open_in_new</span>
+          </button>
+
+          <div class="p-md flex items-center justify-between gap-sm">
+            <div class="flex items-center gap-sm">
+              <span class="material-symbols-outlined text-[20px] text-dark-on-surface" aria-hidden="true">info</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface">App Version</span>
+            </div>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant">v1.0.0</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sign Out -->
+      <button id="sign-out-btn" type="button" class="w-full min-h-11 px-md rounded-md bg-dark-surface border border-dark-border text-error-tint hover:bg-dark-surface-2 font-label text-label-md transition duration-press ease-press">Sign Out</button>
+
+    </main>
+
+    <!-- Floating Liquid Glass Bottom Navigation (Shell Parity) -->
+    <nav aria-label="Primary navigation" class="fixed bottom-md left-1/2 -translate-x-1/2 w-[calc(100%-32px)] max-w-[398px] z-30">
+      <div class="px-sm py-compact rounded-xl bg-dark-glass-surface/80 backdrop-blur-md border border-dark-glass-border flex items-center justify-around gap-micro">
+        <a href="#live" class="flex-1 flex flex-col items-center justify-center min-h-12 py-micro rounded-md text-dark-on-surface-variant hover:text-dark-on-surface transition duration-press ease-press">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">sensors</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Live</span>
+        </a>
+        <a href="#projects" class="flex-1 flex flex-col items-center justify-center min-h-12 py-micro rounded-md text-dark-on-surface-variant hover:text-dark-on-surface transition duration-press ease-press">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">folder_open</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Projects</span>
+        </a>
+        <a href="#templates" class="flex-1 flex flex-col items-center justify-center min-h-12 py-micro rounded-md text-dark-on-surface-variant hover:text-dark-on-surface transition duration-press ease-press">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">grid_view</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Templates</span>
+        </a>
+        <a href="#settings" aria-current="page" class="flex-1 flex flex-col items-center justify-center min-h-12 py-micro rounded-md bg-dark-primary/10 text-dark-primary transition duration-press ease-press">
+          <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">settings</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Settings</span>
+        </a>
+      </div>
+    </nav>
+
+    <!-- Server Selection Sheet (Liquid Glass) -->
+    <div id="server-modal" hidden role="dialog" aria-modal="true" aria-labelledby="server-modal-title" class="fixed inset-0 z-40 flex items-end justify-center bg-dark-background/80 backdrop-blur-sm">
+      <div class="w-full max-w-[430px] p-md rounded-t-xl bg-dark-glass-surface/95 backdrop-blur-md border-t border-x border-dark-glass-border flex flex-col gap-md">
+        <header class="flex items-center justify-between gap-sm">
+          <h2 id="server-modal-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface">Server Connection</h2>
+          <button id="close-server-modal" type="button" aria-label="Close server selection" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-dark-surface border border-dark-border text-dark-on-surface">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+          </button>
+        </header>
+
+        <div class="flex flex-col gap-sm">
+          <button type="button" data-server="Official Cloud · Connected" data-latency="24 ms" class="server-option w-full text-left p-md rounded bg-dark-surface border border-dark-primary flex items-center justify-between gap-sm">
+            <div class="flex flex-col gap-micro">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Official Cloud</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant">cloud.justlynk.io</span>
+            </div>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-success-tint">24 ms</span>
+          </button>
+
+          <button type="button" data-server="iot.myserver.com · Connected" data-latency="11 ms" class="server-option w-full text-left p-md rounded bg-dark-surface border border-dark-border hover:border-dark-glass-border flex items-center justify-between gap-sm">
+            <div class="flex flex-col gap-micro">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Self-Hosted Instance</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant">iot.myserver.com</span>
+            </div>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-success-tint">11 ms</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    (function () {
+      const toast = document.getElementById('global-settings-toast');
+      const toastText = document.getElementById('global-settings-toast-text');
+      const serverModal = document.getElementById('server-modal');
+      const serverStatusLabel = document.getElementById('server-status-label');
+      const serverLatency = document.getElementById('server-latency');
+      const themeValue = document.getElementById('theme-value');
+      const pushToggle = document.getElementById('push-toggle');
+      const unitBtns = Array.from(document.querySelectorAll('.unit-btn'));
+
+      let toastTimer = null;
+      const themes = ['Dark', 'Light', 'System'];
+      let themeIdx = 0;
+
+      function showToast(msg) {
+        toastText.textContent = msg;
+        toast.hidden = false;
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => { toast.hidden = true; }, 2200);
+      }
+
+      document.getElementById('server-row-btn').addEventListener('click', () => {
+        serverModal.hidden = false;
+      });
+      document.getElementById('close-server-modal').addEventListener('click', () => {
+        serverModal.hidden = true;
+      });
+
+      document.querySelectorAll('.server-option').forEach((opt) => {
+        opt.addEventListener('click', () => {
+          serverStatusLabel.textContent = opt.dataset.server;
+          serverLatency.textContent = opt.dataset.latency;
+          document.querySelectorAll('.server-option').forEach((o) => {
+            o.classList.toggle('border-dark-primary', o === opt);
+            o.classList.toggle('border-dark-border', o !== opt);
+          });
+          serverModal.hidden = true;
+          showToast(`Switched to ${opt.dataset.server.split(' · ')[0]}`);
+        });
+      });
+
+      document.getElementById('theme-row-btn').addEventListener('click', () => {
+        themeIdx = (themeIdx + 1) % themes.length;
+        themeValue.textContent = themes[themeIdx];
+        showToast(`Theme: ${themes[themeIdx]}`);
+      });
+
+      pushToggle.addEventListener('click', () => {
+        const isOn = pushToggle.getAttribute('aria-checked') === 'true';
+        const next = !isOn;
+        pushToggle.setAttribute('aria-checked', next ? 'true' : 'false');
+        const knob = pushToggle.querySelector('span');
+        if (next) {
+          pushToggle.className = 'shrink-0 w-12 h-7 rounded-full bg-dark-primary p-1 flex items-center justify-end transition duration-state-change ease-state-change';
+          knob.className = 'w-5 h-5 rounded-full bg-dark-on-primary block';
+        } else {
+          pushToggle.className = 'shrink-0 w-12 h-7 rounded-full bg-dark-surface-2 border border-dark-border p-1 flex items-center justify-start transition duration-state-change ease-state-change';
+          knob.className = 'w-5 h-5 rounded-full bg-dark-on-surface-variant block';
+        }
+        showToast(`Push notifications ${next ? 'enabled' : 'disabled'}`);
+      });
+
+      unitBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          unitBtns.forEach((b) => {
+            const active = b === btn;
+            b.setAttribute('aria-pressed', active ? 'true' : 'false');
+            b.className = active
+              ? 'unit-btn px-sm py-micro rounded-sm bg-dark-primary text-dark-on-primary font-mono text-mono-sm'
+              : 'unit-btn px-sm py-micro rounded-sm text-dark-on-surface-variant font-mono text-mono-sm';
+          });
+          showToast(`Temperature unit: ${btn.dataset.unit}`);
+        });
+      });
+
+      document.getElementById('sign-out-btn').addEventListener('click', () => {
+        showToast('Signed out of alex@example.com');
+      });
+    })();
+  </script>
+
+
+</body></html>

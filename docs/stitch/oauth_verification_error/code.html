@@ -1,0 +1,270 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OAuth Verification — JustLynk</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#FFFFFF',
+        'on-accent': '#090909',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-tint': '#22C55E',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-tint': '#F59E0B',
+        'error': '#DC2626',
+        'on-error': '#FFFFFF',
+        'error-tint': '#EF4444',
+        'info': '#2563EB',
+        'on-info': '#FFFFFF',
+        'info-tint': '#3B82F6',
+        'neutral': '#52525B',
+        'on-neutral': '#FFFFFF',
+        'light-background': '#F8F9FA',
+        'light-on-background': '#09090B',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#09090B',
+        'light-surface-2': '#F1F3F5',
+        'light-surface-3': '#E9ECEF',
+        'light-surface-variant': '#F1F3F5',
+        'light-on-surface-variant': '#52525B',
+        'light-border': '#E4E4E7',
+        'light-outline': '#D4D4D8',
+        'light-text-muted': '#71717A',
+        'light-primary': '#18181B',
+        'light-on-primary': '#FFFFFF',
+        'light-secondary': '#E4E4E7',
+        'light-on-secondary': '#18181B',
+        'light-glass-surface': '#FFFFFF',
+        'light-glass-border': '#D4D4D8',
+        'dark-background': '#090909',
+        'dark-on-background': '#F5F5F5',
+        'dark-surface': '#111111',
+        'dark-on-surface': '#F5F5F5',
+        'dark-surface-2': '#191919',
+        'dark-surface-3': '#222222',
+        'dark-surface-variant': '#191919',
+        'dark-on-surface-variant': '#A1A1AA',
+        'dark-border': '#2B2B2B',
+        'dark-outline': '#2B2B2B',
+        'dark-text-muted': '#71717A',
+        'dark-primary': '#FFFFFF',
+        'dark-on-primary': '#090909',
+        'dark-secondary': '#222222',
+        'dark-on-secondary': '#F5F5F5',
+        'dark-glass-surface': '#191919',
+        'dark-glass-border': '#3F3F46',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'micro': '4px',
+        'compact': '8px',
+        'sm': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'section': '32px',
+      },
+      fontFamily: {
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '-0.1px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'press': '100ms',
+        'state-change': '150ms',
+        'sheet-enter': '250ms',
+        'sheet-exit': '180ms',
+      },
+      transitionDelay: {
+        'press': '0ms',
+        'state-change': '0ms',
+        'sheet-enter': '0ms',
+        'sheet-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'press': 'ease-out',
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'sheet-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'sheet-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+
+    @keyframes oauth-bridge {
+      0% {
+        transform: translateX(-100%);
+      }
+      50% {
+        transform: translateX(35%);
+      }
+      100% {
+        transform: translateX(200%);
+      }
+    }
+
+    .oauth-bridge-bar {
+      animation: oauth-bridge 1.6s cubic-bezier(0.2, 0, 0, 1) infinite;
+    }
+  </style>
+</head>
+<body class="bg-dark-background text-dark-on-background font-body antialiased selection:bg-dark-primary selection:text-dark-on-primary">
+
+  <main class="min-h-[884px] w-full max-w-[430px] mx-auto px-md py-xl flex flex-col justify-between gap-lg bg-dark-background relative" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- 1. Primary State — Verifying OAuth Session -->
+    <section aria-label="Verifying OAuth session" class="flex-1 flex flex-col items-center justify-center gap-md my-auto py-md">
+      <div class="w-full rounded-xl bg-dark-glass-surface/85 backdrop-blur-md border border-dark-glass-border p-lg flex flex-col items-center text-center gap-lg shadow-sm">
+
+        <!-- Connected Icon Pairing: Google Mark <-> JustLynk Mark -->
+        <div class="flex items-center justify-center gap-sm" aria-hidden="true">
+          <div class="w-12 h-12 rounded-lg bg-dark-surface border border-dark-border flex items-center justify-center text-dark-primary">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M21.805 10.023H12.18v3.955h5.517c-.238 1.27-.956 2.346-2.036 3.068v2.548h3.296c1.928-1.775 3.04-4.39 3.04-7.482 0-.707-.064-1.39-.192-2.089Z"></path>
+              <path d="M12.18 22c2.754 0 5.063-.913 6.75-2.467l-3.296-2.548c-.913.612-2.08.974-3.454.974-2.656 0-4.906-1.793-5.71-4.205H3.063v2.63C4.742 19.72 8.194 22 12.18 22Z"></path>
+              <path d="M6.47 13.754A5.996 5.996 0 0 1 6.156 12c0-.608.106-1.198.314-1.754v-2.63H3.063A9.98 9.98 0 0 0 2 12c0 1.613.386 3.14 1.063 4.384l3.407-2.63Z"></path>
+              <path d="M12.18 6.041c1.497 0 2.842.515 3.9 1.526l2.926-2.926C17.239 2.996 14.93 2 12.18 2 8.194 2 4.742 4.28 3.063 7.616l3.407 2.63c.804-2.412 3.054-4.205 5.71-4.205Z"></path>
+            </svg>
+          </div>
+
+          <!-- Pulsing Monochrome Bridge Indicator -->
+          <div class="w-16 flex flex-col items-center gap-micro">
+            <div role="progressbar" aria-label="Exchanging OAuth token" class="w-full h-0.5 rounded-full bg-dark-surface-3 overflow-hidden">
+              <div class="w-7 h-full rounded-full bg-dark-primary oauth-bridge-bar"></div>
+            </div>
+          </div>
+
+          <div class="w-12 h-12 rounded-lg bg-dark-surface border border-dark-border flex items-center justify-center text-dark-primary">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+              <rect x="3" y="3" width="8" height="8" rx="2" stroke="currentColor" stroke-width="1.75"></rect>
+              <rect x="13" y="13" width="8" height="8" rx="2" stroke="currentColor" stroke-width="1.75"></rect>
+              <path d="M11 7H15C16.1046 7 17 7.89543 17 9V13" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"></path>
+            </svg>
+          </div>
+        </div>
+
+        <!-- Status Copy -->
+        <div class="flex flex-col gap-compact">
+          <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-background">
+            Signing you in...
+          </h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">
+            Verifying credentials with
+            <span data-design-text-token="mono-sm" class="px-compact py-0.5 rounded bg-dark-surface border border-dark-border font-mono text-mono-sm text-dark-on-surface">Official Cloud</span>.
+          </p>
+        </div>
+
+        <!-- TLS / Token Exchange Micro Note -->
+        <div class="inline-flex items-center gap-micro px-sm py-micro rounded-full bg-dark-surface border border-dark-border">
+          <span class="material-symbols-outlined text-body-md text-dark-on-surface-variant" aria-hidden="true">lock</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">Exchanging OAuth session token</span>
+        </div>
+
+      </div>
+
+      <!-- Subtle Cancel Text Button -->
+      <a href="../sign-in/SignIn.html" data-design-text-token="label-md" class="inline-flex items-center justify-center min-h-10 px-md rounded text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-md transition duration-press ease-press focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+        Cancel
+      </a>
+    </section>
+
+    <!-- 2. Compact Error Variant Card (UI Reference) -->
+    <section aria-label="Authentication error state reference" class="flex flex-col gap-compact">
+      <div class="flex items-center justify-between px-micro">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">Error / Retry Variant</span>
+        <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant">Reference</span>
+      </div>
+
+      <div role="alert" class="rounded-xl bg-error/5 backdrop-blur-md border border-error-tint/35 p-md flex flex-col gap-sm">
+        <div class="flex items-start gap-sm">
+          <div class="w-9 h-9 rounded-full bg-error/15 border border-error-tint/40 flex items-center justify-center text-error-tint shrink-0">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">gpp_bad</span>
+          </div>
+          <div class="flex flex-col gap-micro min-w-0">
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-background">
+              Sign-in couldn&#39;t be completed
+            </h2>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">
+              The server
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface">iot.myserver.com</span>
+              rejected the OAuth token or Google sign-in was cancelled.
+            </p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 gap-sm pt-micro">
+          <button id="retry-oauth-btn" type="button" class="min-h-11 px-md py-compact rounded bg-dark-primary text-dark-on-primary font-label text-label-md inline-flex items-center justify-center hover:opacity-90 active:scale-[0.98] transition duration-press ease-press focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+            <span>Try Again</span>
+          </button>
+
+          <a href="../server-selection/ServerSelection.html" class="min-h-11 px-md py-compact rounded bg-dark-surface border border-dark-border text-dark-on-surface font-label text-label-md inline-flex items-center justify-center hover:bg-dark-surface-2 active:scale-[0.98] transition duration-press ease-press focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+            Switch Server
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script>
+    (function () {
+      const retryBtn = document.getElementById('retry-oauth-btn');
+      if (retryBtn) {
+        retryBtn.addEventListener('click', function () {
+          const label = retryBtn.querySelector('span');
+          if (label) {
+            label.textContent = label.textContent === 'Try Again' ? 'Retrying...' : 'Try Again';
+          }
+        });
+      }
+    })();
+  </script>
+
+
+
+</body></html>

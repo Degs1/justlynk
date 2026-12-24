@@ -1,0 +1,400 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project Event Logs — JustLynk</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#FFFFFF',
+        'on-accent': '#090909',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-tint': '#22C55E',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-tint': '#F59E0B',
+        'error': '#DC2626',
+        'on-error': '#FFFFFF',
+        'error-tint': '#EF4444',
+        'info': '#2563EB',
+        'on-info': '#FFFFFF',
+        'info-tint': '#3B82F6',
+        'neutral': '#52525B',
+        'on-neutral': '#FFFFFF',
+        'light-background': '#F8F9FA',
+        'light-on-background': '#09090B',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#09090B',
+        'light-surface-2': '#F1F3F5',
+        'light-surface-3': '#E9ECEF',
+        'light-surface-variant': '#F1F3F5',
+        'light-on-surface-variant': '#52525B',
+        'light-border': '#E4E4E7',
+        'light-outline': '#D4D4D8',
+        'light-text-muted': '#71717A',
+        'light-primary': '#18181B',
+        'light-on-primary': '#FFFFFF',
+        'light-secondary': '#E4E4E7',
+        'light-on-secondary': '#18181B',
+        'light-glass-surface': '#FFFFFF',
+        'light-glass-border': '#D4D4D8',
+        'dark-background': '#090909',
+        'dark-on-background': '#F5F5F5',
+        'dark-surface': '#111111',
+        'dark-on-surface': '#F5F5F5',
+        'dark-surface-2': '#191919',
+        'dark-surface-3': '#222222',
+        'dark-surface-variant': '#191919',
+        'dark-on-surface-variant': '#A1A1AA',
+        'dark-border': '#2B2B2B',
+        'dark-outline': '#2B2B2B',
+        'dark-text-muted': '#71717A',
+        'dark-primary': '#FFFFFF',
+        'dark-on-primary': '#090909',
+        'dark-secondary': '#222222',
+        'dark-on-secondary': '#F5F5F5',
+        'dark-glass-surface': '#191919',
+        'dark-glass-border': '#3F3F46',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'micro': '4px',
+        'compact': '8px',
+        'sm': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'section': '32px',
+      },
+      fontFamily: {
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '-0.1px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'press': '100ms',
+        'state-change': '150ms',
+        'sheet-enter': '250ms',
+        'sheet-exit': '180ms',
+      },
+      transitionDelay: {
+        'press': '0ms',
+        'state-change': '0ms',
+        'sheet-enter': '0ms',
+        'sheet-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'press': 'ease-out',
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'sheet-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'sheet-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-dark-background text-dark-on-background font-body antialiased selection:bg-dark-primary selection:text-dark-on-primary">
+
+  <div class="min-h-[884px] w-full max-w-[430px] mx-auto flex flex-col bg-dark-background relative" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Contextual Project Top Bar (Shell Parity) -->
+    <header class="sticky top-0 z-20 bg-dark-background/90 backdrop-blur-md border-b border-dark-border">
+      <div class="px-md pt-md pb-sm flex items-center justify-between gap-sm">
+        <div class="flex items-center gap-sm min-w-0">
+          <a href="#projects" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Back to Projects" class="shrink-0 inline-flex items-center justify-center w-10 h-10 rounded-full bg-dark-surface border border-dark-border text-dark-on-surface hover:bg-dark-surface-2 active:scale-[0.96] transition duration-press ease-press">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_back</span>
+          </a>
+
+          <div class="flex flex-col min-w-0">
+            <div class="flex items-center gap-compact">
+              <h1 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-background truncate">Smart Greenhouse</h1>
+              <span class="w-2 h-2 rounded-full bg-success-tint shrink-0" aria-hidden="true"></span>
+            </div>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant tabular-nums">2 devices online · Live</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project Sub-Navigation Pill Tabs -->
+      <nav aria-label="Project sections" class="px-md pb-sm flex items-center gap-compact overflow-x-auto">
+        <a href="#dashboard" class="shrink-0 inline-flex items-center min-h-9 px-sm py-micro rounded-full bg-dark-surface border border-dark-border text-dark-on-surface-variant hover:bg-dark-surface-2 font-label text-label-sm transition duration-press ease-press">Dashboard</a>
+        <a href="#devices" class="shrink-0 inline-flex items-center min-h-9 px-sm py-micro rounded-full bg-dark-surface border border-dark-border text-dark-on-surface-variant hover:bg-dark-surface-2 font-label text-label-sm transition duration-press ease-press">Devices</a>
+        <a href="#variables" class="shrink-0 inline-flex items-center min-h-9 px-sm py-micro rounded-full bg-dark-surface border border-dark-border text-dark-on-surface-variant hover:bg-dark-surface-2 font-label text-label-sm transition duration-press ease-press">Variables</a>
+        <a href="#activity" class="shrink-0 inline-flex items-center min-h-9 px-sm py-micro rounded-full bg-dark-surface border border-dark-border text-dark-on-surface-variant hover:bg-dark-surface-2 font-label text-label-sm transition duration-press ease-press">Activity</a>
+        <a href="#automations" class="shrink-0 inline-flex items-center min-h-9 px-sm py-micro rounded-full bg-dark-surface border border-dark-border text-dark-on-surface-variant hover:bg-dark-surface-2 font-label text-label-sm transition duration-press ease-press">Automations</a>
+        <a href="#logs" aria-current="page" class="shrink-0 inline-flex items-center min-h-9 px-sm py-micro rounded-full bg-dark-primary text-dark-on-primary font-label text-label-sm">Logs</a>
+        <a href="#settings" class="shrink-0 inline-flex items-center min-h-9 px-sm py-micro rounded-full bg-dark-surface border border-dark-border text-dark-on-surface-variant hover:bg-dark-surface-2 font-label text-label-sm transition duration-press ease-press">Settings</a>
+      </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-md py-md flex flex-col gap-md">
+
+      <!-- Search & Live Tail Controls -->
+      <section aria-label="Search and live tail" class="flex flex-col gap-sm">
+        <div class="flex items-center gap-compact">
+          <div class="relative flex-1 min-w-0">
+            <span class="material-symbols-outlined text-[18px] text-dark-on-surface-variant absolute left-sm top-1/2 -translate-y-1/2 pointer-events-none" aria-hidden="true">search</span>
+            <input id="log-search" type="search" placeholder="Search logs, device ID, variable..." aria-label="Search logs, device ID, variable" class="w-full min-h-11 pl-10 pr-sm rounded bg-dark-surface border border-dark-border text-dark-on-surface placeholder:text-dark-on-surface-variant font-body text-body-sm focus:border-dark-primary focus:ring-0">
+          </div>
+
+          <button id="live-tail-btn" type="button" aria-pressed="true" class="shrink-0 inline-flex items-center gap-compact min-h-11 px-sm rounded-full bg-dark-glass-surface/80 backdrop-blur-md border border-dark-glass-border text-dark-on-surface font-label text-label-sm transition duration-press ease-press">
+            <span id="live-tail-dot" class="w-2 h-2 rounded-full bg-success-tint animate-pulse" aria-hidden="true"></span>
+            <span id="live-tail-label">Live</span>
+          </button>
+        </div>
+
+        <!-- Event-type Filter Chips -->
+        <div role="group" aria-label="Filter by event type" class="flex items-center gap-compact overflow-x-auto pb-micro">
+          <button type="button" data-filter="All" aria-pressed="true" class="log-chip shrink-0 inline-flex items-center min-h-9 px-sm rounded-full bg-dark-primary text-dark-on-primary font-label text-label-sm transition duration-press ease-press">All</button>
+          <button type="button" data-filter="Connected" aria-pressed="false" class="log-chip shrink-0 inline-flex items-center min-h-9 px-sm rounded-full bg-dark-surface border border-dark-border text-dark-on-surface-variant hover:bg-dark-surface-2 font-label text-label-sm transition duration-press ease-press">Connected</button>
+          <button type="button" data-filter="Disconnected" aria-pressed="false" class="log-chip shrink-0 inline-flex items-center min-h-9 px-sm rounded-full bg-dark-surface border border-dark-border text-dark-on-surface-variant hover:bg-dark-surface-2 font-label text-label-sm transition duration-press ease-press">Disconnected</button>
+          <button type="button" data-filter="Telemetry" aria-pressed="false" class="log-chip shrink-0 inline-flex items-center min-h-9 px-sm rounded-full bg-dark-surface border border-dark-border text-dark-on-surface-variant hover:bg-dark-surface-2 font-label text-label-sm transition duration-press ease-press">Telemetry</button>
+          <button type="button" data-filter="Command" aria-pressed="false" class="log-chip shrink-0 inline-flex items-center min-h-9 px-sm rounded-full bg-dark-surface border border-dark-border text-dark-on-surface-variant hover:bg-dark-surface-2 font-label text-label-sm transition duration-press ease-press">Command</button>
+          <button type="button" data-filter="Automation" aria-pressed="false" class="log-chip shrink-0 inline-flex items-center min-h-9 px-sm rounded-full bg-dark-surface border border-dark-border text-dark-on-surface-variant hover:bg-dark-surface-2 font-label text-label-sm transition duration-press ease-press">Automation</button>
+          <button type="button" data-filter="Auth Failure" aria-pressed="false" class="log-chip shrink-0 inline-flex items-center min-h-9 px-sm rounded-full bg-dark-surface border border-dark-border text-dark-on-surface-variant hover:bg-dark-surface-2 font-label text-label-sm transition duration-press ease-press">Auth Failure</button>
+          <button type="button" data-filter="Error" aria-pressed="false" class="log-chip shrink-0 inline-flex items-center min-h-9 px-sm rounded-full bg-dark-surface border border-dark-border text-dark-on-surface-variant hover:bg-dark-surface-2 font-label text-label-sm transition duration-press ease-press">Error</button>
+        </div>
+      </section>
+
+      <!-- Event Log Stream Container -->
+      <section aria-label="Event log stream" class="rounded-md bg-dark-surface border border-dark-border divide-y divide-dark-border overflow-hidden">
+
+        <!-- Row 1: TELEMETRY -->
+        <article data-log-type="Telemetry" data-search="telemetry temperature soil_moisture mqtt esp32-greenhouse-01" class="log-row flex flex-col">
+          <button type="button" aria-expanded="false" class="log-trigger w-full text-left p-sm hover:bg-dark-surface-2 flex flex-col gap-micro transition duration-press ease-press">
+            <div class="flex items-center justify-between gap-sm">
+              <div class="flex items-center gap-compact min-w-0">
+                <span class="w-2 h-2 rounded-full bg-info-tint shrink-0" aria-hidden="true"></span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface">TELEMETRY</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant truncate">ESP32-Greenhouse-01</span>
+              </div>
+              <span data-design-text-token="mono-sm" class="shrink-0 font-mono text-mono-sm text-dark-on-surface-variant tabular-nums">21:14:08.42</span>
+            </div>
+            <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface break-words">[TELEMETRY] temperature=27.4, soil_moisture=64 (MQTT)</p>
+          </button>
+          <div class="log-detail px-sm pb-sm pt-micro bg-dark-surface-2 border-t border-dark-border flex flex-col gap-micro" hidden>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant">2026-12-22T21:14:08.420Z · topic: prj_7k29xm/telemetry</span>
+            <pre data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface whitespace-pre-wrap break-all">{&#34;deviceId&#34;:&#34;dev_9f4a21c&#34;,&#34;protocol&#34;:&#34;MQTT&#34;,&#34;payload&#34;:{&#34;temperature&#34;:27.4,&#34;soil_moisture&#34;:64}}</pre>
+          </div>
+        </article>
+
+        <!-- Row 2: COMMAND -->
+        <article data-log-type="Command" data-search="command pump_status true dashboard user" class="log-row flex flex-col">
+          <button type="button" aria-expanded="false" class="log-trigger w-full text-left p-sm hover:bg-dark-surface-2 flex flex-col gap-micro transition duration-press ease-press">
+            <div class="flex items-center justify-between gap-sm">
+              <div class="flex items-center gap-compact min-w-0">
+                <span class="w-2 h-2 rounded-full bg-dark-primary shrink-0" aria-hidden="true"></span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface">COMMAND</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant truncate">User</span>
+              </div>
+              <span data-design-text-token="mono-sm" class="shrink-0 font-mono text-mono-sm text-dark-on-surface-variant tabular-nums">21:13:51.10</span>
+            </div>
+            <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface break-words">[COMMAND] pump_status → true (via Dashboard)</p>
+          </button>
+          <div class="log-detail px-sm pb-sm pt-micro bg-dark-surface-2 border-t border-dark-border flex flex-col gap-micro" hidden>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant">2026-12-22T21:13:51.104Z · ack: 18ms</span>
+            <pre data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface whitespace-pre-wrap break-all">{&#34;variable&#34;:&#34;pump_status&#34;,&#34;value&#34;:true,&#34;source&#34;:&#34;dashboard_ui&#34;,&#34;target&#34;:&#34;dev_9f4a21c&#34;}</pre>
+          </div>
+        </article>
+
+        <!-- Row 3: AUTOMATION -->
+        <article data-log-type="Automation" data-search="automation auto-water dry soil executed" class="log-row flex flex-col">
+          <button type="button" aria-expanded="false" class="log-trigger w-full text-left p-sm hover:bg-dark-surface-2 flex flex-col gap-micro transition duration-press ease-press">
+            <div class="flex items-center justify-between gap-sm">
+              <div class="flex items-center gap-compact min-w-0">
+                <span class="w-2 h-2 rounded-full bg-success-tint shrink-0" aria-hidden="true"></span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface">AUTOMATION</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant truncate">Automation</span>
+              </div>
+              <span data-design-text-token="mono-sm" class="shrink-0 font-mono text-mono-sm text-dark-on-surface-variant tabular-nums">21:10:12.05</span>
+            </div>
+            <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface break-words">[AUTOMATION] Rule &#34;Auto-Water Dry Soil&#34; executed</p>
+          </button>
+          <div class="log-detail px-sm pb-sm pt-micro bg-dark-surface-2 border-t border-dark-border flex flex-col gap-micro" hidden>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant">2026-12-22T21:10:12.052Z · rule_id: aut_31c8</span>
+            <pre data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface whitespace-pre-wrap break-all">{&#34;rule&#34;:&#34;Auto-Water Dry Soil&#34;,&#34;condition&#34;:&#34;soil_moisture &lt; 35&#34;,&#34;action&#34;:&#34;pump_status = true&#34;}</pre>
+          </div>
+        </article>
+
+        <!-- Row 4: AUTH_FAIL (subtle red/amber highlight) -->
+        <article data-log-type="Auth Failure" data-search="auth_fail invalid token dev_4a9c10 http 401" class="log-row flex flex-col bg-error/10 border-l-2 border-error-tint">
+          <button type="button" aria-expanded="false" class="log-trigger w-full text-left p-sm hover:bg-dark-surface-2 flex flex-col gap-micro transition duration-press ease-press">
+            <div class="flex items-center justify-between gap-sm">
+              <div class="flex items-center gap-compact min-w-0">
+                <span class="w-2 h-2 rounded-full bg-error-tint shrink-0" aria-hidden="true"></span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-error-tint">AUTH_FAIL</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant truncate">dev_4a9c10</span>
+              </div>
+              <span data-design-text-token="mono-sm" class="shrink-0 font-mono text-mono-sm text-dark-on-surface-variant tabular-nums">21:08:44.89</span>
+            </div>
+            <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface break-words">[AUTH_FAIL] Invalid token from dev_4a9c10 (HTTP 401)</p>
+          </button>
+          <div class="log-detail px-sm pb-sm pt-micro bg-dark-surface-2 border-t border-dark-border flex flex-col gap-micro" hidden>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-error-tint">2026-12-22T21:08:44.891Z · HTTP 401 Unauthorized</span>
+            <pre data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface whitespace-pre-wrap break-all">{&#34;deviceId&#34;:&#34;dev_4a9c10&#34;,&#34;ip&#34;:&#34;192.168.1.48&#34;,&#34;reason&#34;:&#34;signature_mismatch&#34;}</pre>
+          </div>
+        </article>
+
+        <!-- Row 5: DISCONNECTED -->
+        <article data-log-type="Disconnected" data-search="disconnected esp8266-pumpnode lost heartbeat" class="log-row flex flex-col">
+          <button type="button" aria-expanded="false" class="log-trigger w-full text-left p-sm hover:bg-dark-surface-2 flex flex-col gap-micro transition duration-press ease-press">
+            <div class="flex items-center justify-between gap-sm">
+              <div class="flex items-center gap-compact min-w-0">
+                <span class="w-2 h-2 rounded-full bg-warning-tint shrink-0" aria-hidden="true"></span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-warning-tint">DISCONNECTED</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant truncate">ESP8266-PumpNode</span>
+              </div>
+              <span data-design-text-token="mono-sm" class="shrink-0 font-mono text-mono-sm text-dark-on-surface-variant tabular-nums">19:14:02.18</span>
+            </div>
+            <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface break-words">[DISCONNECTED] ESP8266-PumpNode lost heartbeat</p>
+          </button>
+          <div class="log-detail px-sm pb-sm pt-micro bg-dark-surface-2 border-t border-dark-border flex flex-col gap-micro" hidden>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant">2026-12-22T19:14:02.180Z · timeout: 60s</span>
+            <pre data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface whitespace-pre-wrap break-all">{&#34;deviceId&#34;:&#34;dev_2e8c09a&#34;,&#34;protocol&#34;:&#34;WebSocket&#34;,&#34;reason&#34;:&#34;heartbeat_timeout&#34;}</pre>
+          </div>
+        </article>
+
+        <!-- Row 6: CONNECTED -->
+        <article data-log-type="Connected" data-search="connected esp32-greenhouse-01 mqtt authenticated" class="log-row flex flex-col">
+          <button type="button" aria-expanded="false" class="log-trigger w-full text-left p-sm hover:bg-dark-surface-2 flex flex-col gap-micro transition duration-press ease-press">
+            <div class="flex items-center justify-between gap-sm">
+              <div class="flex items-center gap-compact min-w-0">
+                <span class="w-2 h-2 rounded-full bg-success-tint shrink-0" aria-hidden="true"></span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-success-tint">CONNECTED</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant truncate">ESP32-Greenhouse-01</span>
+              </div>
+              <span data-design-text-token="mono-sm" class="shrink-0 font-mono text-mono-sm text-dark-on-surface-variant tabular-nums">19:02:19.04</span>
+            </div>
+            <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface break-words">[CONNECTED] Authenticated session established (MQTT)</p>
+          </button>
+          <div class="log-detail px-sm pb-sm pt-micro bg-dark-surface-2 border-t border-dark-border flex flex-col gap-micro" hidden>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant">2026-12-22T19:02:19.040Z · tls: 1.3</span>
+            <pre data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface whitespace-pre-wrap break-all">{&#34;deviceId&#34;:&#34;dev_9f4a21c&#34;,&#34;protocol&#34;:&#34;MQTT&#34;,&#34;session&#34;:&#34;sess_812a&#34;}</pre>
+          </div>
+        </article>
+
+      </section>
+
+      <!-- Empty State -->
+      <section id="empty-logs" hidden aria-label="No matching logs" class="p-xl rounded-md bg-dark-surface border border-dark-border flex flex-col items-center text-center gap-sm">
+        <span class="material-symbols-outlined text-[32px] text-dark-on-surface-variant" aria-hidden="true">receipt_long</span>
+        <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">No matching log events</h3>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Try clearing your search query or selecting All events.</p>
+      </section>
+
+    </main>
+
+  </div>
+
+  <script>
+    (function () {
+      const searchInput = document.getElementById('log-search');
+      const liveBtn = document.getElementById('live-tail-btn');
+      const liveDot = document.getElementById('live-tail-dot');
+      const liveLabel = document.getElementById('live-tail-label');
+      const chips = Array.from(document.querySelectorAll('.log-chip'));
+      const rows = Array.from(document.querySelectorAll('.log-row'));
+      const emptyEl = document.getElementById('empty-logs');
+
+      let activeType = 'All';
+
+      function applyFilters() {
+        const q = (searchInput.value || '').trim().toLowerCase();
+        let visible = 0;
+        rows.forEach((row) => {
+          const type = row.dataset.logType;
+          const text = (row.dataset.search || '').toLowerCase();
+          const matchType = activeType === 'All' || type === activeType;
+          const matchQuery = !q || text.includes(q);
+          const show = matchType && matchQuery;
+          row.hidden = !show;
+          if (show) visible++;
+        });
+        emptyEl.hidden = visible > 0;
+      }
+
+      chips.forEach((chip) => {
+        chip.addEventListener('click', () => {
+          activeType = chip.dataset.filter;
+          chips.forEach((c) => {
+            const active = c === chip;
+            c.setAttribute('aria-pressed', active ? 'true' : 'false');
+            c.className = active
+              ? 'log-chip shrink-0 inline-flex items-center min-h-9 px-sm rounded-full bg-dark-primary text-dark-on-primary font-label text-label-sm transition duration-press ease-press'
+              : 'log-chip shrink-0 inline-flex items-center min-h-9 px-sm rounded-full bg-dark-surface border border-dark-border text-dark-on-surface-variant hover:bg-dark-surface-2 font-label text-label-sm transition duration-press ease-press';
+          });
+          applyFilters();
+        });
+      });
+
+      searchInput.addEventListener('input', applyFilters);
+
+      liveBtn.addEventListener('click', () => {
+        const isLive = liveBtn.getAttribute('aria-pressed') === 'true';
+        const next = !isLive;
+        liveBtn.setAttribute('aria-pressed', next ? 'true' : 'false');
+        liveLabel.textContent = next ? 'Live' : 'Paused';
+        liveDot.className = next
+          ? 'w-2 h-2 rounded-full bg-success-tint animate-pulse'
+          : 'w-2 h-2 rounded-full bg-dark-on-surface-variant';
+      });
+
+      rows.forEach((row) => {
+        const trigger = row.querySelector('.log-trigger');
+        const detail = row.querySelector('.log-detail');
+        trigger.addEventListener('click', () => {
+          const expanded = trigger.getAttribute('aria-expanded') === 'true';
+          trigger.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+          detail.hidden = expanded;
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

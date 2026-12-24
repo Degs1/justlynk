@@ -1,0 +1,657 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project Variables — JustLynk</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#FFFFFF',
+        'on-accent': '#090909',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-tint': '#22C55E',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-tint': '#F59E0B',
+        'error': '#DC2626',
+        'on-error': '#FFFFFF',
+        'error-tint': '#EF4444',
+        'info': '#2563EB',
+        'on-info': '#FFFFFF',
+        'info-tint': '#3B82F6',
+        'neutral': '#52525B',
+        'on-neutral': '#FFFFFF',
+        'light-background': '#F8F9FA',
+        'light-on-background': '#09090B',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#09090B',
+        'light-surface-2': '#F1F3F5',
+        'light-surface-3': '#E9ECEF',
+        'light-surface-variant': '#F1F3F5',
+        'light-on-surface-variant': '#52525B',
+        'light-border': '#E4E4E7',
+        'light-outline': '#D4D4D8',
+        'light-text-muted': '#71717A',
+        'light-primary': '#18181B',
+        'light-on-primary': '#FFFFFF',
+        'light-secondary': '#E4E4E7',
+        'light-on-secondary': '#18181B',
+        'light-glass-surface': '#FFFFFF',
+        'light-glass-border': '#D4D4D8',
+        'dark-background': '#090909',
+        'dark-on-background': '#F5F5F5',
+        'dark-surface': '#111111',
+        'dark-on-surface': '#F5F5F5',
+        'dark-surface-2': '#191919',
+        'dark-surface-3': '#222222',
+        'dark-surface-variant': '#191919',
+        'dark-on-surface-variant': '#A1A1AA',
+        'dark-border': '#2B2B2B',
+        'dark-outline': '#2B2B2B',
+        'dark-text-muted': '#71717A',
+        'dark-primary': '#FFFFFF',
+        'dark-on-primary': '#090909',
+        'dark-secondary': '#222222',
+        'dark-on-secondary': '#F5F5F5',
+        'dark-glass-surface': '#191919',
+        'dark-glass-border': '#3F3F46',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'micro': '4px',
+        'compact': '8px',
+        'sm': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'section': '32px',
+      },
+      fontFamily: {
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '-0.1px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'press': '100ms',
+        'state-change': '150ms',
+        'sheet-enter': '250ms',
+        'sheet-exit': '180ms',
+      },
+      transitionDelay: {
+        'press': '0ms',
+        'state-change': '0ms',
+        'sheet-enter': '0ms',
+        'sheet-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'press': 'ease-out',
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'sheet-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'sheet-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-dark-background text-dark-on-background font-body antialiased selection:bg-dark-primary selection:text-dark-on-primary">
+
+  <div class="min-h-[884px] w-full max-w-[430px] mx-auto flex flex-col bg-dark-background relative" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Contextual Project Top Bar (Shell Parity) -->
+    <header class="sticky top-0 z-20 bg-dark-background/90 backdrop-blur-md border-b border-dark-border">
+      <div class="px-md pt-md pb-sm flex items-center justify-between gap-sm">
+        <div class="flex items-center gap-sm min-w-0">
+          <a href="#projects" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Back to Projects" class="shrink-0 inline-flex items-center justify-center w-10 h-10 rounded-full bg-dark-surface border border-dark-border text-dark-on-surface hover:bg-dark-surface-2 active:scale-[0.96] transition duration-press ease-press">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_back</span>
+          </a>
+
+          <div class="flex flex-col min-w-0">
+            <div class="flex items-center gap-compact">
+              <h1 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-background truncate">Smart Greenhouse</h1>
+              <span class="w-2 h-2 rounded-full bg-success-tint shrink-0" aria-hidden="true"></span>
+            </div>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant tabular-nums">2 devices online · Live</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project Sub-Navigation Pill Tabs -->
+      <nav aria-label="Project sections" class="px-md pb-sm flex items-center gap-compact overflow-x-auto">
+        <a href="#dashboard" class="shrink-0 inline-flex items-center min-h-9 px-sm py-micro rounded-full bg-dark-surface border border-dark-border text-dark-on-surface-variant hover:bg-dark-surface-2 font-label text-label-sm transition duration-press ease-press">Dashboard</a>
+        <a href="#devices" class="shrink-0 inline-flex items-center min-h-9 px-sm py-micro rounded-full bg-dark-surface border border-dark-border text-dark-on-surface-variant hover:bg-dark-surface-2 font-label text-label-sm transition duration-press ease-press">Devices</a>
+        <a href="#variables" aria-current="page" class="shrink-0 inline-flex items-center min-h-9 px-sm py-micro rounded-full bg-dark-primary text-dark-on-primary font-label text-label-sm">Variables</a>
+        <a href="#activity" class="shrink-0 inline-flex items-center min-h-9 px-sm py-micro rounded-full bg-dark-surface border border-dark-border text-dark-on-surface-variant hover:bg-dark-surface-2 font-label text-label-sm transition duration-press ease-press">Activity</a>
+        <a href="#automations" class="shrink-0 inline-flex items-center min-h-9 px-sm py-micro rounded-full bg-dark-surface border border-dark-border text-dark-on-surface-variant hover:bg-dark-surface-2 font-label text-label-sm transition duration-press ease-press">Automations</a>
+        <a href="#logs" class="shrink-0 inline-flex items-center min-h-9 px-sm py-micro rounded-full bg-dark-surface border border-dark-border text-dark-on-surface-variant hover:bg-dark-surface-2 font-label text-label-sm transition duration-press ease-press">Logs</a>
+        <a href="#settings" class="shrink-0 inline-flex items-center min-h-9 px-sm py-micro rounded-full bg-dark-surface border border-dark-border text-dark-on-surface-variant hover:bg-dark-surface-2 font-label text-label-sm transition duration-press ease-press">Settings</a>
+      </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-md py-md flex flex-col gap-md">
+
+      <!-- Toast Feedback -->
+      <div id="variables-toast" hidden role="status" class="px-md py-compact rounded bg-dark-glass-surface/90 backdrop-blur-md border border-dark-glass-border flex items-center justify-between gap-sm">
+        <span id="variables-toast-text" data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface">Identifier copied</span>
+        <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-success-tint">OK</span>
+      </div>
+
+      <!-- Search & Action Bar -->
+      <section aria-label="Search and create variables" class="flex flex-col gap-sm">
+        <div class="flex items-center gap-compact">
+          <div class="relative flex-1 min-w-0">
+            <span class="material-symbols-outlined text-[18px] text-dark-on-surface-variant absolute left-sm top-1/2 -translate-y-1/2 pointer-events-none" aria-hidden="true">search</span>
+            <input id="variable-search" type="search" placeholder="Filter variables..." aria-label="Filter variables" class="w-full min-h-11 pl-10 pr-sm rounded bg-dark-surface border border-dark-border text-dark-on-surface placeholder:text-dark-on-surface-variant font-body text-body-md focus:border-dark-primary focus:ring-0">
+          </div>
+
+          <button id="open-new-variable" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="shrink-0 inline-flex items-center justify-center gap-micro min-h-11 px-sm py-compact rounded bg-dark-primary text-dark-on-primary hover:opacity-90 active:scale-[0.98] transition duration-press ease-press">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">New Variable</span>
+          </button>
+        </div>
+
+        <!-- Data Type Filter Chips -->
+        <div role="group" aria-label="Filter by data type" class="flex items-center gap-compact overflow-x-auto pb-micro">
+          <button type="button" data-filter="All" aria-pressed="true" class="type-chip shrink-0 inline-flex items-center min-h-9 px-sm rounded-full bg-dark-primary text-dark-on-primary font-label text-label-sm transition duration-press ease-press">All</button>
+          <button type="button" data-filter="Float" aria-pressed="false" class="type-chip shrink-0 inline-flex items-center min-h-9 px-sm rounded-full bg-dark-surface border border-dark-border text-dark-on-surface-variant hover:bg-dark-surface-2 font-label text-label-sm transition duration-press ease-press">Float</button>
+          <button type="button" data-filter="Integer" aria-pressed="false" class="type-chip shrink-0 inline-flex items-center min-h-9 px-sm rounded-full bg-dark-surface border border-dark-border text-dark-on-surface-variant hover:bg-dark-surface-2 font-label text-label-sm transition duration-press ease-press">Integer</button>
+          <button type="button" data-filter="Boolean" aria-pressed="false" class="type-chip shrink-0 inline-flex items-center min-h-9 px-sm rounded-full bg-dark-surface border border-dark-border text-dark-on-surface-variant hover:bg-dark-surface-2 font-label text-label-sm transition duration-press ease-press">Boolean</button>
+          <button type="button" data-filter="String" aria-pressed="false" class="type-chip shrink-0 inline-flex items-center min-h-9 px-sm rounded-full bg-dark-surface border border-dark-border text-dark-on-surface-variant hover:bg-dark-surface-2 font-label text-label-sm transition duration-press ease-press">String</button>
+        </div>
+      </section>
+
+      <!-- Section Summary -->
+      <div class="flex items-center justify-between gap-sm">
+        <h2 data-design-text-token="label-md" class="font-label text-label-md text-dark-on-surface-variant">Project Variables</h2>
+        <span id="variable-count" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant tabular-nums">5 variables</span>
+      </div>
+
+      <!-- Variables List -->
+      <section id="variables-list" aria-label="Variables list" class="flex flex-col gap-sm">
+
+        <!-- Variable 1: Temperature -->
+        <article data-var-id="temperature" data-var-label="Temperature" data-var-type="Float" data-var-value="27.4" data-var-unit="°C" data-var-updated="3s ago" data-var-widgets="Temperature Card, Climate Chart" class="variable-card p-md rounded-md bg-dark-surface border border-dark-border hover:border-dark-glass-border flex flex-col gap-sm transition duration-state-change ease-state-change cursor-pointer">
+          <div class="flex items-start justify-between gap-sm">
+            <div class="flex flex-col gap-micro min-w-0">
+              <div class="flex items-center gap-compact flex-wrap">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Temperature</h3>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant px-compact py-micro rounded-full bg-dark-surface-2 border border-dark-border">Float</span>
+              </div>
+              <div class="flex items-center gap-micro">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant">temperature</span>
+                <button type="button" data-copy="temperature" aria-label="Copy identifier temperature" class="copy-var-btn inline-flex items-center justify-center w-7 h-7 rounded text-dark-on-surface-variant hover:text-dark-on-surface hover:bg-dark-surface-2">
+                  <span class="material-symbols-outlined text-[15px]" aria-hidden="true">content_copy</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="shrink-0 flex flex-col items-end">
+              <span data-design-text-token="mono-lg" class="font-mono text-mono-lg text-dark-on-background tabular-nums">27.4</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant">°C</span>
+            </div>
+          </div>
+
+          <footer class="flex items-center justify-between gap-sm pt-compact border-t border-dark-border">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant tabular-nums">3s ago</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Linked to 2 widgets</span>
+          </footer>
+        </article>
+
+        <!-- Variable 2: Soil Moisture -->
+        <article data-var-id="soil_moisture" data-var-label="Soil Moisture" data-var-type="Float" data-var-value="64.0" data-var-unit="%" data-var-updated="4s ago" data-var-widgets="Soil Moisture Gauge" class="variable-card p-md rounded-md bg-dark-surface border border-dark-border hover:border-dark-glass-border flex flex-col gap-sm transition duration-state-change ease-state-change cursor-pointer">
+          <div class="flex items-start justify-between gap-sm">
+            <div class="flex flex-col gap-micro min-w-0">
+              <div class="flex items-center gap-compact flex-wrap">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Soil Moisture</h3>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant px-compact py-micro rounded-full bg-dark-surface-2 border border-dark-border">Float</span>
+              </div>
+              <div class="flex items-center gap-micro">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant">soil_moisture</span>
+                <button type="button" data-copy="soil_moisture" aria-label="Copy identifier soil_moisture" class="copy-var-btn inline-flex items-center justify-center w-7 h-7 rounded text-dark-on-surface-variant hover:text-dark-on-surface hover:bg-dark-surface-2">
+                  <span class="material-symbols-outlined text-[15px]" aria-hidden="true">content_copy</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="shrink-0 flex flex-col items-end">
+              <span data-design-text-token="mono-lg" class="font-mono text-mono-lg text-dark-on-background tabular-nums">64.0</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant">%</span>
+            </div>
+          </div>
+
+          <footer class="flex items-center justify-between gap-sm pt-compact border-t border-dark-border">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant tabular-nums">4s ago</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Linked to 1 widget</span>
+          </footer>
+        </article>
+
+        <!-- Variable 3: Water Pump -->
+        <article data-var-id="pump_status" data-var-label="Water Pump" data-var-type="Boolean" data-var-value="true" data-var-unit data-var-updated="14m ago" data-var-widgets="Water Pump Switch, Pump Status LED" class="variable-card p-md rounded-md bg-dark-surface border border-dark-border hover:border-dark-glass-border flex flex-col gap-sm transition duration-state-change ease-state-change cursor-pointer">
+          <div class="flex items-start justify-between gap-sm">
+            <div class="flex flex-col gap-micro min-w-0">
+              <div class="flex items-center gap-compact flex-wrap">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Water Pump</h3>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant px-compact py-micro rounded-full bg-dark-surface-2 border border-dark-border">Boolean</span>
+              </div>
+              <div class="flex items-center gap-micro">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant">pump_status</span>
+                <button type="button" data-copy="pump_status" aria-label="Copy identifier pump_status" class="copy-var-btn inline-flex items-center justify-center w-7 h-7 rounded text-dark-on-surface-variant hover:text-dark-on-surface hover:bg-dark-surface-2">
+                  <span class="material-symbols-outlined text-[15px]" aria-hidden="true">content_copy</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="shrink-0 flex flex-col items-end">
+              <span data-design-text-token="mono-lg" class="font-mono text-mono-lg text-success-tint tabular-nums">true</span>
+            </div>
+          </div>
+
+          <footer class="flex items-center justify-between gap-sm pt-compact border-t border-dark-border">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant tabular-nums">14m ago</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Linked to 2 widgets</span>
+          </footer>
+        </article>
+
+        <!-- Variable 4: Fan Speed -->
+        <article data-var-id="fan_rpm" data-var-label="Fan Speed" data-var-type="Integer" data-var-value="1450" data-var-unit="RPM" data-var-updated="8s ago" data-var-widgets="Exhaust Fan Slider" class="variable-card p-md rounded-md bg-dark-surface border border-dark-border hover:border-dark-glass-border flex flex-col gap-sm transition duration-state-change ease-state-change cursor-pointer">
+          <div class="flex items-start justify-between gap-sm">
+            <div class="flex flex-col gap-micro min-w-0">
+              <div class="flex items-center gap-compact flex-wrap">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Fan Speed</h3>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant px-compact py-micro rounded-full bg-dark-surface-2 border border-dark-border">Integer</span>
+              </div>
+              <div class="flex items-center gap-micro">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant">fan_rpm</span>
+                <button type="button" data-copy="fan_rpm" aria-label="Copy identifier fan_rpm" class="copy-var-btn inline-flex items-center justify-center w-7 h-7 rounded text-dark-on-surface-variant hover:text-dark-on-surface hover:bg-dark-surface-2">
+                  <span class="material-symbols-outlined text-[15px]" aria-hidden="true">content_copy</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="shrink-0 flex flex-col items-end">
+              <span data-design-text-token="mono-lg" class="font-mono text-mono-lg text-dark-on-background tabular-nums">1450</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant">RPM</span>
+            </div>
+          </div>
+
+          <footer class="flex items-center justify-between gap-sm pt-compact border-t border-dark-border">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant tabular-nums">8s ago</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Linked to 1 widget</span>
+          </footer>
+        </article>
+
+        <!-- Variable 5: System Mode -->
+        <article data-var-id="op_mode" data-var-label="System Mode" data-var-type="String" data-var-value="&#34;AUTO&#34;" data-var-unit data-var-updated="1h ago" data-var-widgets="Mode Label" class="variable-card p-md rounded-md bg-dark-surface border border-dark-border hover:border-dark-glass-border flex flex-col gap-sm transition duration-state-change ease-state-change cursor-pointer">
+          <div class="flex items-start justify-between gap-sm">
+            <div class="flex flex-col gap-micro min-w-0">
+              <div class="flex items-center gap-compact flex-wrap">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">System Mode</h3>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant px-compact py-micro rounded-full bg-dark-surface-2 border border-dark-border">String</span>
+              </div>
+              <div class="flex items-center gap-micro">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant">op_mode</span>
+                <button type="button" data-copy="op_mode" aria-label="Copy identifier op_mode" class="copy-var-btn inline-flex items-center justify-center w-7 h-7 rounded text-dark-on-surface-variant hover:text-dark-on-surface hover:bg-dark-surface-2">
+                  <span class="material-symbols-outlined text-[15px]" aria-hidden="true">content_copy</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="shrink-0 flex flex-col items-end">
+              <span data-design-text-token="mono-lg" class="font-mono text-mono-lg text-dark-on-background">&#34;AUTO&#34;</span>
+            </div>
+          </div>
+
+          <footer class="flex items-center justify-between gap-sm pt-compact border-t border-dark-border">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant tabular-nums">1h ago</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Linked to 1 widget</span>
+          </footer>
+        </article>
+
+      </section>
+
+      <!-- Empty State -->
+      <section id="empty-variables" hidden aria-label="No matching variables" class="p-xl rounded-md bg-dark-surface border border-dark-border flex flex-col items-center text-center gap-sm">
+        <span class="material-symbols-outlined text-[32px] text-dark-on-surface-variant" aria-hidden="true">tune</span>
+        <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">No matching variables</h3>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Try another search query or switch data type filters.</p>
+      </section>
+
+    </main>
+
+    <!-- Edit Variable Sheet (Liquid Glass) -->
+    <div id="edit-var-modal" hidden role="dialog" aria-modal="true" aria-labelledby="edit-var-title" class="fixed inset-0 z-40 flex items-end justify-center bg-dark-background/80 backdrop-blur-sm">
+      <div class="w-full max-w-[430px] p-md rounded-t-xl bg-dark-glass-surface/95 backdrop-blur-md border-t border-x border-dark-glass-border flex flex-col gap-md">
+        <header class="flex items-center justify-between gap-sm">
+          <div class="flex flex-col">
+            <h2 id="edit-var-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface">Edit Variable</h2>
+            <span id="edit-var-identifier" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant">temperature</span>
+          </div>
+          <button id="close-edit-modal" type="button" aria-label="Close edit sheet" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-dark-surface border border-dark-border text-dark-on-surface">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+          </button>
+        </header>
+
+        <div class="flex flex-col gap-sm">
+          <label class="flex flex-col gap-micro">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-dark-on-surface">Display Label</span>
+            <input id="edit-label-input" type="text" class="w-full min-h-11 px-sm rounded bg-dark-surface border border-dark-border text-dark-on-surface font-body text-body-md focus:border-dark-primary focus:ring-0">
+          </label>
+
+          <div class="grid grid-cols-2 gap-sm">
+            <div class="p-sm rounded bg-dark-surface border border-dark-border flex flex-col gap-micro">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">Data Type</span>
+              <span id="edit-type-display" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface">Float</span>
+            </div>
+            <label class="flex flex-col gap-micro">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">Unit</span>
+              <input id="edit-unit-input" type="text" placeholder="Optional" class="w-full min-h-11 px-sm rounded bg-dark-surface border border-dark-border text-dark-on-surface font-mono text-mono-sm focus:border-dark-primary focus:ring-0">
+            </label>
+          </div>
+
+          <div class="p-sm rounded bg-dark-surface border border-dark-border flex flex-col gap-micro">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">Linked Widgets</span>
+            <span id="edit-widgets-display" data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface">Temperature Card, Climate Chart</span>
+          </div>
+        </div>
+
+        <footer class="flex items-center gap-compact">
+          <button id="delete-var-btn" type="button" class="inline-flex items-center justify-center gap-micro min-h-11 px-md rounded bg-dark-surface border border-error text-error-tint font-label text-label-md hover:bg-dark-surface-2">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">delete</span>
+            <span>Delete</span>
+          </button>
+          <button id="save-var-btn" type="button" class="flex-1 min-h-11 px-md rounded bg-dark-primary text-dark-on-primary font-label text-label-md hover:opacity-90">Save Changes</button>
+        </footer>
+      </div>
+    </div>
+
+    <!-- New Variable Sheet (Liquid Glass) -->
+    <div id="new-var-modal" hidden role="dialog" aria-modal="true" aria-labelledby="new-var-title" class="fixed inset-0 z-40 flex items-end justify-center bg-dark-background/80 backdrop-blur-sm">
+      <div class="w-full max-w-[430px] p-md rounded-t-xl bg-dark-glass-surface/95 backdrop-blur-md border-t border-x border-dark-glass-border flex flex-col gap-md">
+        <header class="flex items-center justify-between gap-sm">
+          <h2 id="new-var-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface">New Variable</h2>
+          <button id="close-new-modal" type="button" aria-label="Close new variable sheet" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-dark-surface border border-dark-border text-dark-on-surface">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+          </button>
+        </header>
+
+        <form id="new-var-form" class="flex flex-col gap-sm">
+          <label class="flex flex-col gap-micro">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-dark-on-surface">Display Label</span>
+            <input id="new-label-input" type="text" required placeholder="e.g. Ambient Humidity" class="w-full min-h-11 px-sm rounded bg-dark-surface border border-dark-border text-dark-on-surface placeholder:text-dark-on-surface-variant font-body text-body-md focus:border-dark-primary focus:ring-0">
+          </label>
+
+          <label class="flex flex-col gap-micro">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-dark-on-surface">Identifier (SDK Key)</span>
+            <input id="new-id-input" type="text" required placeholder="e.g. ambient_humidity" class="w-full min-h-11 px-sm rounded bg-dark-surface border border-dark-border text-dark-on-surface placeholder:text-dark-on-surface-variant font-mono text-mono-sm focus:border-dark-primary focus:ring-0">
+          </label>
+
+          <div class="grid grid-cols-2 gap-sm">
+            <label class="flex flex-col gap-micro">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-dark-on-surface">Data Type</span>
+              <select id="new-type-select" class="w-full min-h-11 px-sm rounded bg-dark-surface border border-dark-border text-dark-on-surface font-body text-body-md focus:border-dark-primary focus:ring-0">
+                <option value="Float">Float</option>
+                <option value="Integer">Integer</option>
+                <option value="Boolean">Boolean</option>
+                <option value="String">String</option>
+              </select>
+            </label>
+
+            <label class="flex flex-col gap-micro">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-dark-on-surface">Unit</span>
+              <input id="new-unit-input" type="text" placeholder="e.g. %" class="w-full min-h-11 px-sm rounded bg-dark-surface border border-dark-border text-dark-on-surface placeholder:text-dark-on-surface-variant font-mono text-mono-sm focus:border-dark-primary focus:ring-0">
+            </label>
+          </div>
+
+          <footer class="flex items-center gap-compact pt-compact">
+            <button id="cancel-new-btn" type="button" class="flex-1 min-h-11 px-md rounded bg-dark-surface border border-dark-border text-dark-on-surface font-label text-label-md">Cancel</button>
+            <button type="submit" class="flex-1 min-h-11 px-md rounded bg-dark-primary text-dark-on-primary font-label text-label-md">Create</button>
+          </footer>
+        </form>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    (function () {
+      const toast = document.getElementById('variables-toast');
+      const toastText = document.getElementById('variables-toast-text');
+      const searchInput = document.getElementById('variable-search');
+      const typeChips = Array.from(document.querySelectorAll('.type-chip'));
+      const listEl = document.getElementById('variables-list');
+      const emptyEl = document.getElementById('empty-variables');
+      const countEl = document.getElementById('variable-count');
+
+      const editModal = document.getElementById('edit-var-modal');
+      const editIdEl = document.getElementById('edit-var-identifier');
+      const editLabelInput = document.getElementById('edit-label-input');
+      const editTypeDisplay = document.getElementById('edit-type-display');
+      const editUnitInput = document.getElementById('edit-unit-input');
+      const editWidgetsDisplay = document.getElementById('edit-widgets-display');
+
+      const newModal = document.getElementById('new-var-modal');
+      const newForm = document.getElementById('new-var-form');
+      const newLabelInput = document.getElementById('new-label-input');
+      const newIdInput = document.getElementById('new-id-input');
+      const newTypeSelect = document.getElementById('new-type-select');
+      const newUnitInput = document.getElementById('new-unit-input');
+
+      let activeType = 'All';
+      let activeCard = null;
+      let toastTimer = null;
+
+      function showToast(msg) {
+        toastText.textContent = msg;
+        toast.hidden = false;
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => { toast.hidden = true; }, 2200);
+      }
+
+      function applyFilters() {
+        const q = (searchInput.value || '').trim().toLowerCase();
+        const cards = Array.from(listEl.querySelectorAll('.variable-card'));
+        let visible = 0;
+
+        cards.forEach((card) => {
+          const label = (card.dataset.varLabel || '').toLowerCase();
+          const id = (card.dataset.varId || '').toLowerCase();
+          const type = card.dataset.varType || '';
+          const matchesType = activeType === 'All' || type === activeType;
+          const matchesQuery = !q || label.includes(q) || id.includes(q);
+          const show = matchesType && matchesQuery;
+          card.hidden = !show;
+          if (show) visible++;
+        });
+
+        countEl.textContent = `${visible} variable${visible === 1 ? '' : 's'}`;
+        emptyEl.hidden = visible > 0;
+      }
+
+      typeChips.forEach((chip) => {
+        chip.addEventListener('click', () => {
+          activeType = chip.dataset.filter;
+          typeChips.forEach((c) => {
+            const active = c === chip;
+            c.setAttribute('aria-pressed', active ? 'true' : 'false');
+            c.className = active
+              ? 'type-chip shrink-0 inline-flex items-center min-h-9 px-sm rounded-full bg-dark-primary text-dark-on-primary font-label text-label-sm transition duration-press ease-press'
+              : 'type-chip shrink-0 inline-flex items-center min-h-9 px-sm rounded-full bg-dark-surface border border-dark-border text-dark-on-surface-variant hover:bg-dark-surface-2 font-label text-label-sm transition duration-press ease-press';
+          });
+          applyFilters();
+        });
+      });
+
+      searchInput.addEventListener('input', applyFilters);
+
+      function bindCardEvents(card) {
+        const copyBtn = card.querySelector('.copy-var-btn');
+        if (copyBtn) {
+          copyBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            const val = copyBtn.dataset.copy;
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+              navigator.clipboard.writeText(val).catch(() => {});
+            }
+            showToast(`Copied ${val}`);
+          });
+        }
+
+        card.addEventListener('click', () => {
+          activeCard = card;
+          editIdEl.textContent = card.dataset.varId;
+          editLabelInput.value = card.dataset.varLabel;
+          editTypeDisplay.textContent = card.dataset.varType;
+          editUnitInput.value = card.dataset.varUnit || '';
+          editWidgetsDisplay.textContent = card.dataset.varWidgets || 'No linked widgets';
+          editModal.hidden = false;
+        });
+      }
+
+      Array.from(listEl.querySelectorAll('.variable-card')).forEach(bindCardEvents);
+
+      document.getElementById('close-edit-modal').addEventListener('click', () => {
+        editModal.hidden = true;
+      });
+
+      document.getElementById('save-var-btn').addEventListener('click', () => {
+        if (!activeCard) return;
+        const newLabel = editLabelInput.value.trim() || activeCard.dataset.varLabel;
+        const newUnit = editUnitInput.value.trim();
+        activeCard.dataset.varLabel = newLabel;
+        activeCard.dataset.varUnit = newUnit;
+        const h3 = activeCard.querySelector('h3');
+        if (h3) h3.textContent = newLabel;
+        editModal.hidden = true;
+        showToast(`Updated ${activeCard.dataset.varId}`);
+        applyFilters();
+      });
+
+      document.getElementById('delete-var-btn').addEventListener('click', () => {
+        if (!activeCard) return;
+        const id = activeCard.dataset.varId;
+        activeCard.remove();
+        activeCard = null;
+        editModal.hidden = true;
+        showToast(`Deleted ${id}`);
+        applyFilters();
+      });
+
+      document.getElementById('open-new-variable').addEventListener('click', () => {
+        newModal.hidden = false;
+      });
+      document.getElementById('close-new-modal').addEventListener('click', () => {
+        newModal.hidden = true;
+      });
+      document.getElementById('cancel-new-btn').addEventListener('click', () => {
+        newModal.hidden = true;
+      });
+
+      newForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const label = newLabelInput.value.trim();
+        const id = newIdInput.value.trim().toLowerCase().replace(/[^a-z0-9_]/g, '_');
+        const type = newTypeSelect.value;
+        const unit = newUnitInput.value.trim();
+        if (!label || !id) return;
+
+        const defaultVal = type === 'Boolean' ? 'false' : type === 'String' ? '"IDLE"' : type === 'Integer' ? '0' : '0.0';
+        const card = document.createElement('article');
+        card.className = 'variable-card p-md rounded-md bg-dark-surface border border-dark-border hover:border-dark-glass-border flex flex-col gap-sm transition duration-state-change ease-state-change cursor-pointer';
+        card.dataset.varId = id;
+        card.dataset.varLabel = label;
+        card.dataset.varType = type;
+        card.dataset.varValue = defaultVal;
+        card.dataset.varUnit = unit;
+        card.dataset.varUpdated = 'just now';
+        card.dataset.varWidgets = 'No linked widgets';
+
+        card.innerHTML = `
+          <div class="flex items-start justify-between gap-sm">
+            <div class="flex flex-col gap-micro min-w-0">
+              <div class="flex items-center gap-compact flex-wrap">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface"></h3>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant px-compact py-micro rounded-full bg-dark-surface-2 border border-dark-border"></span>
+              </div>
+              <div class="flex items-center gap-micro">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant"></span>
+                <button type="button" data-copy="" aria-label="" class="copy-var-btn inline-flex items-center justify-center w-7 h-7 rounded text-dark-on-surface-variant hover:text-dark-on-surface hover:bg-dark-surface-2">
+                  <span class="material-symbols-outlined text-[15px]" aria-hidden="true">content_copy</span>
+                </button>
+              </div>
+            </div>
+            <div class="shrink-0 flex flex-col items-end">
+              <span data-design-text-token="mono-lg" class="font-mono text-mono-lg text-dark-on-background tabular-nums"></span>
+              ${unit ? '<span data-design-text-token="mono-sm" class="unit-span font-mono text-mono-sm text-dark-on-surface-variant"></span>' : ''}
+            </div>
+          </div>
+          <footer class="flex items-center justify-between gap-sm pt-compact border-t border-dark-border">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant tabular-nums">just now</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Linked to 0 widgets</span>
+          </footer>
+        `;
+
+        card.querySelector('h3').textContent = label;
+        card.querySelectorAll('span[data-design-text-token="label-sm"]')[0].textContent = type;
+        card.querySelectorAll('span[data-design-text-token="mono-sm"]')[0].textContent = id;
+        const copyBtn = card.querySelector('.copy-var-btn');
+        copyBtn.dataset.copy = id;
+        copyBtn.setAttribute('aria-label', `Copy identifier ${id}`);
+        card.querySelector('span[data-design-text-token="mono-lg"]').textContent = defaultVal;
+        if (unit) card.querySelector('.unit-span').textContent = unit;
+
+        listEl.prepend(card);
+        bindCardEvents(card);
+        newForm.reset();
+        newModal.hidden = true;
+        showToast(`Created ${id}`);
+        applyFilters();
+      });
+    })();
+  </script>
+
+
+</body></html>

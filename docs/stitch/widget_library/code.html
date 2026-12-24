@@ -1,0 +1,441 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Widget Library — JustLynk</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#FFFFFF',
+        'on-accent': '#090909',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-tint': '#22C55E',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-tint': '#F59E0B',
+        'error': '#DC2626',
+        'on-error': '#FFFFFF',
+        'error-tint': '#EF4444',
+        'info': '#2563EB',
+        'on-info': '#FFFFFF',
+        'info-tint': '#3B82F6',
+        'neutral': '#52525B',
+        'on-neutral': '#FFFFFF',
+        'light-background': '#F8F9FA',
+        'light-on-background': '#09090B',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#09090B',
+        'light-surface-2': '#F1F3F5',
+        'light-surface-3': '#E9ECEF',
+        'light-surface-variant': '#F1F3F5',
+        'light-on-surface-variant': '#52525B',
+        'light-border': '#E4E4E7',
+        'light-outline': '#D4D4D8',
+        'light-text-muted': '#71717A',
+        'light-primary': '#18181B',
+        'light-on-primary': '#FFFFFF',
+        'light-secondary': '#E4E4E7',
+        'light-on-secondary': '#18181B',
+        'light-glass-surface': '#FFFFFF',
+        'light-glass-border': '#D4D4D8',
+        'dark-background': '#090909',
+        'dark-on-background': '#F5F5F5',
+        'dark-surface': '#111111',
+        'dark-on-surface': '#F5F5F5',
+        'dark-surface-2': '#191919',
+        'dark-surface-3': '#222222',
+        'dark-surface-variant': '#191919',
+        'dark-on-surface-variant': '#A1A1AA',
+        'dark-border': '#2B2B2B',
+        'dark-outline': '#2B2B2B',
+        'dark-text-muted': '#71717A',
+        'dark-primary': '#FFFFFF',
+        'dark-on-primary': '#090909',
+        'dark-secondary': '#222222',
+        'dark-on-secondary': '#F5F5F5',
+        'dark-glass-surface': '#191919',
+        'dark-glass-border': '#3F3F46',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'micro': '4px',
+        'compact': '8px',
+        'sm': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'section': '32px',
+      },
+      fontFamily: {
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '-0.1px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'press': '100ms',
+        'state-change': '150ms',
+        'sheet-enter': '250ms',
+        'sheet-exit': '180ms',
+      },
+      transitionDelay: {
+        'press': '0ms',
+        'state-change': '0ms',
+        'sheet-enter': '0ms',
+        'sheet-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'press': 'ease-out',
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'sheet-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'sheet-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-dark-background text-dark-on-background font-body antialiased selection:bg-dark-primary selection:text-dark-on-primary">
+
+  <div class="min-h-[884px] w-full max-w-[430px] mx-auto flex flex-col bg-dark-background relative" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Sheet Header -->
+    <header class="sticky top-0 z-20 bg-dark-background/90 backdrop-blur-md border-b border-dark-border">
+      <!-- Sheet Handle -->
+      <div class="pt-compact flex justify-center" aria-hidden="true">
+        <div class="w-10 h-1 rounded-full bg-dark-surface-3"></div>
+      </div>
+
+      <!-- Title & Close -->
+      <div class="px-md pt-compact pb-sm flex items-center justify-between gap-sm">
+        <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-background">Widget Library</h1>
+        <a href="#dashboard-builder" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Close Widget Library" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-dark-surface border border-dark-border text-dark-on-surface hover:bg-dark-surface-2 active:scale-[0.96] transition duration-press ease-press">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+        </a>
+      </div>
+
+      <!-- Search Bar -->
+      <div class="px-md pb-sm">
+        <div class="relative flex items-center">
+          <span class="material-symbols-outlined text-[20px] text-dark-on-surface-variant absolute left-3 pointer-events-none" aria-hidden="true">search</span>
+          <input id="widget-search" type="search" placeholder="Search widgets..." aria-label="Search widgets" class="w-full min-h-11 pl-10 pr-md py-compact rounded bg-dark-surface border border-dark-border text-dark-on-surface placeholder:text-dark-on-surface-variant font-body text-body-md focus:outline-none focus:border-dark-primary focus:ring-1 focus:ring-dark-primary">
+        </div>
+      </div>
+
+      <!-- Category Filter Chips -->
+      <div class="px-md pb-sm flex items-center gap-compact overflow-x-auto" role="group" aria-label="Widget categories">
+        <button type="button" data-category="all" class="cat-chip shrink-0 min-h-9 px-sm py-micro rounded-full bg-dark-primary text-dark-on-primary font-label text-label-sm">All</button>
+        <button type="button" data-category="display" class="cat-chip shrink-0 min-h-9 px-sm py-micro rounded-full bg-dark-surface border border-dark-border text-dark-on-surface-variant hover:bg-dark-surface-2 font-label text-label-sm">Display</button>
+        <button type="button" data-category="control" class="cat-chip shrink-0 min-h-9 px-sm py-micro rounded-full bg-dark-surface border border-dark-border text-dark-on-surface-variant hover:bg-dark-surface-2 font-label text-label-sm">Control</button>
+        <button type="button" data-category="media" class="cat-chip shrink-0 min-h-9 px-sm py-micro rounded-full bg-dark-surface border border-dark-border text-dark-on-surface-variant hover:bg-dark-surface-2 font-label text-label-sm">Media &amp; Location</button>
+      </div>
+    </header>
+
+    <!-- Main Widget Catalog -->
+    <main class="flex-1 px-md py-md flex flex-col gap-md">
+
+      <!-- Toast Feedback -->
+      <div id="library-toast" hidden role="status" class="px-md py-compact rounded bg-dark-glass-surface/90 backdrop-blur-md border border-dark-glass-border flex items-center justify-between gap-sm">
+        <span id="library-toast-text" data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface">Widget selected</span>
+        <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-success-tint">ADD</span>
+      </div>
+
+      <!-- 2-Column Widget Grid -->
+      <section id="widget-grid" aria-label="Available widgets" class="grid grid-cols-2 gap-sm items-stretch">
+
+        <!-- 1. Value (Display) -->
+        <button type="button" data-name="Value" data-category="display" class="widget-card text-left h-full p-sm rounded-md bg-dark-surface border border-dark-border hover:bg-dark-surface-2 active:scale-[0.98] transition duration-press ease-press flex flex-col justify-between gap-sm">
+          <div class="w-full h-16 rounded-sm bg-dark-surface-2 border border-dark-border flex items-center justify-center">
+            <span data-design-text-token="mono-lg" class="font-mono text-mono-lg text-dark-on-surface tabular-nums">1,024</span>
+          </div>
+          <div class="flex flex-col gap-micro">
+            <div class="flex items-center justify-between gap-micro">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Value</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant px-micro rounded bg-dark-surface-2 border border-dark-border">1×1</span>
+            </div>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Live numeric readout</span>
+          </div>
+        </button>
+
+        <!-- 2. Gauge (Display) -->
+        <button type="button" data-name="Gauge" data-category="display" class="widget-card text-left h-full p-sm rounded-md bg-dark-surface border border-dark-border hover:bg-dark-surface-2 active:scale-[0.98] transition duration-press ease-press flex flex-col justify-between gap-sm">
+          <div class="w-full h-16 rounded-sm bg-dark-surface-2 border border-dark-border flex items-center justify-center">
+            <svg viewBox="0 0 48 48" class="w-11 h-11 -rotate-90" aria-hidden="true">
+              <circle cx="24" cy="24" r="18" fill="none" stroke="#2B2B2B" stroke-width="4" stroke-dasharray="84.8 113.1" stroke-linecap="round"></circle>
+              <circle cx="24" cy="24" r="18" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-dasharray="56 113.1" stroke-linecap="round"></circle>
+            </svg>
+          </div>
+          <div class="flex flex-col gap-micro">
+            <div class="flex items-center justify-between gap-micro">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Gauge</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant px-micro rounded bg-dark-surface-2 border border-dark-border">1×1</span>
+            </div>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Circular arc indicator</span>
+          </div>
+        </button>
+
+        <!-- 3. Chart (Display) -->
+        <button type="button" data-name="Chart" data-category="display" class="widget-card text-left h-full p-sm rounded-md bg-dark-surface border border-dark-border hover:bg-dark-surface-2 active:scale-[0.98] transition duration-press ease-press flex flex-col justify-between gap-sm">
+          <div class="w-full h-16 rounded-sm bg-dark-surface-2 border border-dark-border px-compact flex items-center justify-center">
+            <svg viewBox="0 0 100 32" class="w-full h-8" fill="none" aria-hidden="true">
+              <polyline points="2,26 22,20 42,24 62,12 82,16 98,6" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></polyline>
+            </svg>
+          </div>
+          <div class="flex flex-col gap-micro">
+            <div class="flex items-center justify-between gap-micro">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Chart</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant px-micro rounded bg-dark-surface-2 border border-dark-border">2×1</span>
+            </div>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Historical line graph</span>
+          </div>
+        </button>
+
+        <!-- 4. LED (Display) -->
+        <button type="button" data-name="LED" data-category="display" class="widget-card text-left h-full p-sm rounded-md bg-dark-surface border border-dark-border hover:bg-dark-surface-2 active:scale-[0.98] transition duration-press ease-press flex flex-col justify-between gap-sm">
+          <div class="w-full h-16 rounded-sm bg-dark-surface-2 border border-dark-border flex items-center justify-center gap-compact">
+            <span class="w-4 h-4 rounded-full bg-success-tint" aria-hidden="true"></span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface">HIGH</span>
+          </div>
+          <div class="flex flex-col gap-micro">
+            <div class="flex items-center justify-between gap-micro">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">LED</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant px-micro rounded bg-dark-surface-2 border border-dark-border">1×1</span>
+            </div>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Status dot indicator</span>
+          </div>
+        </button>
+
+        <!-- 5. Label (Display) -->
+        <button type="button" data-name="Label" data-category="display" class="widget-card text-left h-full p-sm rounded-md bg-dark-surface border border-dark-border hover:bg-dark-surface-2 active:scale-[0.98] transition duration-press ease-press flex flex-col justify-between gap-sm">
+          <div class="w-full h-16 rounded-sm bg-dark-surface-2 border border-dark-border flex items-center justify-center">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-dark-on-surface">Zone A · Ready</span>
+          </div>
+          <div class="flex flex-col gap-micro">
+            <div class="flex items-center justify-between gap-micro">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Label</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant px-micro rounded bg-dark-surface-2 border border-dark-border">1×1</span>
+            </div>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Dynamic text block</span>
+          </div>
+        </button>
+
+        <!-- 6. Temperature (Display) -->
+        <button type="button" data-name="Temperature" data-category="display" class="widget-card text-left h-full p-sm rounded-md bg-dark-surface border border-dark-border hover:bg-dark-surface-2 active:scale-[0.98] transition duration-press ease-press flex flex-col justify-between gap-sm">
+          <div class="w-full h-16 rounded-sm bg-dark-surface-2 border border-dark-border flex items-center justify-center gap-micro">
+            <span class="material-symbols-outlined text-[20px] text-dark-on-surface" aria-hidden="true">thermostat</span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface tabular-nums">27.4 °C</span>
+          </div>
+          <div class="flex flex-col gap-micro">
+            <div class="flex items-center justify-between gap-micro min-w-0">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface min-w-0 truncate">Temperature</span>
+              <span data-design-text-token="mono-sm" class="shrink-0 font-mono text-mono-sm text-dark-on-surface-variant px-micro rounded bg-dark-surface-2 border border-dark-border">1×1</span>
+            </div>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Thermal sensor readout</span>
+          </div>
+        </button>
+
+        <!-- 7. Switch (Control) -->
+        <button type="button" data-name="Switch" data-category="control" class="widget-card text-left h-full p-sm rounded-md bg-dark-surface border border-dark-border hover:bg-dark-surface-2 active:scale-[0.98] transition duration-press ease-press flex flex-col justify-between gap-sm">
+          <div class="w-full h-16 rounded-sm bg-dark-surface-2 border border-dark-border flex items-center justify-center">
+            <span class="inline-flex items-center justify-end w-11 h-6 p-micro rounded-full bg-dark-primary" aria-hidden="true">
+              <span class="w-4 h-4 rounded-full bg-dark-on-primary"></span>
+            </span>
+          </div>
+          <div class="flex flex-col gap-micro">
+            <div class="flex items-center justify-between gap-micro">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Switch</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant px-micro rounded bg-dark-surface-2 border border-dark-border">1×1</span>
+            </div>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Boolean ON/OFF toggle</span>
+          </div>
+        </button>
+
+        <!-- 8. Slider (Control) -->
+        <button type="button" data-name="Slider" data-category="control" class="widget-card text-left h-full p-sm rounded-md bg-dark-surface border border-dark-border hover:bg-dark-surface-2 active:scale-[0.98] transition duration-press ease-press flex flex-col justify-between gap-sm">
+          <div class="w-full h-16 rounded-sm bg-dark-surface-2 border border-dark-border px-md flex items-center justify-center">
+            <div class="w-full h-1.5 rounded-full bg-dark-surface-3 relative flex items-center" aria-hidden="true">
+              <div class="w-2/3 h-full rounded-full bg-dark-primary"></div>
+              <div class="w-3.5 h-3.5 rounded-full bg-dark-primary border-2 border-dark-background -ml-1.5"></div>
+            </div>
+          </div>
+          <div class="flex flex-col gap-micro">
+            <div class="flex items-center justify-between gap-micro">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Slider</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant px-micro rounded bg-dark-surface-2 border border-dark-border">2×1</span>
+            </div>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Numeric range control</span>
+          </div>
+        </button>
+
+        <!-- 9. Button (Control) -->
+        <button type="button" data-name="Button" data-category="control" class="widget-card text-left h-full p-sm rounded-md bg-dark-surface border border-dark-border hover:bg-dark-surface-2 active:scale-[0.98] transition duration-press ease-press flex flex-col justify-between gap-sm">
+          <div class="w-full h-16 rounded-sm bg-dark-surface-2 border border-dark-border flex items-center justify-center">
+            <span class="px-sm py-micro rounded bg-dark-primary text-dark-on-primary font-label text-label-sm">Trigger</span>
+          </div>
+          <div class="flex flex-col gap-micro">
+            <div class="flex items-center justify-between gap-micro">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Button</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant px-micro rounded bg-dark-surface-2 border border-dark-border">1×1</span>
+            </div>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Momentary command trigger</span>
+          </div>
+        </button>
+
+        <!-- 10. Joystick (Control) -->
+        <button type="button" data-name="Joystick" data-category="control" class="widget-card text-left h-full p-sm rounded-md bg-dark-surface border border-dark-border hover:bg-dark-surface-2 active:scale-[0.98] transition duration-press ease-press flex flex-col justify-between gap-sm">
+          <div class="w-full h-16 rounded-sm bg-dark-surface-2 border border-dark-border flex items-center justify-center">
+            <div class="w-11 h-11 rounded-full border border-dark-border bg-dark-surface flex items-center justify-center" aria-hidden="true">
+              <div class="w-5 h-5 rounded-full bg-dark-primary"></div>
+            </div>
+          </div>
+          <div class="flex flex-col gap-micro">
+            <div class="flex items-center justify-between gap-micro">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Joystick</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant px-micro rounded bg-dark-surface-2 border border-dark-border">2×2</span>
+            </div>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Directional control pad</span>
+          </div>
+        </button>
+
+        <!-- 11. Image (Media & Location) -->
+        <button type="button" data-name="Image" data-category="media" class="widget-card text-left h-full p-sm rounded-md bg-dark-surface border border-dark-border hover:bg-dark-surface-2 active:scale-[0.98] transition duration-press ease-press flex flex-col justify-between gap-sm">
+          <div class="w-full h-16 rounded-sm bg-dark-surface-2 border border-dark-border flex items-center justify-center">
+            <span class="material-symbols-outlined text-[24px] text-dark-on-surface-variant" aria-hidden="true">photo_camera</span>
+          </div>
+          <div class="flex flex-col gap-micro">
+            <div class="flex items-center justify-between gap-micro">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Image</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant px-micro rounded bg-dark-surface-2 border border-dark-border">2×1</span>
+            </div>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Live camera snapshot</span>
+          </div>
+        </button>
+
+        <!-- 12. Map (Media & Location) -->
+        <button type="button" data-name="Map" data-category="media" class="widget-card text-left h-full p-sm rounded-md bg-dark-surface border border-dark-border hover:bg-dark-surface-2 active:scale-[0.98] transition duration-press ease-press flex flex-col justify-between gap-sm">
+          <div class="w-full h-16 rounded-sm bg-dark-surface-2 border border-dark-border flex items-center justify-center">
+            <span class="material-symbols-outlined text-[24px] text-dark-on-surface" aria-hidden="true">location_on</span>
+          </div>
+          <div class="flex flex-col gap-micro">
+            <div class="flex items-center justify-between gap-micro">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Map</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant px-micro rounded bg-dark-surface-2 border border-dark-border">2×1</span>
+            </div>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">GPS coordinate pin</span>
+          </div>
+        </button>
+
+      </section>
+
+      <!-- Empty State -->
+      <div id="library-empty" hidden class="p-xl rounded-md bg-dark-surface border border-dark-border flex flex-col items-center text-center gap-sm">
+        <span class="material-symbols-outlined text-[28px] text-dark-on-surface-variant" aria-hidden="true">widgets</span>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface">No matching widgets</p>
+        <button id="reset-library-btn" type="button" class="min-h-10 px-md py-compact rounded bg-dark-surface-2 border border-dark-border text-dark-on-surface font-label text-label-sm">Show All Widgets</button>
+      </div>
+
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      const searchInput = document.getElementById('widget-search');
+      const catChips = document.querySelectorAll('.cat-chip');
+      const grid = document.getElementById('widget-grid');
+      const cards = document.querySelectorAll('.widget-card');
+      const empty = document.getElementById('library-empty');
+      const resetBtn = document.getElementById('reset-library-btn');
+      const toast = document.getElementById('library-toast');
+      const toastText = document.getElementById('library-toast-text');
+      let activeCat = 'all';
+      let timer = null;
+
+      function filterCatalog() {
+        const q = searchInput.value.trim().toLowerCase();
+        let count = 0;
+        cards.forEach(function (card) {
+          const name = card.getAttribute('data-name').toLowerCase();
+          const cat = card.getAttribute('data-category');
+          const match = (!q || name.includes(q)) && (activeCat === 'all' || cat === activeCat);
+          card.hidden = !match;
+          if (match) count++;
+        });
+        grid.hidden = count === 0;
+        empty.hidden = count > 0;
+      }
+
+      searchInput.addEventListener('input', filterCatalog);
+
+      catChips.forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          activeCat = chip.getAttribute('data-category');
+          catChips.forEach(function (c) {
+            c.classList.remove('bg-dark-primary', 'text-dark-on-primary');
+            c.classList.add('bg-dark-surface', 'border', 'border-dark-border', 'text-dark-on-surface-variant');
+          });
+          chip.classList.remove('bg-dark-surface', 'border', 'border-dark-border', 'text-dark-on-surface-variant');
+          chip.classList.add('bg-dark-primary', 'text-dark-on-primary');
+          filterCatalog();
+        });
+      });
+
+      resetBtn.addEventListener('click', function () {
+        searchInput.value = '';
+        catChips[0].click();
+      });
+
+      cards.forEach(function (card) {
+        card.addEventListener('click', function () {
+          toastText.textContent = 'Added ' + card.getAttribute('data-name') + ' · Configure widget';
+          toast.hidden = false;
+          if (timer) clearTimeout(timer);
+          timer = setTimeout(function () { toast.hidden = true; }, 2200);
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

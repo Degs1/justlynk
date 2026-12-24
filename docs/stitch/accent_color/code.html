@@ -1,0 +1,363 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accent Color — JustLynk</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#FFFFFF',
+        'on-accent': '#090909',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-tint': '#22C55E',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-tint': '#F59E0B',
+        'error': '#DC2626',
+        'on-error': '#FFFFFF',
+        'error-tint': '#EF4444',
+        'info': '#2563EB',
+        'on-info': '#FFFFFF',
+        'info-tint': '#3B82F6',
+        'neutral': '#52525B',
+        'on-neutral': '#FFFFFF',
+        'light-background': '#F8F9FA',
+        'light-on-background': '#09090B',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#09090B',
+        'light-surface-2': '#F1F3F5',
+        'light-surface-3': '#E9ECEF',
+        'light-surface-variant': '#F1F3F5',
+        'light-on-surface-variant': '#52525B',
+        'light-border': '#E4E4E7',
+        'light-outline': '#D4D4D8',
+        'light-text-muted': '#71717A',
+        'light-primary': '#18181B',
+        'light-on-primary': '#FFFFFF',
+        'light-secondary': '#E4E4E7',
+        'light-on-secondary': '#18181B',
+        'light-glass-surface': '#FFFFFF',
+        'light-glass-border': '#D4D4D8',
+        'dark-background': '#090909',
+        'dark-on-background': '#F5F5F5',
+        'dark-surface': '#111111',
+        'dark-on-surface': '#F5F5F5',
+        'dark-surface-2': '#191919',
+        'dark-surface-3': '#222222',
+        'dark-surface-variant': '#191919',
+        'dark-on-surface-variant': '#A1A1AA',
+        'dark-border': '#2B2B2B',
+        'dark-outline': '#2B2B2B',
+        'dark-text-muted': '#71717A',
+        'dark-primary': '#FFFFFF',
+        'dark-on-primary': '#090909',
+        'dark-secondary': '#222222',
+        'dark-on-secondary': '#F5F5F5',
+        'dark-glass-surface': '#191919',
+        'dark-glass-border': '#3F3F46',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'micro': '4px',
+        'compact': '8px',
+        'sm': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'section': '32px',
+      },
+      fontFamily: {
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '-0.1px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'press': '100ms',
+        'state-change': '150ms',
+        'sheet-enter': '250ms',
+        'sheet-exit': '180ms',
+      },
+      transitionDelay: {
+        'press': '0ms',
+        'state-change': '0ms',
+        'sheet-enter': '0ms',
+        'sheet-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'press': 'ease-out',
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'sheet-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'sheet-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    :root {
+      --accent-color: #A3E635;
+      --accent-tint: rgba(163, 230, 53, 0.10);
+    }
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-dark-background text-dark-on-background font-body antialiased selection:bg-dark-primary selection:text-dark-on-primary">
+
+  <div class="min-h-[884px] w-full max-w-[430px] mx-auto flex flex-col justify-between bg-dark-background relative" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Top Bar -->
+    <header class="sticky top-0 z-20 px-md py-md bg-dark-background/90 backdrop-blur-md border-b border-dark-border flex items-center justify-between gap-sm">
+      <div class="flex items-center gap-sm">
+        <a href="#settings" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Back to Settings" class="shrink-0 inline-flex items-center justify-center w-10 h-10 rounded-full bg-dark-surface border border-dark-border text-dark-on-surface hover:bg-dark-surface-2 transition duration-press ease-press">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_back</span>
+        </a>
+        <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-background">Accent Color</h1>
+      </div>
+
+      <button id="apply-accent-btn" type="button" class="shrink-0 inline-flex items-center justify-center min-h-10 px-md rounded font-label text-label-md transition duration-press ease-press active:scale-[0.98]" style="background-color: var(--accent-color); color: #090909;">Apply</button>
+    </header>
+
+    <!-- Live Mini-Dashboard Preview (Top Half) -->
+    <main class="flex-1 px-md py-md flex flex-col gap-md">
+
+      <!-- Toast Feedback -->
+      <div id="accent-toast" hidden role="status" class="px-md py-compact rounded bg-dark-glass-surface/90 backdrop-blur-md border border-dark-glass-border flex items-center justify-between gap-sm">
+        <span id="accent-toast-text" data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface">Accent applied</span>
+        <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-success-tint">OK</span>
+      </div>
+
+      <section aria-label="Live mini-dashboard preview" class="p-md rounded-md bg-dark-surface border border-dark-border flex flex-col gap-sm">
+        <div class="flex items-center justify-between gap-sm">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">Live Preview</span>
+          <span id="preview-name-badge" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant">Electric Lime Green</span>
+        </div>
+
+        <div class="grid grid-cols-2 gap-sm">
+          <!-- Preview Gauge Card -->
+          <div id="preview-gauge-card" class="p-sm rounded bg-dark-surface-2 border border-dark-border flex flex-col justify-between gap-compact">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">Soil Moisture</span>
+            <div class="flex items-center justify-between gap-compact">
+              <span data-design-text-token="mono-lg" class="font-mono text-mono-lg text-dark-on-background tabular-nums">64%</span>
+              <svg width="38" height="38" viewBox="0 0 36 36" aria-hidden="true">
+                <circle cx="18" cy="18" r="14" fill="none" stroke="#2B2B2B" stroke-width="4"></circle>
+                <circle cx="18" cy="18" r="14" fill="none" stroke="var(--accent-color)" stroke-width="4" stroke-dasharray="56 88" stroke-linecap="round" transform="rotate(-90 18 18)"></circle>
+              </svg>
+            </div>
+          </div>
+
+          <!-- Preview Switch & Slider Card -->
+          <div id="preview-control-card" class="p-sm rounded bg-dark-surface-2 border border-dark-border flex flex-col justify-between gap-sm">
+            <div class="flex items-center justify-between gap-compact">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">Pump</span>
+              <div class="w-10 h-6 rounded-full p-1 flex items-center justify-end" style="background-color: var(--accent-color);">
+                <span class="w-4 h-4 rounded-full bg-dark-background block"></span>
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-micro">
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">Fan</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface tabular-nums">70%</span>
+              </div>
+              <div class="w-full h-1.5 rounded-full bg-dark-border overflow-hidden">
+                <div class="h-full rounded-full w-[70%]" style="background-color: var(--accent-color);"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Preview Sparkline Card -->
+          <div class="col-span-2 p-sm rounded bg-dark-surface-2 border border-dark-border flex flex-col gap-micro">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">Temperature Trend</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface tabular-nums">27.4 °C</span>
+            </div>
+            <svg class="w-full h-12" viewBox="0 0 280 48" fill="none" preserveAspectRatio="none" aria-hidden="true">
+              <path d="M0 38 L40 32 L85 35 L130 20 L175 24 L225 12 L280 16 L280 48 L0 48 Z" style="fill: var(--accent-tint);"></path>
+              <path d="M0 38 L40 32 L85 35 L130 20 L175 24 L225 12 L280 16" stroke="var(--accent-color)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+          </div>
+        </div>
+
+        <!-- Mini Bottom Nav Preview -->
+        <div class="px-sm py-compact rounded-lg bg-dark-glass-surface/80 border border-dark-glass-border flex items-center justify-around">
+          <div class="px-sm py-micro rounded flex items-center gap-micro" style="background-color: var(--accent-tint); color: var(--accent-color);">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">sensors</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Live</span>
+          </div>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">Projects</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">Templates</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">Settings</span>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Color Swatch Picker (Bottom Liquid Glass Panel) -->
+    <section aria-label="Color swatch picker" class="p-md rounded-t-xl bg-dark-glass-surface/85 backdrop-blur-md border-t border-x border-dark-glass-border flex flex-col gap-md">
+      <div class="flex items-center justify-between">
+        <h2 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Preset Accents</h2>
+        <span id="selected-hex-label" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant">#A3E635</span>
+      </div>
+
+      <!-- Preset Circular Swatches -->
+      <div role="radiogroup" aria-label="Preset accent colors" class="flex items-center justify-between gap-sm">
+        <button type="button" data-hex="#F5F5F5" data-name="Monochrome Silver" aria-label="Monochrome Silver" aria-checked="false" role="radio" class="swatch-btn w-10 h-10 rounded-full border border-dark-border transition duration-press ease-press" style="background-color: #F5F5F5;"></button>
+        <button type="button" data-hex="#A3E635" data-name="Electric Lime Green" aria-label="Electric Lime Green" aria-checked="true" role="radio" class="swatch-btn w-10 h-10 rounded-full ring-2 ring-dark-primary ring-offset-2 ring-offset-dark-surface transition duration-press ease-press" style="background-color: #A3E635;"></button>
+        <button type="button" data-hex="#22D3EE" data-name="Cyan Pulse" aria-label="Cyan Pulse" aria-checked="false" role="radio" class="swatch-btn w-10 h-10 rounded-full border border-dark-border transition duration-press ease-press" style="background-color: #22D3EE;"></button>
+        <button type="button" data-hex="#F59E0B" data-name="Amber Signal" aria-label="Amber Signal" aria-checked="false" role="radio" class="swatch-btn w-10 h-10 rounded-full border border-dark-border transition duration-press ease-press" style="background-color: #F59E0B;"></button>
+        <button type="button" data-hex="#3B82F6" data-name="Cobalt Blue" aria-label="Cobalt Blue" aria-checked="false" role="radio" class="swatch-btn w-10 h-10 rounded-full border border-dark-border transition duration-press ease-press" style="background-color: #3B82F6;"></button>
+        <button type="button" data-hex="#FB7185" data-name="Coral Red" aria-label="Coral Red" aria-checked="false" role="radio" class="swatch-btn w-10 h-10 rounded-full border border-dark-border transition duration-press ease-press" style="background-color: #FB7185;"></button>
+      </div>
+
+      <!-- Custom Hex Input Row -->
+      <div class="flex items-center gap-compact">
+        <label for="custom-hex-input" class="sr-only">Custom hex color</label>
+        <input id="custom-hex-input" type="text" value="#A3E635" maxlength="7" class="flex-1 min-h-11 px-sm rounded bg-dark-surface border border-dark-border text-dark-on-surface font-mono text-mono-sm focus:border-dark-primary focus:ring-0">
+        <label aria-label="Pick custom color" class="shrink-0 w-11 h-11 rounded bg-dark-surface border border-dark-border flex items-center justify-center cursor-pointer hover:bg-dark-surface-2">
+          <input id="color-wheel-input" type="color" value="#A3E635" class="sr-only">
+          <span class="material-symbols-outlined text-[20px] text-dark-on-surface" aria-hidden="true">colorize</span>
+        </label>
+      </div>
+
+      <!-- Ambient Tint Toggle -->
+      <div class="flex items-center justify-between gap-sm pt-compact border-t border-dark-border">
+        <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface">Apply subtle ambient tint to active widgets</span>
+        <button id="ambient-tint-toggle" type="button" role="switch" aria-checked="false" aria-label="Toggle ambient tint" class="shrink-0 w-12 h-7 rounded-full bg-dark-surface-2 border border-dark-border p-1 flex items-center justify-start transition duration-state-change ease-state-change">
+          <span class="w-5 h-5 rounded-full bg-dark-on-surface-variant block"></span>
+        </button>
+      </div>
+    </section>
+
+  </div>
+
+  <script>
+    (function () {
+      const root = document.documentElement;
+      const swatches = Array.from(document.querySelectorAll('.swatch-btn'));
+      const hexInput = document.getElementById('custom-hex-input');
+      const wheelInput = document.getElementById('color-wheel-input');
+      const hexLabel = document.getElementById('selected-hex-label');
+      const nameBadge = document.getElementById('preview-name-badge');
+      const ambientToggle = document.getElementById('ambient-tint-toggle');
+      const gaugeCard = document.getElementById('preview-gauge-card');
+      const controlCard = document.getElementById('preview-control-card');
+      const toast = document.getElementById('accent-toast');
+      const toastText = document.getElementById('accent-toast-text');
+
+      let ambientOn = false;
+      let timer = null;
+
+      function hexToRgba(hex, alpha) {
+        const clean = hex.replace('#', '');
+        const r = parseInt(clean.slice(0, 2), 16) || 163;
+        const g = parseInt(clean.slice(2, 4), 16) || 230;
+        const b = parseInt(clean.slice(4, 6), 16) || 53;
+        return `rgba(${r}, ${g}, ${b}, ${alpha})`;
+      }
+
+      function applyAccent(hex, name) {
+        if (!/^#[0-9A-Fa-f]{6}$/.test(hex)) return;
+        const upper = hex.toUpperCase();
+        root.style.setProperty('--accent-color', upper);
+        root.style.setProperty('--accent-tint', hexToRgba(upper, 0.12));
+        hexInput.value = upper;
+        wheelInput.value = upper;
+        hexLabel.textContent = upper;
+        nameBadge.textContent = name || 'Custom Accent';
+
+        if (ambientOn) {
+          gaugeCard.style.backgroundColor = hexToRgba(upper, 0.08);
+          controlCard.style.backgroundColor = hexToRgba(upper, 0.08);
+        }
+      }
+
+      swatches.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          swatches.forEach((s) => {
+            const active = s === btn;
+            s.setAttribute('aria-checked', active ? 'true' : 'false');
+            s.className = active
+              ? 'swatch-btn w-10 h-10 rounded-full ring-2 ring-dark-primary ring-offset-2 ring-offset-dark-surface transition duration-press ease-press'
+              : 'swatch-btn w-10 h-10 rounded-full border border-dark-border transition duration-press ease-press';
+          });
+          applyAccent(btn.dataset.hex, btn.dataset.name);
+        });
+      });
+
+      hexInput.addEventListener('input', () => {
+        applyAccent(hexInput.value.trim(), 'Custom Accent');
+      });
+
+      wheelInput.addEventListener('input', () => {
+        applyAccent(wheelInput.value, 'Custom Accent');
+      });
+
+      ambientToggle.addEventListener('click', () => {
+        ambientOn = !ambientOn;
+        ambientToggle.setAttribute('aria-checked', ambientOn ? 'true' : 'false');
+        const knob = ambientToggle.querySelector('span');
+        if (ambientOn) {
+          ambientToggle.className = 'shrink-0 w-12 h-7 rounded-full bg-dark-primary p-1 flex items-center justify-end transition duration-state-change ease-state-change';
+          knob.className = 'w-5 h-5 rounded-full bg-dark-on-primary block';
+          const hex = hexLabel.textContent;
+          gaugeCard.style.backgroundColor = hexToRgba(hex, 0.08);
+          controlCard.style.backgroundColor = hexToRgba(hex, 0.08);
+        } else {
+          ambientToggle.className = 'shrink-0 w-12 h-7 rounded-full bg-dark-surface-2 border border-dark-border p-1 flex items-center justify-start transition duration-state-change ease-state-change';
+          knob.className = 'w-5 h-5 rounded-full bg-dark-on-surface-variant block';
+          gaugeCard.style.backgroundColor = '';
+          controlCard.style.backgroundColor = '';
+        }
+      });
+
+      document.getElementById('apply-accent-btn').addEventListener('click', () => {
+        toastText.textContent = `Applied ${nameBadge.textContent} (${hexLabel.textContent})`;
+        toast.hidden = false;
+        clearTimeout(timer);
+        timer = setTimeout(() => { toast.hidden = true; }, 2200);
+      });
+    })();
+  </script>
+
+
+</body></html>

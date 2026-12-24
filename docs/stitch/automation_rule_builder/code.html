@@ -1,0 +1,393 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>New Automation — JustLynk</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#FFFFFF',
+        'on-accent': '#090909',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-tint': '#22C55E',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-tint': '#F59E0B',
+        'error': '#DC2626',
+        'on-error': '#FFFFFF',
+        'error-tint': '#EF4444',
+        'info': '#2563EB',
+        'on-info': '#FFFFFF',
+        'info-tint': '#3B82F6',
+        'neutral': '#52525B',
+        'on-neutral': '#FFFFFF',
+        'light-background': '#F8F9FA',
+        'light-on-background': '#09090B',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#09090B',
+        'light-surface-2': '#F1F3F5',
+        'light-surface-3': '#E9ECEF',
+        'light-surface-variant': '#F1F3F5',
+        'light-on-surface-variant': '#52525B',
+        'light-border': '#E4E4E7',
+        'light-outline': '#D4D4D8',
+        'light-text-muted': '#71717A',
+        'light-primary': '#18181B',
+        'light-on-primary': '#FFFFFF',
+        'light-secondary': '#E4E4E7',
+        'light-on-secondary': '#18181B',
+        'light-glass-surface': '#FFFFFF',
+        'light-glass-border': '#D4D4D8',
+        'dark-background': '#090909',
+        'dark-on-background': '#F5F5F5',
+        'dark-surface': '#111111',
+        'dark-on-surface': '#F5F5F5',
+        'dark-surface-2': '#191919',
+        'dark-surface-3': '#222222',
+        'dark-surface-variant': '#191919',
+        'dark-on-surface-variant': '#A1A1AA',
+        'dark-border': '#2B2B2B',
+        'dark-outline': '#2B2B2B',
+        'dark-text-muted': '#71717A',
+        'dark-primary': '#FFFFFF',
+        'dark-on-primary': '#090909',
+        'dark-secondary': '#222222',
+        'dark-on-secondary': '#F5F5F5',
+        'dark-glass-surface': '#191919',
+        'dark-glass-border': '#3F3F46',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'micro': '4px',
+        'compact': '8px',
+        'sm': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'section': '32px',
+      },
+      fontFamily: {
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '-0.1px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'press': '100ms',
+        'state-change': '150ms',
+        'sheet-enter': '250ms',
+        'sheet-exit': '180ms',
+      },
+      transitionDelay: {
+        'press': '0ms',
+        'state-change': '0ms',
+        'sheet-enter': '0ms',
+        'sheet-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'press': 'ease-out',
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'sheet-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'sheet-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-dark-background text-dark-on-background font-body antialiased selection:bg-dark-primary selection:text-dark-on-primary">
+
+  <div class="min-h-[884px] w-full max-w-[430px] mx-auto flex flex-col bg-dark-background relative" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Top Bar -->
+    <header class="sticky top-0 z-20 px-md py-sm bg-dark-background/90 backdrop-blur-md border-b border-dark-border flex items-center justify-between gap-sm">
+      <a href="../project-automations/ProjectAutomations.html" class="inline-flex items-center min-h-9 px-compact rounded text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-md transition duration-press ease-press focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+        Cancel
+      </a>
+
+      <h1 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-background">
+        New Automation
+      </h1>
+
+      <!-- COMPONENT: button-primary -->
+      <button id="save-rule-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center min-h-9 px-md rounded bg-dark-primary text-dark-on-primary font-label text-label-sm hover:opacity-90 active:scale-[0.98] transition duration-press ease-press focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+        <span>Save Rule</span>
+      </button>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-md py-md flex flex-col gap-md pb-xl">
+
+      <!-- Rule Name Input -->
+      <section aria-label="Rule name" class="flex flex-col gap-micro">
+        <label for="rule-name" data-design-text-token="label-md" class="font-label text-label-md text-dark-on-surface">
+          Rule name
+        </label>
+        <input id="rule-name" type="text" value="Auto-Water Dry Soil" placeholder="e.g. Auto-Water Dry Soil" class="w-full min-h-11 px-md py-compact rounded bg-dark-surface border border-dark-border text-body-md text-dark-on-surface placeholder:text-dark-on-surface-variant focus:border-dark-primary focus:ring-1 focus:ring-dark-primary focus:outline-none transition duration-state-change ease-state-change">
+      </section>
+
+      <!-- Visual IF -> THEN Builder -->
+      <div class="flex flex-col">
+
+        <!-- 1. WHEN (Trigger) Block -->
+        <section aria-label="Trigger condition" class="rounded-md bg-dark-glass-surface/80 backdrop-blur-md border border-dark-glass-border p-md flex flex-col gap-sm">
+          <div class="flex items-center justify-between gap-sm">
+            <div class="flex items-center gap-compact">
+              <span class="px-compact py-0.5 rounded bg-dark-primary/10 border border-dark-glass-border text-dark-primary font-mono text-mono-sm">WHEN</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-dark-on-background">Trigger</span>
+            </div>
+            <span class="inline-flex items-center gap-micro px-compact py-0.5 rounded-full bg-dark-surface border border-dark-border font-label text-label-sm text-dark-on-surface-variant">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">timer</span>
+              <span>Cooldown: 5 min</span>
+            </span>
+          </div>
+
+          <!-- Trigger Type Segmented Pill -->
+          <div role="radiogroup" aria-label="Trigger type" class="grid grid-cols-2 gap-micro p-micro rounded-md bg-dark-background border border-dark-border">
+            <button type="button" role="radio" aria-checked="true" class="trigger-tab min-h-9 px-compact rounded bg-dark-primary text-dark-on-primary font-label text-label-sm transition duration-press ease-press">
+              Variable Condition
+            </button>
+            <button type="button" role="radio" aria-checked="false" class="trigger-tab min-h-9 px-compact rounded text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-sm transition duration-press ease-press">
+              Device Status
+            </button>
+          </div>
+
+          <!-- Variable Dropdown -->
+          <div class="flex flex-col gap-micro">
+            <div class="flex items-center justify-between gap-sm">
+              <label for="trigger-var" data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">Variable</label>
+              <span id="trigger-type-badge" data-design-text-token="mono-sm" class="px-compact py-0.5 rounded bg-dark-surface border border-dark-border font-mono text-mono-sm text-dark-on-surface-variant">Float</span>
+            </div>
+            <select id="trigger-var" class="w-full min-h-11 px-sm py-compact rounded bg-dark-surface border border-dark-border font-mono text-body-md text-dark-on-surface focus:border-dark-primary focus:ring-1 focus:ring-dark-primary focus:outline-none">
+              <option value="soil_moisture" selected>soil_moisture</option>
+              <option value="ambient_temp">ambient_temp</option>
+              <option value="tank_level">tank_level</option>
+            </select>
+          </div>
+
+          <!-- Operator & Threshold Side-by-Side -->
+          <div class="grid grid-cols-2 gap-sm">
+            <div class="flex flex-col gap-micro">
+              <label for="trigger-op" data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">Condition</label>
+              <select id="trigger-op" class="w-full min-h-11 px-sm py-compact rounded bg-dark-surface border border-dark-border text-body-md text-dark-on-surface focus:border-dark-primary focus:ring-1 focus:ring-dark-primary focus:outline-none">
+                <option value="&lt;" selected>&lt; Less than</option>
+                <option value="&gt;">&gt; Greater than</option>
+                <option value="==">= Equal to</option>
+              </select>
+            </div>
+
+            <div class="flex flex-col gap-micro">
+              <label for="trigger-val" data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">Threshold</label>
+              <div class="relative flex items-center">
+                <input id="trigger-val" type="number" value="35" class="w-full min-h-11 pl-sm pr-9 py-compact rounded bg-dark-surface border border-dark-border font-mono text-body-md text-dark-on-surface tabular-nums focus:border-dark-primary focus:ring-1 focus:ring-dark-primary focus:outline-none">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant absolute right-3 pointer-events-none">%</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Vertical Connector Arrow -->
+        <div class="flex flex-col items-center py-micro" aria-hidden="true">
+          <div class="w-px h-3 bg-dark-glass-border"></div>
+          <div class="w-8 h-8 rounded-full bg-dark-glass-surface/90 backdrop-blur-md border border-dark-glass-border flex items-center justify-center text-dark-primary">
+            <span class="material-symbols-outlined text-title-md">arrow_downward</span>
+          </div>
+          <div class="w-px h-3 bg-dark-glass-border"></div>
+        </div>
+
+        <!-- 2. THEN (Action) Block -->
+        <section aria-label="Automation action" class="rounded-md bg-dark-glass-surface/80 backdrop-blur-md border border-dark-glass-border p-md flex flex-col gap-sm">
+          <div class="flex items-center justify-between gap-sm">
+            <div class="flex items-center gap-compact">
+              <span class="px-compact py-0.5 rounded bg-dark-surface-3 border border-dark-border text-dark-on-background font-mono text-mono-sm">THEN</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-dark-on-background">Action</span>
+            </div>
+          </div>
+
+          <!-- Action Type Segmented Pill -->
+          <div role="radiogroup" aria-label="Action type" class="grid grid-cols-2 gap-micro p-micro rounded-md bg-dark-background border border-dark-border">
+            <button type="button" role="radio" aria-checked="true" class="action-tab min-h-9 px-compact rounded bg-dark-primary text-dark-on-primary font-label text-label-sm transition duration-press ease-press">
+              Set Variable
+            </button>
+            <button type="button" role="radio" aria-checked="false" class="action-tab min-h-9 px-compact rounded text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-sm transition duration-press ease-press">
+              Push Notification
+            </button>
+          </div>
+
+          <!-- Target Variable Dropdown -->
+          <div class="flex flex-col gap-micro">
+            <div class="flex items-center justify-between gap-sm">
+              <label for="target-var" data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">Target variable</label>
+              <span data-design-text-token="mono-sm" class="px-compact py-0.5 rounded bg-dark-surface border border-dark-border font-mono text-mono-sm text-dark-on-surface-variant">Boolean</span>
+            </div>
+            <select id="target-var" class="w-full min-h-11 px-sm py-compact rounded bg-dark-surface border border-dark-border font-mono text-body-md text-dark-on-surface focus:border-dark-primary focus:ring-1 focus:ring-dark-primary focus:outline-none">
+              <option value="pump_status" selected>pump_status</option>
+              <option value="mist_valve">mist_valve</option>
+              <option value="grow_light">grow_light</option>
+            </select>
+          </div>
+
+          <!-- Target Value Toggle Selector -->
+          <div class="flex flex-col gap-micro">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">Target value</span>
+            <div role="radiogroup" aria-label="Target value" class="grid grid-cols-2 gap-micro p-micro rounded-md bg-dark-background border border-dark-border">
+              <button type="button" role="radio" aria-checked="true" data-val="ON" class="val-pill min-h-9 px-sm rounded bg-dark-primary text-dark-on-primary font-mono text-mono-sm whitespace-nowrap transition duration-press ease-press">
+                true (ON)
+              </button>
+              <button type="button" role="radio" aria-checked="false" data-val="OFF" class="val-pill min-h-9 px-sm rounded text-dark-on-surface-variant hover:text-dark-on-surface font-mono text-mono-sm whitespace-nowrap transition duration-press ease-press">
+                false (OFF)
+              </button>
+            </div>
+          </div>
+
+          <!-- Secondary Inline Button -->
+          <button type="button" class="self-start inline-flex items-center gap-micro min-h-9 px-compact rounded text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-sm transition duration-press ease-press focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+            <span>Add another action</span>
+          </button>
+        </section>
+
+      </div>
+
+      <!-- Bottom Live Summary Strip -->
+      <section aria-label="Rule summary" class="rounded-md bg-dark-glass-surface/80 backdrop-blur-md border border-dark-glass-border px-md py-sm flex items-start gap-compact">
+        <span class="material-symbols-outlined text-title-md text-dark-primary shrink-0 mt-0.5" aria-hidden="true">bolt</span>
+        <p id="rule-summary" data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface leading-relaxed">
+          If
+          <span id="sum-var" data-design-text-token="mono-sm" class="px-1.5 py-0.5 rounded bg-dark-surface border border-dark-border font-mono text-mono-sm text-dark-primary">soil_moisture &lt; 35%</span>,
+          set
+          <span id="sum-target" data-design-text-token="mono-sm" class="px-1.5 py-0.5 rounded bg-dark-surface border border-dark-border font-mono text-mono-sm text-dark-primary">pump_status</span>
+          to
+          <span id="sum-val" data-design-text-token="mono-sm" class="px-1.5 py-0.5 rounded bg-dark-surface border border-dark-border font-mono text-mono-sm text-dark-primary">ON</span>.
+        </p>
+      </section>
+
+    </main>
+
+  </div>
+
+  <script>
+    (function () {
+      function setupSegmented(selector, activeCls, inactiveCls) {
+        const items = document.querySelectorAll(selector);
+        items.forEach(function (el) {
+          el.addEventListener('click', function () {
+            items.forEach(function (item) {
+              item.setAttribute('aria-checked', 'false');
+              item.className = inactiveCls;
+            });
+            el.setAttribute('aria-checked', 'true');
+            el.className = activeCls;
+          });
+        });
+      }
+
+      setupSegmented(
+        '.trigger-tab',
+        'trigger-tab min-h-9 px-compact rounded bg-dark-primary text-dark-on-primary font-label text-label-sm transition duration-press ease-press',
+        'trigger-tab min-h-9 px-compact rounded text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-sm transition duration-press ease-press'
+      );
+
+      setupSegmented(
+        '.action-tab',
+        'action-tab min-h-9 px-compact rounded bg-dark-primary text-dark-on-primary font-label text-label-sm transition duration-press ease-press',
+        'action-tab min-h-9 px-compact rounded text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-sm transition duration-press ease-press'
+      );
+
+      const triggerVar = document.getElementById('trigger-var');
+      const triggerOp = document.getElementById('trigger-op');
+      const triggerVal = document.getElementById('trigger-val');
+      const targetVar = document.getElementById('target-var');
+      const sumVar = document.getElementById('sum-var');
+      const sumTarget = document.getElementById('sum-target');
+      const sumVal = document.getElementById('sum-val');
+      let selectedTargetState = 'ON';
+
+      function updateSummary() {
+        if (sumVar && triggerVar && triggerOp && triggerVal) {
+          sumVar.textContent = triggerVar.value + ' ' + triggerOp.value + ' ' + (triggerVal.value || '0') + '%';
+        }
+        if (sumTarget && targetVar) {
+          sumTarget.textContent = targetVar.value;
+        }
+        if (sumVal) {
+          sumVal.textContent = selectedTargetState;
+        }
+      }
+
+      [triggerVar, triggerOp, triggerVal, targetVar].forEach(function (el) {
+        if (el) el.addEventListener('change', updateSummary);
+        if (el) el.addEventListener('input', updateSummary);
+      });
+
+      const valPills = document.querySelectorAll('.val-pill');
+      valPills.forEach(function (pill) {
+        pill.addEventListener('click', function () {
+          valPills.forEach(function (p) {
+            p.setAttribute('aria-checked', 'false');
+            p.className = 'val-pill min-h-9 px-sm rounded text-dark-on-surface-variant hover:text-dark-on-surface font-mono text-mono-sm whitespace-nowrap transition duration-press ease-press';
+          });
+          pill.setAttribute('aria-checked', 'true');
+          pill.className = 'val-pill min-h-9 px-sm rounded bg-dark-primary text-dark-on-primary font-mono text-mono-sm whitespace-nowrap transition duration-press ease-press';
+          selectedTargetState = pill.getAttribute('data-val') || 'ON';
+          updateSummary();
+        });
+      });
+
+      const saveBtn = document.getElementById('save-rule-btn');
+      if (saveBtn) {
+        saveBtn.addEventListener('click', function () {
+          const label = saveBtn.querySelector('span');
+          if (label) {
+            label.textContent = label.textContent === 'Save Rule' ? 'Saved' : 'Save Rule';
+          }
+        });
+      }
+    })();
+  </script>
+
+
+
+</body></html>

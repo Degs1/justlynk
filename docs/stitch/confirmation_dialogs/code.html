@@ -1,0 +1,259 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Confirmation Dialogs — JustLynk</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#FFFFFF',
+        'on-accent': '#090909',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-tint': '#22C55E',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-tint': '#F59E0B',
+        'error': '#DC2626',
+        'on-error': '#FFFFFF',
+        'error-tint': '#EF4444',
+        'info': '#2563EB',
+        'on-info': '#FFFFFF',
+        'info-tint': '#3B82F6',
+        'neutral': '#52525B',
+        'on-neutral': '#FFFFFF',
+        'light-background': '#F8F9FA',
+        'light-on-background': '#09090B',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#09090B',
+        'light-surface-2': '#F1F3F5',
+        'light-surface-3': '#E9ECEF',
+        'light-surface-variant': '#F1F3F5',
+        'light-on-surface-variant': '#52525B',
+        'light-border': '#E4E4E7',
+        'light-outline': '#D4D4D8',
+        'light-text-muted': '#71717A',
+        'light-primary': '#18181B',
+        'light-on-primary': '#FFFFFF',
+        'light-secondary': '#E4E4E7',
+        'light-on-secondary': '#18181B',
+        'light-glass-surface': '#FFFFFF',
+        'light-glass-border': '#D4D4D8',
+        'dark-background': '#090909',
+        'dark-on-background': '#F5F5F5',
+        'dark-surface': '#111111',
+        'dark-on-surface': '#F5F5F5',
+        'dark-surface-2': '#191919',
+        'dark-surface-3': '#222222',
+        'dark-surface-variant': '#191919',
+        'dark-on-surface-variant': '#A1A1AA',
+        'dark-border': '#2B2B2B',
+        'dark-outline': '#2B2B2B',
+        'dark-text-muted': '#71717A',
+        'dark-primary': '#FFFFFF',
+        'dark-on-primary': '#090909',
+        'dark-secondary': '#222222',
+        'dark-on-secondary': '#F5F5F5',
+        'dark-glass-surface': '#191919',
+        'dark-glass-border': '#3F3F46',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'micro': '4px',
+        'compact': '8px',
+        'sm': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'section': '32px',
+      },
+      fontFamily: {
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '-0.1px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'press': '100ms',
+        'state-change': '150ms',
+        'sheet-enter': '250ms',
+        'sheet-exit': '180ms',
+      },
+      transitionDelay: {
+        'press': '0ms',
+        'state-change': '0ms',
+        'sheet-enter': '0ms',
+        'sheet-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'press': 'ease-out',
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'sheet-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'sheet-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-dark-background text-dark-on-background font-body antialiased selection:bg-dark-primary selection:text-dark-on-primary">
+
+  <div class="min-h-[884px] w-full max-w-[430px] mx-auto flex flex-col bg-dark-background relative overflow-hidden" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Blurred Background Layer (Project Settings Context) -->
+    <div aria-hidden="true" class="absolute inset-0 flex flex-col blur-[2px] opacity-35 pointer-events-none select-none">
+      <header class="px-md pt-md pb-sm border-b border-dark-border flex flex-col gap-sm">
+        <div class="flex items-center gap-sm">
+          <div class="w-10 h-10 rounded-full bg-dark-surface border border-dark-border flex items-center justify-center">
+            <span class="material-symbols-outlined text-[20px]">arrow_back</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-title text-title-md text-dark-on-background">Smart Greenhouse</span>
+            <span class="font-body text-body-sm text-dark-on-surface-variant">2 devices online · Live</span>
+          </div>
+        </div>
+        <div class="flex items-center gap-compact">
+          <span class="px-sm py-micro rounded-full bg-dark-surface border border-dark-border font-label text-label-sm">Dashboard</span>
+          <span class="px-sm py-micro rounded-full bg-dark-surface border border-dark-border font-label text-label-sm">Devices</span>
+          <span class="px-sm py-micro rounded-full bg-dark-primary text-dark-on-primary font-label text-label-sm">Settings</span>
+        </div>
+      </header>
+      <div class="p-md flex flex-col gap-md">
+        <div class="h-36 rounded-md bg-dark-surface border border-dark-border"></div>
+        <div class="h-32 rounded-md bg-dark-surface border border-dark-border"></div>
+        <div class="h-28 rounded-md bg-dark-surface border border-error/50"></div>
+      </div>
+    </div>
+
+    <!-- Scrim + Dialog Showcase Overlay -->
+    <main class="relative z-10 flex-1 px-md py-md bg-dark-background/65 backdrop-blur-sm flex flex-col justify-between gap-md">
+
+      <!-- Toast Feedback -->
+      <div id="dialog-toast" hidden role="status" class="px-md py-compact rounded bg-dark-glass-surface/95 backdrop-blur-md border border-dark-glass-border flex items-center justify-between gap-sm">
+        <span id="dialog-toast-text" data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface">Cancelled</span>
+        <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant">OK</span>
+      </div>
+
+      <!-- Primary Modal: Destructive Action (Delete Project) -->
+      <section role="dialog" aria-modal="true" aria-labelledby="delete-modal-title" class="p-lg rounded-xl bg-dark-glass-surface/90 backdrop-blur-md border border-dark-glass-border flex flex-col gap-md mt-sm">
+        <div class="flex flex-col items-center text-center gap-sm">
+          <div class="w-12 h-12 rounded-full bg-error/15 border border-error/50 flex items-center justify-center">
+            <span class="material-symbols-outlined text-[24px] text-error-tint" aria-hidden="true">warning</span>
+          </div>
+
+          <h1 id="delete-modal-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-background">Delete &#39;Smart Greenhouse&#39;?</h1>
+
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">
+            This will permanently delete 3 devices, 8 variables, dashboards, and all event logs. This action cannot be undone.
+          </p>
+        </div>
+
+        <label class="flex flex-col gap-micro">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">Type <span class="font-mono text-mono-sm text-dark-on-surface">Smart Greenhouse</span> to confirm</span>
+          <input id="confirm-name-input" type="text" placeholder="Smart Greenhouse" class="w-full min-h-11 px-sm rounded bg-dark-surface border border-dark-border text-dark-on-surface placeholder:text-dark-on-surface-variant font-body text-body-md focus:border-dark-primary focus:ring-0">
+        </label>
+
+        <div class="flex items-center gap-compact">
+          <button id="cancel-delete-btn" type="button" class="flex-1 min-h-11 px-md rounded bg-dark-surface-2 border border-dark-border text-dark-on-surface hover:bg-dark-surface-3 font-label text-label-md transition duration-press ease-press">Cancel</button>
+          <button id="confirm-delete-btn" type="button" disabled class="flex-1 min-h-11 px-md rounded bg-error text-on-error opacity-50 font-label text-label-md transition duration-press ease-press cursor-not-allowed">Delete Project</button>
+        </div>
+      </section>
+
+      <!-- Secondary Bottom Sheet Variant: Revoke Device Credentials -->
+      <section role="dialog" aria-labelledby="revoke-sheet-title" class="p-md rounded-t-xl rounded-b-md bg-dark-glass-surface/90 backdrop-blur-md border border-dark-glass-border flex flex-col gap-sm">
+        <div class="w-10 h-1 rounded-full bg-dark-border mx-auto" aria-hidden="true"></div>
+
+        <div class="flex flex-col gap-micro">
+          <h2 id="revoke-sheet-title" data-design-text-token="title-md" class="font-title text-title-md text-dark-on-background">Revoke Device Credentials?</h2>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">
+            <span class="font-mono text-mono-sm text-dark-on-surface">ESP32-Greenhouse-01</span> will immediately disconnect until updated with a new secret.
+          </p>
+        </div>
+
+        <div class="flex items-center gap-compact pt-micro">
+          <button id="cancel-revoke-btn" type="button" class="flex-1 min-h-11 px-md rounded bg-dark-surface-2 border border-dark-border text-dark-on-surface hover:bg-dark-surface-3 font-label text-label-md transition duration-press ease-press">Cancel</button>
+          <button id="confirm-revoke-btn" type="button" class="flex-1 min-h-11 px-md rounded bg-error text-on-error hover:opacity-90 font-label text-label-md transition duration-press ease-press">Revoke Secret</button>
+        </div>
+      </section>
+
+    </main>
+
+  </div>
+
+  <script>
+    (function () {
+      const input = document.getElementById('confirm-name-input');
+      const deleteBtn = document.getElementById('confirm-delete-btn');
+      const toast = document.getElementById('dialog-toast');
+      const toastText = document.getElementById('dialog-toast-text');
+      let timer = null;
+
+      function showToast(msg) {
+        toastText.textContent = msg;
+        toast.hidden = false;
+        clearTimeout(timer);
+        timer = setTimeout(() => { toast.hidden = true; }, 2200);
+      }
+
+      input.addEventListener('input', () => {
+        const match = input.value.trim() === 'Smart Greenhouse';
+        deleteBtn.disabled = !match;
+        if (match) {
+          deleteBtn.className = 'flex-1 min-h-11 px-md rounded bg-error text-on-error hover:opacity-90 font-label text-label-md transition duration-press ease-press';
+        } else {
+          deleteBtn.className = 'flex-1 min-h-11 px-md rounded bg-error text-on-error opacity-50 font-label text-label-md transition duration-press ease-press cursor-not-allowed';
+        }
+      });
+
+      document.getElementById('cancel-delete-btn').addEventListener('click', () => showToast('Deletion cancelled'));
+      deleteBtn.addEventListener('click', () => {
+        if (!deleteBtn.disabled) showToast('Smart Greenhouse deleted');
+      });
+      document.getElementById('cancel-revoke-btn').addEventListener('click', () => showToast('Credential kept active'));
+      document.getElementById('confirm-revoke-btn').addEventListener('click', () => showToast('Secret revoked for ESP32-Greenhouse-01'));
+    })();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,481 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project Automations — JustLynk</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#FFFFFF',
+        'on-accent': '#090909',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-tint': '#22C55E',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-tint': '#F59E0B',
+        'error': '#DC2626',
+        'on-error': '#FFFFFF',
+        'error-tint': '#EF4444',
+        'info': '#2563EB',
+        'on-info': '#FFFFFF',
+        'info-tint': '#3B82F6',
+        'neutral': '#52525B',
+        'on-neutral': '#FFFFFF',
+        'light-background': '#F8F9FA',
+        'light-on-background': '#09090B',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#09090B',
+        'light-surface-2': '#F1F3F5',
+        'light-surface-3': '#E9ECEF',
+        'light-surface-variant': '#F1F3F5',
+        'light-on-surface-variant': '#52525B',
+        'light-border': '#E4E4E7',
+        'light-outline': '#D4D4D8',
+        'light-text-muted': '#71717A',
+        'light-primary': '#18181B',
+        'light-on-primary': '#FFFFFF',
+        'light-secondary': '#E4E4E7',
+        'light-on-secondary': '#18181B',
+        'light-glass-surface': '#FFFFFF',
+        'light-glass-border': '#D4D4D8',
+        'dark-background': '#090909',
+        'dark-on-background': '#F5F5F5',
+        'dark-surface': '#111111',
+        'dark-on-surface': '#F5F5F5',
+        'dark-surface-2': '#191919',
+        'dark-surface-3': '#222222',
+        'dark-surface-variant': '#191919',
+        'dark-on-surface-variant': '#A1A1AA',
+        'dark-border': '#2B2B2B',
+        'dark-outline': '#2B2B2B',
+        'dark-text-muted': '#71717A',
+        'dark-primary': '#FFFFFF',
+        'dark-on-primary': '#090909',
+        'dark-secondary': '#222222',
+        'dark-on-secondary': '#F5F5F5',
+        'dark-glass-surface': '#191919',
+        'dark-glass-border': '#3F3F46',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'micro': '4px',
+        'compact': '8px',
+        'sm': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'section': '32px',
+      },
+      fontFamily: {
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '-0.1px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'press': '100ms',
+        'state-change': '150ms',
+        'sheet-enter': '250ms',
+        'sheet-exit': '180ms',
+      },
+      transitionDelay: {
+        'press': '0ms',
+        'state-change': '0ms',
+        'sheet-enter': '0ms',
+        'sheet-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'press': 'ease-out',
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'sheet-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'sheet-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-dark-background text-dark-on-background font-body antialiased selection:bg-dark-primary selection:text-dark-on-primary">
+
+  <div class="min-h-[884px] w-full max-w-[430px] mx-auto flex flex-col bg-dark-background relative" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Contextual Project Top Bar (Shell Parity) -->
+    <header class="sticky top-0 z-20 bg-dark-background/90 backdrop-blur-md border-b border-dark-border">
+      <div class="px-md pt-md pb-sm flex items-center justify-between gap-sm">
+        <div class="flex items-center gap-sm min-w-0">
+          <a href="#projects" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Back to Projects" class="shrink-0 inline-flex items-center justify-center w-10 h-10 rounded-full bg-dark-surface border border-dark-border text-dark-on-surface hover:bg-dark-surface-2 active:scale-[0.96] transition duration-press ease-press">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_back</span>
+          </a>
+
+          <div class="flex flex-col min-w-0">
+            <div class="flex items-center gap-compact">
+              <h1 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-background truncate">Smart Greenhouse</h1>
+              <span class="w-2 h-2 rounded-full bg-success-tint shrink-0" aria-hidden="true"></span>
+            </div>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant tabular-nums">2 devices online · Live</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project Sub-Navigation Pill Tabs -->
+      <nav aria-label="Project sections" class="px-md pb-sm flex items-center gap-compact overflow-x-auto">
+        <a href="#dashboard" class="shrink-0 inline-flex items-center min-h-9 px-sm py-micro rounded-full bg-dark-surface border border-dark-border text-dark-on-surface-variant hover:bg-dark-surface-2 font-label text-label-sm transition duration-press ease-press">Dashboard</a>
+        <a href="#devices" class="shrink-0 inline-flex items-center min-h-9 px-sm py-micro rounded-full bg-dark-surface border border-dark-border text-dark-on-surface-variant hover:bg-dark-surface-2 font-label text-label-sm transition duration-press ease-press">Devices</a>
+        <a href="#variables" class="shrink-0 inline-flex items-center min-h-9 px-sm py-micro rounded-full bg-dark-surface border border-dark-border text-dark-on-surface-variant hover:bg-dark-surface-2 font-label text-label-sm transition duration-press ease-press">Variables</a>
+        <a href="#activity" class="shrink-0 inline-flex items-center min-h-9 px-sm py-micro rounded-full bg-dark-surface border border-dark-border text-dark-on-surface-variant hover:bg-dark-surface-2 font-label text-label-sm transition duration-press ease-press">Activity</a>
+        <a href="#automations" aria-current="page" class="shrink-0 inline-flex items-center min-h-9 px-sm py-micro rounded-full bg-dark-primary text-dark-on-primary font-label text-label-sm">Automations</a>
+        <a href="#logs" class="shrink-0 inline-flex items-center min-h-9 px-sm py-micro rounded-full bg-dark-surface border border-dark-border text-dark-on-surface-variant hover:bg-dark-surface-2 font-label text-label-sm transition duration-press ease-press">Logs</a>
+        <a href="#settings" class="shrink-0 inline-flex items-center min-h-9 px-sm py-micro rounded-full bg-dark-surface border border-dark-border text-dark-on-surface-variant hover:bg-dark-surface-2 font-label text-label-sm transition duration-press ease-press">Settings</a>
+      </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-md py-md flex flex-col gap-md">
+
+      <!-- Toast Feedback -->
+      <div id="automations-toast" hidden role="status" class="px-md py-compact rounded bg-dark-glass-surface/90 backdrop-blur-md border border-dark-glass-border flex items-center justify-between gap-sm">
+        <span id="automations-toast-text" data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface">Rule updated</span>
+        <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-success-tint">OK</span>
+      </div>
+
+      <!-- Header Bar -->
+      <section aria-label="Automations summary" class="flex items-center justify-between gap-sm">
+        <div class="flex flex-col gap-micro">
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-background">Automations</h2>
+          <p id="rules-summary" data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant tabular-nums">3 Rules · 2 Active</p>
+        </div>
+
+        <button id="open-new-rule" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="shrink-0 inline-flex items-center justify-center gap-compact min-h-11 px-md py-compact rounded bg-dark-primary text-dark-on-primary hover:opacity-90 active:scale-[0.98] transition duration-press ease-press">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">New Rule</span>
+        </button>
+      </section>
+
+      <!-- Automation Rule Cards -->
+      <section id="rules-list" aria-label="Automation rules" class="flex flex-col gap-sm">
+
+        <!-- Rule 1: Auto-Water Dry Soil (ON) -->
+        <article data-rule-name="Auto-Water Dry Soil" data-rule-if="soil_moisture &lt; 35%" data-rule-then="set pump_status = ON" data-rule-meta="Last triggered 2h ago · 14 runs" data-rule-active="true" class="rule-card p-md rounded-md bg-dark-surface border border-dark-border hover:border-dark-glass-border flex flex-col gap-sm transition duration-state-change ease-state-change cursor-pointer">
+          <header class="flex items-center justify-between gap-sm">
+            <h3 data-design-text-token="title-md" class="rule-title font-title text-title-md text-dark-on-surface">Auto-Water Dry Soil</h3>
+            <button type="button" role="switch" aria-checked="true" aria-label="Toggle Auto-Water Dry Soil" class="rule-toggle shrink-0 w-12 h-7 rounded-full bg-dark-primary p-1 flex items-center justify-end transition duration-state-change ease-state-change">
+              <span class="w-5 h-5 rounded-full bg-dark-on-primary block"></span>
+            </button>
+          </header>
+
+          <!-- IF -> THEN Flow -->
+          <div class="flex flex-col gap-micro">
+            <div class="px-sm py-compact rounded bg-dark-surface-2 border border-dark-border flex items-center gap-compact">
+              <span data-design-text-token="label-sm" class="shrink-0 font-label text-label-sm text-dark-on-surface-variant">IF</span>
+              <span data-design-text-token="mono-sm" class="rule-if-text font-mono text-mono-sm text-dark-on-surface truncate">soil_moisture &lt; 35%</span>
+            </div>
+            <div class="px-sm py-compact rounded bg-dark-surface-2 border border-dark-border flex items-center gap-compact">
+              <span data-design-text-token="label-sm" class="shrink-0 font-label text-label-sm text-dark-on-surface-variant">THEN</span>
+              <span data-design-text-token="mono-sm" class="rule-then-text font-mono text-mono-sm text-dark-on-surface truncate">set pump_status = ON</span>
+            </div>
+          </div>
+
+          <footer class="flex items-center justify-between gap-sm pt-micro">
+            <span data-design-text-token="body-sm" class="rule-meta font-body text-body-sm text-dark-on-surface-variant">Last triggered 2h ago · 14 runs</span>
+            <span class="material-symbols-outlined text-[16px] text-dark-on-surface-variant" aria-hidden="true">chevron_right</span>
+          </footer>
+        </article>
+
+        <!-- Rule 2: Device Offline Alert (ON) -->
+        <article data-rule-name="Device Offline Alert" data-rule-if="ESP32-Greenhouse-01 is Offline &gt; 5m" data-rule-then="Send Push Notification" data-rule-meta="Never triggered" data-rule-active="true" class="rule-card p-md rounded-md bg-dark-surface border border-dark-border hover:border-dark-glass-border flex flex-col gap-sm transition duration-state-change ease-state-change cursor-pointer">
+          <header class="flex items-center justify-between gap-sm">
+            <h3 data-design-text-token="title-md" class="rule-title font-title text-title-md text-dark-on-surface">Device Offline Alert</h3>
+            <button type="button" role="switch" aria-checked="true" aria-label="Toggle Device Offline Alert" class="rule-toggle shrink-0 w-12 h-7 rounded-full bg-dark-primary p-1 flex items-center justify-end transition duration-state-change ease-state-change">
+              <span class="w-5 h-5 rounded-full bg-dark-on-primary block"></span>
+            </button>
+          </header>
+
+          <div class="flex flex-col gap-micro">
+            <div class="px-sm py-compact rounded bg-dark-surface-2 border border-dark-border flex items-center gap-compact">
+              <span data-design-text-token="label-sm" class="shrink-0 font-label text-label-sm text-dark-on-surface-variant">IF</span>
+              <span data-design-text-token="mono-sm" class="rule-if-text font-mono text-mono-sm text-dark-on-surface truncate">ESP32-Greenhouse-01 is Offline &gt; 5m</span>
+            </div>
+            <div class="px-sm py-compact rounded bg-dark-surface-2 border border-dark-border flex items-center gap-compact">
+              <span data-design-text-token="label-sm" class="shrink-0 font-label text-label-sm text-dark-on-surface-variant">THEN</span>
+              <span data-design-text-token="mono-sm" class="rule-then-text font-mono text-mono-sm text-dark-on-surface truncate">Send Push Notification</span>
+            </div>
+          </div>
+
+          <footer class="flex items-center justify-between gap-sm pt-micro">
+            <span data-design-text-token="body-sm" class="rule-meta font-body text-body-sm text-dark-on-surface-variant">Never triggered</span>
+            <span class="material-symbols-outlined text-[16px] text-dark-on-surface-variant" aria-hidden="true">chevron_right</span>
+          </footer>
+        </article>
+
+        <!-- Rule 3: Overheat Exhaust Boost (OFF - muted) -->
+        <article data-rule-name="Overheat Exhaust Boost" data-rule-if="temperature &gt; 34 °C" data-rule-then="set fan_rpm = 100%" data-rule-meta="Paused · Last run 3d ago" data-rule-active="false" class="rule-card p-md rounded-md bg-dark-surface border border-dark-border hover:border-dark-glass-border flex flex-col gap-sm transition duration-state-change ease-state-change cursor-pointer">
+          <header class="flex items-center justify-between gap-sm">
+            <h3 data-design-text-token="title-md" class="rule-title font-title text-title-md text-dark-on-surface-variant">Overheat Exhaust Boost</h3>
+            <button type="button" role="switch" aria-checked="false" aria-label="Toggle Overheat Exhaust Boost" class="rule-toggle shrink-0 w-12 h-7 rounded-full bg-dark-surface-2 border border-dark-border p-1 flex items-center justify-start transition duration-state-change ease-state-change">
+              <span class="w-5 h-5 rounded-full bg-dark-on-surface-variant block"></span>
+            </button>
+          </header>
+
+          <div class="flex flex-col gap-micro">
+            <div class="px-sm py-compact rounded bg-dark-surface-2 border border-dark-border flex items-center gap-compact">
+              <span data-design-text-token="label-sm" class="shrink-0 font-label text-label-sm text-dark-on-surface-variant">IF</span>
+              <span data-design-text-token="mono-sm" class="rule-if-text font-mono text-mono-sm text-dark-on-surface-variant truncate">temperature &gt; 34 °C</span>
+            </div>
+            <div class="px-sm py-compact rounded bg-dark-surface-2 border border-dark-border flex items-center gap-compact">
+              <span data-design-text-token="label-sm" class="shrink-0 font-label text-label-sm text-dark-on-surface-variant">THEN</span>
+              <span data-design-text-token="mono-sm" class="rule-then-text font-mono text-mono-sm text-dark-on-surface-variant truncate">set fan_rpm = 100%</span>
+            </div>
+          </div>
+
+          <footer class="flex items-center justify-between gap-sm pt-micro">
+            <span data-design-text-token="body-sm" class="rule-meta font-body text-body-sm text-dark-on-surface-variant">Paused · Last run 3d ago</span>
+            <span class="material-symbols-outlined text-[16px] text-dark-on-surface-variant" aria-hidden="true">chevron_right</span>
+          </footer>
+        </article>
+
+      </section>
+
+    </main>
+
+    <!-- Rule Editor / Builder Sheet (Liquid Glass) -->
+    <div id="rule-modal" hidden role="dialog" aria-modal="true" aria-labelledby="rule-modal-title" class="fixed inset-0 z-40 flex items-end justify-center bg-dark-background/80 backdrop-blur-sm">
+      <div class="w-full max-w-[430px] p-md rounded-t-xl bg-dark-glass-surface/95 backdrop-blur-md border-t border-x border-dark-glass-border flex flex-col gap-md">
+        <header class="flex items-center justify-between gap-sm">
+          <h2 id="rule-modal-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface">New Automation Rule</h2>
+          <button id="close-rule-modal" type="button" aria-label="Close rule sheet" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-dark-surface border border-dark-border text-dark-on-surface">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+          </button>
+        </header>
+
+        <form id="rule-form" class="flex flex-col gap-sm">
+          <label class="flex flex-col gap-micro">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-dark-on-surface">Rule Name</span>
+            <input id="rule-name-input" type="text" required placeholder="e.g. Low Light Grow Boost" class="w-full min-h-11 px-sm rounded bg-dark-surface border border-dark-border text-dark-on-surface placeholder:text-dark-on-surface-variant font-body text-body-md focus:border-dark-primary focus:ring-0">
+          </label>
+
+          <label class="flex flex-col gap-micro">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-dark-on-surface">IF Condition</span>
+            <input id="rule-if-input" type="text" required placeholder="e.g. soil_moisture &lt; 30%" class="w-full min-h-11 px-sm rounded bg-dark-surface border border-dark-border text-dark-on-surface placeholder:text-dark-on-surface-variant font-mono text-mono-sm focus:border-dark-primary focus:ring-0">
+          </label>
+
+          <label class="flex flex-col gap-micro">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-dark-on-surface">THEN Action</span>
+            <input id="rule-then-input" type="text" required placeholder="e.g. set pump_status = ON" class="w-full min-h-11 px-sm rounded bg-dark-surface border border-dark-border text-dark-on-surface placeholder:text-dark-on-surface-variant font-mono text-mono-sm focus:border-dark-primary focus:ring-0">
+          </label>
+
+          <footer class="flex items-center gap-compact pt-compact">
+            <button id="delete-rule-btn" type="button" hidden class="inline-flex items-center justify-center gap-micro min-h-11 px-md rounded bg-dark-surface border border-error text-error-tint font-label text-label-md">Delete</button>
+            <button id="cancel-rule-btn" type="button" class="flex-1 min-h-11 px-md rounded bg-dark-surface border border-dark-border text-dark-on-surface font-label text-label-md">Cancel</button>
+            <button type="submit" class="flex-1 min-h-11 px-md rounded bg-dark-primary text-dark-on-primary font-label text-label-md">Save Rule</button>
+          </footer>
+        </form>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    (function () {
+      const toast = document.getElementById('automations-toast');
+      const toastText = document.getElementById('automations-toast-text');
+      const summaryEl = document.getElementById('rules-summary');
+      const rulesList = document.getElementById('rules-list');
+
+      const ruleModal = document.getElementById('rule-modal');
+      const modalTitle = document.getElementById('rule-modal-title');
+      const ruleForm = document.getElementById('rule-form');
+      const nameInput = document.getElementById('rule-name-input');
+      const ifInput = document.getElementById('rule-if-input');
+      const thenInput = document.getElementById('rule-then-input');
+      const deleteBtn = document.getElementById('delete-rule-btn');
+
+      let editingCard = null;
+      let toastTimer = null;
+
+      function showToast(msg) {
+        toastText.textContent = msg;
+        toast.hidden = false;
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => { toast.hidden = true; }, 2200);
+      }
+
+      function updateSummary() {
+        const cards = Array.from(rulesList.querySelectorAll('.rule-card'));
+        const activeCount = cards.filter((c) => c.dataset.ruleActive === 'true').length;
+        summaryEl.textContent = `${cards.length} Rule${cards.length === 1 ? '' : 's'} · ${activeCount} Active`;
+      }
+
+      function applyCardState(card, active) {
+        card.dataset.ruleActive = active ? 'true' : 'false';
+        const toggle = card.querySelector('.rule-toggle');
+        const knob = toggle.querySelector('span');
+        const title = card.querySelector('.rule-title');
+        const ifText = card.querySelector('.rule-if-text');
+        const thenText = card.querySelector('.rule-then-text');
+
+        toggle.setAttribute('aria-checked', active ? 'true' : 'false');
+        if (active) {
+          toggle.className = 'rule-toggle shrink-0 w-12 h-7 rounded-full bg-dark-primary p-1 flex items-center justify-end transition duration-state-change ease-state-change';
+          knob.className = 'w-5 h-5 rounded-full bg-dark-on-primary block';
+          title.className = 'rule-title font-title text-title-md text-dark-on-surface';
+          ifText.className = 'rule-if-text font-mono text-mono-sm text-dark-on-surface truncate';
+          thenText.className = 'rule-then-text font-mono text-mono-sm text-dark-on-surface truncate';
+        } else {
+          toggle.className = 'rule-toggle shrink-0 w-12 h-7 rounded-full bg-dark-surface-2 border border-dark-border p-1 flex items-center justify-start transition duration-state-change ease-state-change';
+          knob.className = 'w-5 h-5 rounded-full bg-dark-on-surface-variant block';
+          title.className = 'rule-title font-title text-title-md text-dark-on-surface-variant';
+          ifText.className = 'rule-if-text font-mono text-mono-sm text-dark-on-surface-variant truncate';
+          thenText.className = 'rule-then-text font-mono text-mono-sm text-dark-on-surface-variant truncate';
+        }
+      }
+
+      function bindRuleCard(card) {
+        const toggle = card.querySelector('.rule-toggle');
+        toggle.addEventListener('click', (e) => {
+          e.stopPropagation();
+          const next = card.dataset.ruleActive !== 'true';
+          applyCardState(card, next);
+          updateSummary();
+          showToast(`${card.dataset.ruleName} ${next ? 'enabled' : 'paused'}`);
+        });
+
+        card.addEventListener('click', () => {
+          editingCard = card;
+          modalTitle.textContent = 'Edit Automation Rule';
+          nameInput.value = card.dataset.ruleName;
+          ifInput.value = card.dataset.ruleIf;
+          thenInput.value = card.dataset.ruleThen;
+          deleteBtn.hidden = false;
+          ruleModal.hidden = false;
+        });
+      }
+
+      Array.from(rulesList.querySelectorAll('.rule-card')).forEach(bindRuleCard);
+
+      document.getElementById('open-new-rule').addEventListener('click', () => {
+        editingCard = null;
+        modalTitle.textContent = 'New Automation Rule';
+        ruleForm.reset();
+        deleteBtn.hidden = true;
+        ruleModal.hidden = false;
+      });
+
+      document.getElementById('close-rule-modal').addEventListener('click', () => { ruleModal.hidden = true; });
+      document.getElementById('cancel-rule-btn').addEventListener('click', () => { ruleModal.hidden = true; });
+
+      deleteBtn.addEventListener('click', () => {
+        if (!editingCard) return;
+        const name = editingCard.dataset.ruleName;
+        editingCard.remove();
+        editingCard = null;
+        ruleModal.hidden = true;
+        updateSummary();
+        showToast(`Deleted ${name}`);
+      });
+
+      ruleForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = nameInput.value.trim();
+        const cond = ifInput.value.trim();
+        const act = thenInput.value.trim();
+        if (!name || !cond || !act) return;
+
+        if (editingCard) {
+          editingCard.dataset.ruleName = name;
+          editingCard.dataset.ruleIf = cond;
+          editingCard.dataset.ruleThen = act;
+          editingCard.querySelector('.rule-title').textContent = name;
+          editingCard.querySelector('.rule-if-text').textContent = cond;
+          editingCard.querySelector('.rule-then-text').textContent = act;
+          editingCard.querySelector('.rule-toggle').setAttribute('aria-label', `Toggle ${name}`);
+          showToast(`Updated ${name}`);
+        } else {
+          const card = document.createElement('article');
+          card.className = 'rule-card p-md rounded-md bg-dark-surface border border-dark-border hover:border-dark-glass-border flex flex-col gap-sm transition duration-state-change ease-state-change cursor-pointer';
+          card.dataset.ruleName = name;
+          card.dataset.ruleIf = cond;
+          card.dataset.ruleThen = act;
+          card.dataset.ruleMeta = 'Active · Never triggered';
+          card.dataset.ruleActive = 'true';
+
+          card.innerHTML = `
+            <header class="flex items-center justify-between gap-sm">
+              <h3 data-design-text-token="title-md" class="rule-title font-title text-title-md text-dark-on-surface"></h3>
+              <button type="button" role="switch" aria-checked="true" aria-label="" class="rule-toggle shrink-0 w-12 h-7 rounded-full bg-dark-primary p-1 flex items-center justify-end transition duration-state-change ease-state-change">
+                <span class="w-5 h-5 rounded-full bg-dark-on-primary block"></span>
+              </button>
+            </header>
+            <div class="flex flex-col gap-micro">
+              <div class="px-sm py-compact rounded bg-dark-surface-2 border border-dark-border flex items-center gap-compact">
+                <span data-design-text-token="label-sm" class="shrink-0 font-label text-label-sm text-dark-on-surface-variant">IF</span>
+                <span data-design-text-token="mono-sm" class="rule-if-text font-mono text-mono-sm text-dark-on-surface truncate"></span>
+              </div>
+              <div class="px-sm py-compact rounded bg-dark-surface-2 border border-dark-border flex items-center gap-compact">
+                <span data-design-text-token="label-sm" class="shrink-0 font-label text-label-sm text-dark-on-surface-variant">THEN</span>
+                <span data-design-text-token="mono-sm" class="rule-then-text font-mono text-mono-sm text-dark-on-surface truncate"></span>
+              </div>
+            </div>
+            <footer class="flex items-center justify-between gap-sm pt-micro">
+              <span data-design-text-token="body-sm" class="rule-meta font-body text-body-sm text-dark-on-surface-variant">Active · Never triggered</span>
+              <span class="material-symbols-outlined text-[16px] text-dark-on-surface-variant" aria-hidden="true">chevron_right</span>
+            </footer>
+          `;
+          card.querySelector('.rule-title').textContent = name;
+          card.querySelector('.rule-if-text').textContent = cond;
+          card.querySelector('.rule-then-text').textContent = act;
+          card.querySelector('.rule-toggle').setAttribute('aria-label', `Toggle ${name}`);
+          rulesList.prepend(card);
+          bindRuleCard(card);
+          updateSummary();
+          showToast(`Created ${name}`);
+        }
+
+        ruleModal.hidden = true;
+      });
+    })();
+  </script>
+
+
+</body></html>

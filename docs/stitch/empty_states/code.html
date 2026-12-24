@@ -1,0 +1,245 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Empty States — JustLynk</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#FFFFFF',
+        'on-accent': '#090909',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-tint': '#22C55E',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-tint': '#F59E0B',
+        'error': '#DC2626',
+        'on-error': '#FFFFFF',
+        'error-tint': '#EF4444',
+        'info': '#2563EB',
+        'on-info': '#FFFFFF',
+        'info-tint': '#3B82F6',
+        'neutral': '#52525B',
+        'on-neutral': '#FFFFFF',
+        'light-background': '#F8F9FA',
+        'light-on-background': '#09090B',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#09090B',
+        'light-surface-2': '#F1F3F5',
+        'light-surface-3': '#E9ECEF',
+        'light-surface-variant': '#F1F3F5',
+        'light-on-surface-variant': '#52525B',
+        'light-border': '#E4E4E7',
+        'light-outline': '#D4D4D8',
+        'light-text-muted': '#71717A',
+        'light-primary': '#18181B',
+        'light-on-primary': '#FFFFFF',
+        'light-secondary': '#E4E4E7',
+        'light-on-secondary': '#18181B',
+        'light-glass-surface': '#FFFFFF',
+        'light-glass-border': '#D4D4D8',
+        'dark-background': '#090909',
+        'dark-on-background': '#F5F5F5',
+        'dark-surface': '#111111',
+        'dark-on-surface': '#F5F5F5',
+        'dark-surface-2': '#191919',
+        'dark-surface-3': '#222222',
+        'dark-surface-variant': '#191919',
+        'dark-on-surface-variant': '#A1A1AA',
+        'dark-border': '#2B2B2B',
+        'dark-outline': '#2B2B2B',
+        'dark-text-muted': '#71717A',
+        'dark-primary': '#FFFFFF',
+        'dark-on-primary': '#090909',
+        'dark-secondary': '#222222',
+        'dark-on-secondary': '#F5F5F5',
+        'dark-glass-surface': '#191919',
+        'dark-glass-border': '#3F3F46',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'micro': '4px',
+        'compact': '8px',
+        'sm': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'section': '32px',
+      },
+      fontFamily: {
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '-0.1px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'press': '100ms',
+        'state-change': '150ms',
+        'sheet-enter': '250ms',
+        'sheet-exit': '180ms',
+      },
+      transitionDelay: {
+        'press': '0ms',
+        'state-change': '0ms',
+        'sheet-enter': '0ms',
+        'sheet-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'press': 'ease-out',
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'sheet-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'sheet-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-dark-background text-dark-on-background font-body antialiased selection:bg-dark-primary selection:text-dark-on-primary">
+
+  <div class="min-h-[884px] w-full max-w-[430px] mx-auto flex flex-col bg-dark-background relative" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Reference Header -->
+    <header class="sticky top-0 z-20 px-md py-md bg-dark-background/90 backdrop-blur-md border-b border-dark-border flex items-center justify-between gap-sm">
+      <div class="flex items-center gap-sm">
+        <a href="#back" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Back" class="shrink-0 inline-flex items-center justify-center w-10 h-10 rounded-full bg-dark-surface border border-dark-border text-dark-on-surface hover:bg-dark-surface-2 active:scale-[0.96] transition duration-press ease-press">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_back</span>
+        </a>
+        <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-background">Empty States</h1>
+      </div>
+
+      <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant px-compact py-micro rounded-full bg-dark-surface border border-dark-border">UI Reference</span>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-md py-md flex flex-col gap-md">
+
+      <!-- Toast Feedback -->
+      <div id="empty-toast" hidden role="status" class="px-md py-compact rounded bg-dark-glass-surface/90 backdrop-blur-md border border-dark-glass-border flex items-center justify-between gap-sm">
+        <span id="empty-toast-text" data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface">Action triggered</span>
+        <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-success-tint">OK</span>
+      </div>
+
+      <!-- 1. Empty Project Dashboard (Primary Showcase) -->
+      <section aria-labelledby="empty-dashboard-title" class="p-lg rounded-lg bg-dark-glass-surface/80 backdrop-blur-md border border-dark-glass-border flex flex-col items-center text-center gap-md">
+        <!-- Minimalist monochrome geometric grid SVG -->
+        <div class="w-16 h-16 rounded-xl bg-dark-surface-2 border border-dark-glass-border flex items-center justify-center">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <rect x="4" y="4" width="10" height="10" rx="2.5" stroke="#F5F5F5" stroke-width="1.75"></rect>
+            <rect x="18" y="4" width="10" height="10" rx="2.5" stroke="#A1A1AA" stroke-width="1.75"></rect>
+            <rect x="4" y="18" width="10" height="10" rx="2.5" stroke="#A1A1AA" stroke-width="1.75"></rect>
+            <rect x="18" y="18" width="10" height="10" rx="2.5" stroke="#71717A" stroke-width="1.75" stroke-dasharray="3 2.5"></rect>
+          </svg>
+        </div>
+
+        <div class="flex flex-col gap-micro">
+          <h2 id="empty-dashboard-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-background">Your dashboard is empty</h2>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant max-w-[280px]">Add widgets and link them to variables to start monitoring your devices.</p>
+        </div>
+
+        <div class="w-full flex flex-col gap-compact pt-micro">
+          <button type="button" data-toast="Opening Dashboard Builder..." class="empty-action-btn w-full min-h-11 px-md rounded bg-dark-primary text-dark-on-primary font-label text-label-md hover:opacity-90 active:scale-[0.98] transition duration-press ease-press">Open Dashboard Builder</button>
+          <button type="button" data-toast="Browsing Templates..." class="empty-action-btn w-full min-h-10 px-md rounded bg-transparent text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-sm transition duration-press ease-press">Browse Templates</button>
+        </div>
+      </section>
+
+      <!-- 2. No Devices Registered (Compact Card) -->
+      <section aria-labelledby="empty-devices-title" class="p-md rounded-md bg-dark-surface border border-dark-border flex items-center justify-between gap-md">
+        <div class="flex items-start gap-sm min-w-0">
+          <div class="w-11 h-11 rounded-md bg-dark-surface-2 border border-dark-border flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[22px] text-dark-on-surface" aria-hidden="true">memory</span>
+          </div>
+          <div class="flex flex-col gap-micro min-w-0">
+            <h2 id="empty-devices-title" data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">No devices connected yet</h2>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Register an ESP32 or MQTT node to stream telemetry.</p>
+            <div class="pt-micro">
+              <button type="button" data-toast="Opening Device Registration..." class="empty-action-btn inline-flex items-center gap-micro min-h-9 px-sm rounded bg-dark-primary text-dark-on-primary font-label text-label-sm hover:opacity-90 active:scale-[0.98] transition duration-press ease-press">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">add</span>
+                <span>Register Device</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. No Search Results / No Event Logs (Compact Card) -->
+      <section aria-labelledby="empty-logs-title" class="p-md rounded-md bg-dark-surface border border-dark-border flex items-center justify-between gap-md">
+        <div class="flex items-start gap-sm min-w-0">
+          <div class="w-11 h-11 rounded-md bg-dark-surface-2 border border-dark-border flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[22px] text-dark-on-surface-variant" aria-hidden="true">terminal</span>
+          </div>
+          <div class="flex flex-col gap-micro min-w-0">
+            <h2 id="empty-logs-title" data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">No matching events found</h2>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Try adjusting your query or clearing active filters.</p>
+            <div class="pt-micro">
+              <button type="button" data-toast="Filters reset" class="empty-action-btn inline-flex items-center justify-center min-h-9 px-sm rounded bg-dark-surface-2 border border-dark-border text-dark-on-surface hover:bg-dark-surface-3 font-label text-label-sm transition duration-press ease-press">Reset Filters</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+  </div>
+
+  <script>
+    (function () {
+      const toast = document.getElementById('empty-toast');
+      const toastText = document.getElementById('empty-toast-text');
+      let timer = null;
+
+      document.querySelectorAll('.empty-action-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          toastText.textContent = btn.dataset.toast || 'Action triggered';
+          toast.hidden = false;
+          clearTimeout(timer);
+          timer = setTimeout(() => { toast.hidden = true; }, 2200);
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

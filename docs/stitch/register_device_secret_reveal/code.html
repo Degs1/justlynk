@@ -1,0 +1,400 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Device Registered — JustLynk</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#FFFFFF',
+        'on-accent': '#090909',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-tint': '#22C55E',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-tint': '#F59E0B',
+        'error': '#DC2626',
+        'on-error': '#FFFFFF',
+        'error-tint': '#EF4444',
+        'info': '#2563EB',
+        'on-info': '#FFFFFF',
+        'info-tint': '#3B82F6',
+        'neutral': '#52525B',
+        'on-neutral': '#FFFFFF',
+        'light-background': '#F8F9FA',
+        'light-on-background': '#09090B',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#09090B',
+        'light-surface-2': '#F1F3F5',
+        'light-surface-3': '#E9ECEF',
+        'light-surface-variant': '#F1F3F5',
+        'light-on-surface-variant': '#52525B',
+        'light-border': '#E4E4E7',
+        'light-outline': '#D4D4D8',
+        'light-text-muted': '#71717A',
+        'light-primary': '#18181B',
+        'light-on-primary': '#FFFFFF',
+        'light-secondary': '#E4E4E7',
+        'light-on-secondary': '#18181B',
+        'light-glass-surface': '#FFFFFF',
+        'light-glass-border': '#D4D4D8',
+        'dark-background': '#090909',
+        'dark-on-background': '#F5F5F5',
+        'dark-surface': '#111111',
+        'dark-on-surface': '#F5F5F5',
+        'dark-surface-2': '#191919',
+        'dark-surface-3': '#222222',
+        'dark-surface-variant': '#191919',
+        'dark-on-surface-variant': '#A1A1AA',
+        'dark-border': '#2B2B2B',
+        'dark-outline': '#2B2B2B',
+        'dark-text-muted': '#71717A',
+        'dark-primary': '#FFFFFF',
+        'dark-on-primary': '#090909',
+        'dark-secondary': '#222222',
+        'dark-on-secondary': '#F5F5F5',
+        'dark-glass-surface': '#191919',
+        'dark-glass-border': '#3F3F46',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'micro': '4px',
+        'compact': '8px',
+        'sm': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'section': '32px',
+      },
+      fontFamily: {
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '-0.1px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'press': '100ms',
+        'state-change': '150ms',
+        'sheet-enter': '250ms',
+        'sheet-exit': '180ms',
+      },
+      transitionDelay: {
+        'press': '0ms',
+        'state-change': '0ms',
+        'sheet-enter': '0ms',
+        'sheet-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'press': 'ease-out',
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'sheet-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'sheet-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-dark-background text-dark-on-background font-body antialiased selection:bg-dark-primary selection:text-dark-on-primary">
+
+  <div class="min-h-[884px] w-full max-w-[430px] mx-auto flex flex-col bg-dark-background relative overflow-hidden" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Dimmed & Subtly Blurred Project Devices Page Backdrop -->
+    <div aria-hidden="true" class="flex-1 flex flex-col opacity-35 blur-[2px] pointer-events-none select-none">
+      <header class="bg-dark-background border-b border-dark-border px-md pt-md pb-sm flex items-center gap-sm">
+        <div class="w-10 h-10 rounded-full bg-dark-surface border border-dark-border flex items-center justify-center">
+          <span class="material-symbols-outlined text-headline-md text-dark-on-surface">arrow_back</span>
+        </div>
+        <div class="flex flex-col">
+          <div class="flex items-center gap-compact">
+            <span class="font-title text-title-md text-dark-on-background">Smart Greenhouse</span>
+            <span class="w-2 h-2 rounded-full bg-success-tint"></span>
+          </div>
+          <span class="font-body text-body-sm text-dark-on-surface-variant">2 devices online · Live</span>
+        </div>
+      </header>
+
+      <div class="px-md py-md flex flex-col gap-md">
+        <div class="flex items-center justify-between">
+          <div class="flex flex-col gap-micro">
+            <span class="font-headline text-headline-md text-dark-on-background">Devices</span>
+            <span class="font-body text-body-sm text-dark-on-surface-variant">3 Devices · 2 Online</span>
+          </div>
+          <div class="min-h-11 px-md py-compact rounded bg-dark-primary text-dark-on-primary inline-flex items-center gap-compact">
+            <span class="material-symbols-outlined text-title-md">add</span>
+            <span class="font-label text-label-md">Register Device</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scrim Overlay -->
+    <div class="fixed inset-0 max-w-[430px] mx-auto bg-dark-background/70 backdrop-blur-sm z-20" aria-hidden="true"></div>
+
+    <!-- Tall Frosted Liquid Glass Modal Sheet -->
+    <section role="dialog" aria-modal="true" aria-labelledby="modal-title" class="fixed inset-x-0 bottom-0 max-w-[430px] mx-auto z-30 rounded-t-xl bg-dark-glass-surface/95 backdrop-blur-xl border-t border-x border-dark-glass-border px-md pt-sm pb-lg flex flex-col gap-sm shadow-lg max-h-[830px] overflow-y-auto" data-stitch-vh="max-h-[830px]===max-h-[94vh]">
+      <!-- Drag Handle Pill -->
+      <div class="flex justify-center" aria-hidden="true">
+        <div class="w-10 h-1 rounded-full bg-dark-border"></div>
+      </div>
+
+      <!-- Top Status Header -->
+      <header class="flex flex-col items-center text-center gap-compact pt-micro">
+        <div class="w-12 h-12 rounded-full bg-success-tint/10 border border-success-tint/40 flex items-center justify-center text-success-tint">
+          <span class="material-symbols-outlined text-headline-lg" aria-hidden="true">verified_user</span>
+        </div>
+        <div class="flex flex-col gap-micro">
+          <h1 id="modal-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-background">
+            Device Registered
+          </h1>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface">ESP32-Greenhouse-01</span> is ready to connect.
+          </p>
+        </div>
+      </header>
+
+      <!-- Security Warning Callout -->
+      <div role="alert" class="rounded-md bg-warning/10 border border-warning-tint/35 px-sm py-compact flex items-start gap-compact">
+        <span class="material-symbols-outlined text-headline-md text-warning-tint shrink-0 mt-0.5" aria-hidden="true">warning</span>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface">
+          Save your Device Secret now. For security, it will never be shown again after you close this screen.
+        </p>
+      </div>
+
+      <!-- Credentials Card -->
+      <section aria-label="Device credentials" class="rounded-md bg-dark-surface border border-dark-border divide-y divide-dark-border overflow-hidden">
+        <!-- Project ID -->
+        <div class="px-sm py-compact flex items-center justify-between gap-sm">
+          <div class="flex flex-col min-w-0">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">Project ID</span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface truncate">prj_7k29xm</span>
+          </div>
+          <button type="button" data-copy="prj_7k29xm" aria-label="Copy Project ID" class="copy-btn shrink-0 inline-flex items-center gap-micro min-h-9 px-sm rounded bg-dark-surface-2 border border-dark-border text-dark-on-surface hover:bg-dark-surface-3 active:scale-[0.96] transition duration-press ease-press focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">content_copy</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Copy</span>
+          </button>
+        </div>
+
+        <!-- Device ID -->
+        <div class="px-sm py-compact flex items-center justify-between gap-sm">
+          <div class="flex flex-col min-w-0">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">Device ID</span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface truncate">dev_9f4a21c</span>
+          </div>
+          <button type="button" data-copy="dev_9f4a21c" aria-label="Copy Device ID" class="copy-btn shrink-0 inline-flex items-center gap-micro min-h-9 px-sm rounded bg-dark-surface-2 border border-dark-border text-dark-on-surface hover:bg-dark-surface-3 active:scale-[0.96] transition duration-press ease-press focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">content_copy</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Copy</span>
+          </button>
+        </div>
+
+        <!-- Device Secret (Highlighted Secret Token) -->
+        <div class="px-sm py-sm bg-dark-surface-2/80 flex items-center justify-between gap-sm">
+          <div class="flex flex-col min-w-0 gap-micro">
+            <div class="flex items-center gap-micro">
+              <span class="material-symbols-outlined text-body-md text-warning-tint" aria-hidden="true">key</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-background">Device Secret · One-time reveal</span>
+            </div>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-primary break-all">jk_dev_9xK2mP8qL4vR7wN1zT5b</span>
+          </div>
+          <button type="button" data-copy="jk_dev_9xK2mP8qL4vR7wN1zT5b" aria-label="Copy Device Secret" class="copy-btn shrink-0 inline-flex items-center gap-micro min-h-9 px-sm rounded bg-dark-primary text-dark-on-primary hover:opacity-90 active:scale-[0.96] transition duration-press ease-press focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">content_copy</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Copy</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Quick Connect Protocol Tabs -->
+      <section aria-label="Quick connect snippet" class="rounded-md bg-dark-surface border border-dark-border p-sm flex flex-col gap-compact">
+        <div class="flex items-center justify-between gap-compact">
+          <div role="tablist" aria-label="Connection protocol" class="inline-flex items-center gap-micro p-micro rounded-full bg-dark-surface-2 border border-dark-border min-w-0">
+            <button type="button" role="tab" aria-selected="true" data-proto="mqtt" class="proto-tab min-h-7 px-compact rounded-full bg-dark-primary text-dark-on-primary font-label text-label-sm transition duration-press ease-press">MQTT</button>
+            <button type="button" role="tab" aria-selected="false" data-proto="http" class="proto-tab min-h-7 px-compact rounded-full text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-sm transition duration-press ease-press">HTTP</button>
+            <button type="button" role="tab" aria-selected="false" data-proto="ws" class="proto-tab min-h-7 px-compact rounded-full text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-sm transition duration-press ease-press">WebSocket</button>
+          </div>
+
+          <button id="copy-config-btn" type="button" aria-label="Copy protocol config" class="shrink-0 whitespace-nowrap inline-flex items-center gap-micro min-h-8 px-compact rounded bg-dark-surface-2 border border-dark-border text-dark-on-surface-variant hover:text-dark-on-surface active:scale-[0.96] transition duration-press ease-press focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">content_copy</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Copy Config</span>
+          </button>
+        </div>
+
+        <!-- Dark Monospace Snippet Box -->
+        <div class="rounded bg-dark-background border border-dark-border px-sm py-compact flex flex-col gap-micro">
+          <div class="flex items-center justify-between gap-sm">
+            <span id="snippet-label-1" data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">Broker Host</span>
+            <span id="snippet-val-1" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface truncate">mqtt.justlynk.cloud:8883</span>
+          </div>
+          <div class="flex flex-col gap-0.5">
+            <span id="snippet-label-2" data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">Telemetry Topic</span>
+            <span id="snippet-val-2" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface break-all">justlynk/prj_7k29xm/dev_9f4a21c/telemetry</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Confirmation Footer -->
+      <footer class="flex flex-col gap-sm pt-micro">
+        <label class="flex items-center gap-sm cursor-pointer select-none min-h-10">
+          <input id="confirm-saved" type="checkbox" class="w-5 h-5 rounded-sm bg-dark-surface border-dark-border text-dark-primary focus:ring-dark-primary focus:ring-offset-dark-background">
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface">
+            I have saved this device secret securely.
+          </span>
+        </label>
+
+        <!-- COMPONENT: button-primary -->
+        <button id="done-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" disabled class="w-full min-h-12 px-md py-sm rounded bg-dark-primary text-dark-on-primary font-label text-label-md inline-flex items-center justify-center opacity-40 cursor-not-allowed transition duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+          Done
+        </button>
+      </footer>
+
+    </section>
+
+  </div>
+
+  <script>
+    (function () {
+      const copyButtons = document.querySelectorAll('.copy-btn');
+      copyButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const val = btn.getAttribute('data-copy');
+          if (navigator.clipboard && val) {
+            navigator.clipboard.writeText(val).catch(function () {});
+          }
+          const label = btn.querySelector('span:last-child');
+          if (label) {
+            const orig = label.textContent;
+            label.textContent = 'Copied';
+            setTimeout(function () {
+              label.textContent = orig;
+            }, 1400);
+          }
+        });
+      });
+
+      const protoData = {
+        mqtt: {
+          l1: 'Broker Host',
+          v1: 'mqtt.justlynk.cloud:8883',
+          l2: 'Telemetry Topic',
+          v2: 'justlynk/prj_7k29xm/dev_9f4a21c/telemetry'
+        },
+        http: {
+          l1: 'Endpoint',
+          v1: 'POST https://api.justlynk.cloud/v1/telemetry',
+          l2: 'Auth Header',
+          v2: 'X-Device-Secret: jk_dev_9xK2mP8qL4vR7wN1zT5b'
+        },
+        ws: {
+          l1: 'WebSocket URL',
+          v1: 'wss://ws.justlynk.cloud/v1/stream',
+          l2: 'Channel',
+          v2: 'prj_7k29xm/dev_9f4a21c'
+        }
+      };
+
+      const protoTabs = document.querySelectorAll('.proto-tab');
+      const l1 = document.getElementById('snippet-label-1');
+      const v1 = document.getElementById('snippet-val-1');
+      const l2 = document.getElementById('snippet-label-2');
+      const v2 = document.getElementById('snippet-val-2');
+      let currentProto = 'mqtt';
+
+      protoTabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          currentProto = tab.getAttribute('data-proto') || 'mqtt';
+          protoTabs.forEach(function (t) {
+            t.setAttribute('aria-selected', 'false');
+            t.className = 'proto-tab min-h-7 px-compact rounded-full text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-sm transition duration-press ease-press';
+          });
+          tab.setAttribute('aria-selected', 'true');
+          tab.className = 'proto-tab min-h-7 px-compact rounded-full bg-dark-primary text-dark-on-primary font-label text-label-sm transition duration-press ease-press';
+
+          const info = protoData[currentProto];
+          if (info && l1 && v1 && l2 && v2) {
+            l1.textContent = info.l1;
+            v1.textContent = info.v1;
+            l2.textContent = info.l2;
+            v2.textContent = info.v2;
+          }
+        });
+      });
+
+      const copyConfigBtn = document.getElementById('copy-config-btn');
+      if (copyConfigBtn) {
+        copyConfigBtn.addEventListener('click', function () {
+          const info = protoData[currentProto];
+          if (navigator.clipboard && info) {
+            navigator.clipboard.writeText(info.v1 + '\n' + info.v2).catch(function () {});
+          }
+          const label = copyConfigBtn.querySelector('span:last-child');
+          if (label) {
+            label.textContent = 'Copied';
+            setTimeout(function () {
+              label.textContent = 'Copy Config';
+            }, 1400);
+          }
+        });
+      }
+
+      const confirmBox = document.getElementById('confirm-saved');
+      const doneBtn = document.getElementById('done-btn');
+      if (confirmBox && doneBtn) {
+        confirmBox.addEventListener('change', function () {
+          const checked = confirmBox.checked;
+          doneBtn.disabled = !checked;
+          if (checked) {
+            doneBtn.classList.remove('opacity-40', 'cursor-not-allowed');
+            doneBtn.classList.add('hover:opacity-90', 'active:scale-[0.98]');
+          } else {
+            doneBtn.classList.add('opacity-40', 'cursor-not-allowed');
+            doneBtn.classList.remove('hover:opacity-90', 'active:scale-[0.98]');
+          }
+        });
+      }
+    })();
+  </script>
+
+
+
+</body></html>

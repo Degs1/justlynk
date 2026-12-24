@@ -1,0 +1,72 @@
+services:
+  mongo:
+    image: mongo:7
+    container_name: justlynk-mongo
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:${MONGO_PORT:-27017}:27017"
+    mem_limit: ${MONGO_MEM_LIMIT:-1g}
+    pids_limit: 512
+    security_opt:
+      - no-new-privileges:true
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: ${MONGO_ROOT_USER:-justlynk}
+      MONGO_INITDB_ROOT_PASSWORD: ${MONGO_ROOT_PASSWORD:-justlynk_dev_pass}
+      MONGO_INITDB_DATABASE: ${MONGO_DB:-justlynk}
+    volumes:
+      - mongo_data:/data/db
+    healthcheck:
+      test: ["CMD-SHELL", "mongosh --quiet --username \"$${MONGO_INITDB_ROOT_USERNAME}\" --password \"$${MONGO_INITDB_ROOT_PASSWORD}\" --authenticationDatabase admin --eval \"db.adminCommand('ping').ok\" | grep 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 20s
+    networks:
+      - justlynk-net
+
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: justlynk-backend
+    restart: unless-stopped
+    depends_on:
+      mongo:
+        condition: service_healthy
+    ports:
+      - "${HTTP_PORT:-8080}:8080"
+      - "${MQTT_PORT:-1883}:1883"
+      - "${MQTTS_PORT:-8883}:8883"
+    mem_limit: ${BACKEND_MEM_LIMIT:-512m}
+    pids_limit: 512
+    security_opt:
+      - no-new-privileges:true
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      MONGO_URI: mongodb://${MONGO_ROOT_USER:-justlynk}:${MONGO_ROOT_PASSWORD:-justlynk_dev_pass}@mongo:27017/${MONGO_DB:-justlynk}?authSource=admin
+      MONGO_DB: ${MONGO_DB:-justlynk}
+      DEPLOYMENT_MODE: ${DEPLOYMENT_MODE:-self_hosted}
+      HTTP_PORT: "8080"
+      MQTT_PORT: "1883"
+      MQTTS_PORT: "8883"
+      JWT_SECRET: ${JWT_SECRET:-dev-only-change-me-min-32-bytes-secret}
+      PUBLIC_WS_APP_URL: ${PUBLIC_WS_APP_URL:-ws://localhost:${HTTP_PORT:-8080}/ws/app}
+      PUBLIC_WS_DEVICE_URL: ${PUBLIC_WS_DEVICE_URL:-ws://localhost:${HTTP_PORT:-8080}/ws/device}
+      PUBLIC_MQTT_URL: ${PUBLIC_MQTT_URL:-mqtt://localhost:${MQTT_PORT:-1883}}
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://localhost:8080/healthz"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 15s
+    networks:
+      - justlynk-net
+
+volumes:
+  mongo_data:
+
+networks:
+  justlynk-net:
+    driver: bridge

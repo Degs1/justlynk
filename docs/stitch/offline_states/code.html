@@ -1,0 +1,298 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Offline States — JustLynk</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#FFFFFF',
+        'on-accent': '#090909',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-tint': '#22C55E',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-tint': '#F59E0B',
+        'error': '#DC2626',
+        'on-error': '#FFFFFF',
+        'error-tint': '#EF4444',
+        'info': '#2563EB',
+        'on-info': '#FFFFFF',
+        'info-tint': '#3B82F6',
+        'neutral': '#52525B',
+        'on-neutral': '#FFFFFF',
+        'light-background': '#F8F9FA',
+        'light-on-background': '#09090B',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#09090B',
+        'light-surface-2': '#F1F3F5',
+        'light-surface-3': '#E9ECEF',
+        'light-surface-variant': '#F1F3F5',
+        'light-on-surface-variant': '#52525B',
+        'light-border': '#E4E4E7',
+        'light-outline': '#D4D4D8',
+        'light-text-muted': '#71717A',
+        'light-primary': '#18181B',
+        'light-on-primary': '#FFFFFF',
+        'light-secondary': '#E4E4E7',
+        'light-on-secondary': '#18181B',
+        'light-glass-surface': '#FFFFFF',
+        'light-glass-border': '#D4D4D8',
+        'dark-background': '#090909',
+        'dark-on-background': '#F5F5F5',
+        'dark-surface': '#111111',
+        'dark-on-surface': '#F5F5F5',
+        'dark-surface-2': '#191919',
+        'dark-surface-3': '#222222',
+        'dark-surface-variant': '#191919',
+        'dark-on-surface-variant': '#A1A1AA',
+        'dark-border': '#2B2B2B',
+        'dark-outline': '#2B2B2B',
+        'dark-text-muted': '#71717A',
+        'dark-primary': '#FFFFFF',
+        'dark-on-primary': '#090909',
+        'dark-secondary': '#222222',
+        'dark-on-secondary': '#F5F5F5',
+        'dark-glass-surface': '#191919',
+        'dark-glass-border': '#3F3F46',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'micro': '4px',
+        'compact': '8px',
+        'sm': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'section': '32px',
+      },
+      fontFamily: {
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '-0.1px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'press': '100ms',
+        'state-change': '150ms',
+        'sheet-enter': '250ms',
+        'sheet-exit': '180ms',
+      },
+      transitionDelay: {
+        'press': '0ms',
+        'state-change': '0ms',
+        'sheet-enter': '0ms',
+        'sheet-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'press': 'ease-out',
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'sheet-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'sheet-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-dark-background text-dark-on-background font-body antialiased selection:bg-dark-primary selection:text-dark-on-primary">
+
+  <div class="min-h-[884px] w-full max-w-[430px] mx-auto flex flex-col bg-dark-background relative" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Contextual Project Top Bar (Offline/Cached State) -->
+    <header class="sticky top-0 z-20 bg-dark-background/90 backdrop-blur-md border-b border-dark-border">
+      <div class="px-md pt-md pb-sm flex items-center justify-between gap-sm">
+        <div class="flex items-center gap-sm min-w-0">
+          <a href="#projects" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Back to Projects" class="shrink-0 inline-flex items-center justify-center w-10 h-10 rounded-full bg-dark-surface border border-dark-border text-dark-on-surface hover:bg-dark-surface-2 transition duration-press ease-press">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_back</span>
+          </a>
+
+          <div class="flex flex-col min-w-0">
+            <div class="flex items-center gap-compact">
+              <h1 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-background truncate">Smart Greenhouse</h1>
+              <span class="w-2 h-2 rounded-full bg-warning-tint shrink-0" aria-hidden="true"></span>
+            </div>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant tabular-nums">Offline · Last sync 2m ago</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project Sub-Navigation Pill Tabs -->
+      <nav aria-label="Project sections" class="px-md pb-sm flex items-center gap-compact overflow-x-auto">
+        <a href="#dashboard" aria-current="page" class="shrink-0 inline-flex items-center min-h-9 px-sm py-micro rounded-full bg-dark-primary text-dark-on-primary font-label text-label-sm">Dashboard</a>
+        <a href="#devices" class="shrink-0 inline-flex items-center min-h-9 px-sm py-micro rounded-full bg-dark-surface border border-dark-border text-dark-on-surface-variant font-label text-label-sm">Devices</a>
+        <a href="#variables" class="shrink-0 inline-flex items-center min-h-9 px-sm py-micro rounded-full bg-dark-surface border border-dark-border text-dark-on-surface-variant font-label text-label-sm">Variables</a>
+        <a href="#activity" class="shrink-0 inline-flex items-center min-h-9 px-sm py-micro rounded-full bg-dark-surface border border-dark-border text-dark-on-surface-variant font-label text-label-sm">Activity</a>
+        <a href="#settings" class="shrink-0 inline-flex items-center min-h-9 px-sm py-micro rounded-full bg-dark-surface border border-dark-border text-dark-on-surface-variant font-label text-label-sm">Settings</a>
+      </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-md py-md flex flex-col gap-md">
+
+      <!-- Slim Glass Warning Bar -->
+      <div role="alert" class="px-md py-compact rounded-md bg-dark-glass-surface/80 backdrop-blur-md border border-warning/60 flex items-center justify-between gap-sm">
+        <div class="flex items-center gap-compact min-w-0">
+          <span class="material-symbols-outlined text-[18px] text-warning-tint shrink-0" aria-hidden="true">cloud_off</span>
+          <span id="offline-banner-text" data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface">Cloud connection lost · Showing cached data (2m ago)</span>
+        </div>
+        <button id="retry-sync-btn" type="button" class="shrink-0 inline-flex items-center justify-center min-h-8 px-sm rounded bg-dark-surface-2 border border-dark-border text-dark-on-surface hover:bg-dark-surface-3 font-label text-label-sm transition duration-press ease-press">Retry</button>
+      </div>
+
+      <!-- Dashboard Widget Grid (Cached + Disabled Controls) -->
+      <section aria-label="Cached dashboard widgets" class="grid grid-cols-2 gap-sm">
+
+        <!-- Cached Display Widget 1: Temperature -->
+        <article class="p-md rounded-md bg-dark-surface border border-dark-border flex flex-col justify-between gap-sm min-h-[144px]">
+          <div class="flex items-center justify-between gap-micro">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">Temperature</span>
+            <span class="material-symbols-outlined text-[16px] text-dark-on-surface-variant" aria-hidden="true">thermostat</span>
+          </div>
+
+          <div class="flex items-baseline gap-micro">
+            <span data-design-text-token="mono-lg" class="font-mono text-mono-lg text-dark-on-surface-variant tabular-nums">27.4</span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant">°C</span>
+          </div>
+
+          <div class="flex items-center gap-micro text-warning-tint">
+            <span class="material-symbols-outlined text-[14px]" aria-hidden="true">schedule</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Stale · 2m ago</span>
+          </div>
+        </article>
+
+        <!-- Cached Display Widget 2: Soil Moisture Gauge -->
+        <article class="p-md rounded-md bg-dark-surface border border-dark-border flex flex-col justify-between gap-sm min-h-[144px]">
+          <div class="flex items-center justify-between gap-micro">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">Soil Moisture</span>
+            <span class="material-symbols-outlined text-[16px] text-dark-on-surface-variant" aria-hidden="true">water_drop</span>
+          </div>
+
+          <div class="flex items-center justify-between gap-sm">
+            <span data-design-text-token="mono-lg" class="font-mono text-mono-lg text-dark-on-surface-variant tabular-nums">64%</span>
+            <svg width="40" height="40" viewBox="0 0 36 36" aria-hidden="true">
+              <circle cx="18" cy="18" r="14" fill="none" stroke="#2B2B2B" stroke-width="4"></circle>
+              <circle cx="18" cy="18" r="14" fill="none" stroke="#71717A" stroke-width="4" stroke-dasharray="56 88" stroke-linecap="round" transform="rotate(-90 18 18)"></circle>
+            </svg>
+          </div>
+
+          <div class="flex items-center gap-micro text-warning-tint">
+            <span class="material-symbols-outlined text-[14px]" aria-hidden="true">schedule</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Stale · 2m ago</span>
+          </div>
+        </article>
+
+        <!-- Disabled Control Widget 1: Water Pump Switch -->
+        <article aria-disabled="true" class="col-span-2 p-md rounded-md bg-dark-surface border border-dark-border flex items-center justify-between gap-sm">
+          <div class="flex flex-col gap-micro min-w-0">
+            <div class="flex items-center gap-compact">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface-variant">Water Pump</span>
+              <span class="material-symbols-outlined text-[15px] text-dark-on-surface-variant" aria-hidden="true">lock</span>
+            </div>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Device offline — commands paused</span>
+          </div>
+
+          <button type="button" disabled role="switch" aria-checked="false" aria-label="Water Pump disabled while offline" class="shrink-0 w-12 h-7 rounded-full bg-dark-surface-2 border border-dark-border p-1 flex items-center justify-start cursor-not-allowed">
+            <span class="w-5 h-5 rounded-full bg-dark-text-muted block"></span>
+          </button>
+        </article>
+
+        <!-- Disabled Control Widget 2: Fan Speed Slider -->
+        <article aria-disabled="true" class="col-span-2 p-md rounded-md bg-dark-surface border border-dark-border flex flex-col gap-sm">
+          <div class="flex items-center justify-between gap-sm">
+            <div class="flex items-center gap-compact">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface-variant">Fan Speed</span>
+              <span class="material-symbols-outlined text-[15px] text-dark-on-surface-variant" aria-hidden="true">lock</span>
+            </div>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant tabular-nums">1450 RPM</span>
+          </div>
+
+          <input type="range" min="0" max="3000" value="1450" disabled aria-label="Fan Speed disabled while offline" class="w-full accent-dark-text-muted cursor-not-allowed">
+
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Device offline — commands paused</span>
+        </article>
+
+      </section>
+
+      <!-- Connected vs Disconnected Device Chips -->
+      <section aria-label="Device connectivity contrast" class="flex flex-col gap-compact pt-compact border-t border-dark-border">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">Device Status</span>
+
+        <div class="flex flex-wrap items-center gap-compact">
+          <!-- Disconnected Device Pill -->
+          <span role="status" class="inline-flex items-center gap-micro px-sm py-micro rounded-full bg-error/10 border border-error/60 text-error-tint">
+            <span class="material-symbols-outlined text-[14px]" aria-hidden="true">cloud_off</span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm">ESP8266-PumpNode · Offline</span>
+          </span>
+
+          <!-- Online Device Pill (Contrast Reference) -->
+          <span role="status" class="inline-flex items-center gap-micro px-sm py-micro rounded-full bg-success/10 border border-success/60 text-success-tint">
+            <span class="w-1.5 h-1.5 rounded-full bg-success-tint" aria-hidden="true"></span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm">ESP32-Greenhouse-01 · Online</span>
+          </span>
+        </div>
+      </section>
+
+    </main>
+
+  </div>
+
+  <script>
+    (function () {
+      const retryBtn = document.getElementById('retry-sync-btn');
+      const bannerText = document.getElementById('offline-banner-text');
+
+      retryBtn.addEventListener('click', () => {
+        retryBtn.textContent = 'Retrying...';
+        bannerText.textContent = 'Attempting to reach cloud broker...';
+        setTimeout(() => {
+          retryBtn.textContent = 'Retry';
+          bannerText.textContent = 'Cloud connection lost · Showing cached data (2m ago)';
+        }, 1600);
+      });
+    })();
+  </script>
+
+
+</body></html>
